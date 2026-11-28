@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T07:41:07.282710+08:00",
+  "generated_at": "2026-11-29T07:41:05.812735+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-08-30T07:41:07.282710+08:00",
-  "period_end": "2026-11-28T07:41:07.282710+08:00",
+  "period_start": "2026-08-31T07:41:05.812735+08:00",
+  "period_end": "2026-11-29T07:41:05.812735+08:00",
   "lookback_days": 90,
   "voter_version": "2026-09-09",
   "model": "gemini-3.8-flash",
-  "input_headline_count": 4098,
+  "input_headline_count": 4095,
   "talk_count": 313,
   "central_banks": [
     {
@@ -788,7 +788,7 @@
             },
             {
               "date": "2026-08-31",
-              "summary_zh": "在G20會議上指出美國經濟成長看似增強，全球儲蓄過剩的時代看似已過去。",
+              "summary_zh": "表示全球儲蓄過剩似乎已成過去，且美國經濟增長表現似乎有所增強。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -798,17 +798,10 @@
                 "balance_sheet": ""
               },
               "source_ids": [
-                "435e91058f875f52d3549a8a89d0e7dafc6d42bcafd4a14581d33c1e28eb1b1d",
                 "35dc561843f899199fe1f0ebf27391b6f2ac079fa03a5727261c55fc21c2fefa",
                 "db0508cb9e4c09d4151c5d6f62c81f83473eb36e5c2b10ca0fa8420fda20d127"
               ],
               "source_headlines": [
-                {
-                  "id": "435e91058f875f52d3549a8a89d0e7dafc6d42bcafd4a14581d33c1e28eb1b1d",
-                  "time": "2026-08-31T21:26:52+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Chair Warsh: My prior relationship with Bessent has proven fruitful - G20 Meeting."
-                },
                 {
                   "id": "35dc561843f899199fe1f0ebf27391b6f2ac079fa03a5727261c55fc21c2fefa",
                   "time": "2026-08-31T21:29:28+08:00",
@@ -15212,7 +15205,7 @@
           "talks": [
             {
               "date": "2026-11-27",
-              "summary_zh": "預期通膨到2027年仍將維持在3%以上並充滿挑戰，歐洲央行在利率上可能需要採取更多行動。",
+              "summary_zh": "預期通膨至2027年仍具挑戰性且將持續高於3%，央行在利率上可能必須採取更多行動。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -22408,21 +22401,21 @@
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 8016,
-    "candidatesTokenCount": 550,
+    "promptTokenCount": 5162,
+    "candidatesTokenCount": 620,
     "thoughtsTokenCount": 0,
-    "totalTokenCount": 8566,
+    "totalTokenCount": 5782,
     "cachedContentTokenCount": 0,
     "toolUsePromptTokenCount": 0,
     "by_batch": {
       "FED+BOE+ECB+BOJ+RBA": {
-        "promptTokenCount": 8016,
-        "candidatesTokenCount": 550,
-        "totalTokenCount": 8566,
+        "promptTokenCount": 5162,
+        "candidatesTokenCount": 620,
+        "totalTokenCount": 5782,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 8016
+            "tokenCount": 5162
           }
         ],
         "serviceTier": "standard"
@@ -22430,10 +22423,10 @@
     },
     "incremental": {
       "mode": "incremental",
-      "window_headline_count": 4098,
+      "window_headline_count": 4095,
       "regenerated_date_count": 2,
-      "regenerated_headline_count": 54,
-      "reused_headline_count": 4044,
+      "regenerated_headline_count": 29,
+      "reused_headline_count": 4066,
       "reused_talk_count": 505,
       "regenerated_talk_count": 3
     }
