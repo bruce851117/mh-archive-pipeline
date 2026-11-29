@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T07:41:05.812735+08:00",
+  "generated_at": "2026-11-30T07:41:09.259641+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-08-31T07:41:05.812735+08:00",
-  "period_end": "2026-11-29T07:41:05.812735+08:00",
+  "period_start": "2026-09-01T07:41:09.259641+08:00",
+  "period_end": "2026-11-30T07:41:09.259641+08:00",
   "lookback_days": 90,
   "voter_version": "2026-09-09",
   "model": "gemini-3.8-flash",
-  "input_headline_count": 4095,
-  "talk_count": 313,
+  "input_headline_count": 4079,
+  "talk_count": 312,
   "central_banks": [
     {
       "central_bank": "FED",
@@ -783,36 +783,6 @@
                   "time": "2026-09-17T02:59:06+08:00",
                   "central_bank": "FED",
                   "headline": "Fed's Chair Warsh: I don't believe we need to do harm to the job market to achieve our objective."
-                }
-              ]
-            },
-            {
-              "date": "2026-08-31",
-              "summary_zh": "表示全球儲蓄過剩似乎已成過去，且美國經濟增長表現似乎有所增強。",
-              "topics": {
-                "economy": "",
-                "inflation": "",
-                "labor_market": "",
-                "monetary_policy": "",
-                "interest_rates": "",
-                "balance_sheet": ""
-              },
-              "source_ids": [
-                "35dc561843f899199fe1f0ebf27391b6f2ac079fa03a5727261c55fc21c2fefa",
-                "db0508cb9e4c09d4151c5d6f62c81f83473eb36e5c2b10ca0fa8420fda20d127"
-              ],
-              "source_headlines": [
-                {
-                  "id": "35dc561843f899199fe1f0ebf27391b6f2ac079fa03a5727261c55fc21c2fefa",
-                  "time": "2026-08-31T21:29:28+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Chair Warsh: The global savings glut seems like a long time ago."
-                },
-                {
-                  "id": "db0508cb9e4c09d4151c5d6f62c81f83473eb36e5c2b10ca0fa8420fda20d127",
-                  "time": "2026-08-31T23:03:39+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Warsh: Economic growth in the US appears to have strengthened."
                 }
               ]
             }
@@ -22401,34 +22371,21 @@
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 5162,
-    "candidatesTokenCount": 620,
+    "promptTokenCount": 0,
+    "candidatesTokenCount": 0,
     "thoughtsTokenCount": 0,
-    "totalTokenCount": 5782,
+    "totalTokenCount": 0,
     "cachedContentTokenCount": 0,
     "toolUsePromptTokenCount": 0,
-    "by_batch": {
-      "FED+BOE+ECB+BOJ+RBA": {
-        "promptTokenCount": 5162,
-        "candidatesTokenCount": 620,
-        "totalTokenCount": 5782,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 5162
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
+    "by_batch": {},
     "incremental": {
       "mode": "incremental",
-      "window_headline_count": 4095,
-      "regenerated_date_count": 2,
-      "regenerated_headline_count": 29,
-      "reused_headline_count": 4066,
-      "reused_talk_count": 505,
-      "regenerated_talk_count": 3
+      "window_headline_count": 4079,
+      "regenerated_date_count": 0,
+      "regenerated_headline_count": 0,
+      "reused_headline_count": 4079,
+      "reused_talk_count": 508,
+      "regenerated_talk_count": 0
     }
   }
 }
