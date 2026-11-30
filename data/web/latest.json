@@ -1,86 +1,57 @@
 {
-  "generated_at": "2026-11-30T07:41:34.978692+08:00",
-  "summary_generated_at": "2026-11-30T07:41:34.978692+08:00",
-  "data_updated_at": "2026-11-30T06:51:12.922139+08:00",
+  "generated_at": "2026-12-01T07:42:16.082765+08:00",
+  "summary_generated_at": "2026-12-01T07:42:16.082765+08:00",
+  "data_updated_at": "2026-12-01T07:39:19.657279+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-11-27T05:00:00+08:00",
-  "period_end": "2026-11-30T06:51:12.922139+08:00",
+  "period_start": "2026-11-30T05:00:00+08:00",
+  "period_end": "2026-12-01T07:39:19.657279+08:00",
   "model": "gemini-3.8-flash",
   "source_digest_files": [
-    "data/digests/2026/11/2026-11-26.json",
-    "data/digests/2026/11/2026-11-27.json",
-    "data/digests/2026/11/2026-11-28.json",
     "data/digests/2026/11/2026-11-29.json",
-    "data/digests/2026/11/2026-11-30.json"
+    "data/digests/2026/11/2026-11-30.json",
+    "data/digests/2026/12/2026-12-01.json"
   ],
-  "event_count": 74,
+  "event_count": 30,
   "summary_points": [
-    "中東地緣政治危機急劇惡化，伊朗證實油輪在荷姆茲海峽觸雷起火且軍方發出海空打擊警告，美軍亦在阿曼灣以精準彈藥擊中突破封鎖的商船，全球原油運輸咽喉風險溢價飆升。",
-    "葉門青年運動密集向沙烏地阿拉伯發動多波空襲，目標涵蓋首都利雅德、東部天然氣廠、吉達港及吉贊煉油廠，沙國聯軍雖多數成功攔截，但能源基礎設施安全威脅顯著加劇。",
-    "OPEC+於週日會議決定維持現行石油產量目標不變，符合市場預期並暫時穩定全球原油供應展望。",
-    "評級機構標普將法國主權信用評級展望調降至「負向」，直指預算整頓與政治分裂風險高企，財長勒斯庫爾亦示警確保財政安全刻不容緩，加劇歐洲主權債市壓力。",
-    "德國聯邦議院表決通過2027年財政預算案，涵蓋2,100億歐元的新增借款，擴張性財政支出與龐大發債規模將對歐洲債券供給形成考驗。",
-    "歐洲央行管委納格爾發表鷹派言論，預期2027年通膨將持續高於3%且充滿挑戰，暗示歐央行可能需要進一步升息應對物價壓力。",
-    "科技巨頭智慧財產權爭端升溫，OpenAI正式向蘋果公司提出反訴指控其竊取商業機密，引發市場對AI領域法律戰與大型科技板塊的關注。",
-    "烏克蘭軍方襲擊俄羅斯羅斯托夫等地的煉油設施，同時俄羅斯指責北約成員國拉脫維亞開放領空供烏軍無人機通過並揚言報復，東歐地緣局勢持續緊張。"
+    "美軍於荷姆茲海峽擊毀伊朗海上無人機，同日油輪在阿曼外海遭攻擊爆炸，波斯灣航運與中東地緣政治緊張情勢急遽升溫。",
+    "美國多部會聯合示警在中國營運面臨重大法規風險，美財長貝森特亦與英國財相會面深化合作並重申切斷伊朗資金，突顯美方經貿與地緣戰略施壓加劇。",
+    "輝達執行長黃仁勳遭美眾議院外委會指控規避出口管制並將宣誓作證；輝達同步設立法規長並全球落實商務部遠端存取規定以強化合規。",
+    "歐洲央行總裁拉加德表示融資成本上升將抑制經濟成長，面對通膨與景氣雙向風險，央行將維持謹慎貨幣政策並視需要推新工具。",
+    "日本央行總裁植田和男指出潛在通膨可能偏離目標且核心CPI年底恐破3%，但否認刻意暗示12月升息，將持續審慎評估對中小企業與區域銀行之影響。",
+    "歐盟與北約代表團抵達基輔磋商和平談判框架與戰後重建，而市場一度傳出伊拉克考慮暫停OPEC成員資格後遭官方緊急澄清，油市供應隱憂暫歇。",
+    "中國人民銀行透過隔夜逆回購投放逾1.08兆元創單日天量以穩定月末資金面；中國11月官方製造業PMI微升至49.4，景氣仍處榮枯線下方。",
+    "美國11月芝加哥PMI升至57.4優於市場預期，反映製造與商業擴張動能強勁；美財政部短天期國庫券得標殖利率微幅走揚。"
   ],
   "blocks": [
     {
       "category": "債市",
       "news": [
         {
-          "source_id": "7424be178b4606adba1da7a58b3e4a27a3558a213a35e5d34384a71ed45940ab",
+          "source_id": "b71c0319a456b01691b76d76e3332d400aa1673ee97c083aeb681603e43fe347",
           "category": "債市",
-          "importance_score": 2,
+          "importance_score": 3,
           "highlight": false,
-          "headline_zh": "日本投資人上週買超外國債券4,235億日圓",
-          "summary_zh": "日本財務省數據顯示，日本投資者自前一週淨賣超4,407億日圓轉為淨買超外國債券4,235億日圓，顯示海外固定收益資產配置需求回升。",
-          "event_time": "2026-11-27T07:50:16+08:00"
+          "headline_zh": "南韓央行標售91天期貨幣穩定債券，得標殖利率3.290%",
+          "summary_zh": "南韓央行完成91天期貨幣穩定債券招標，得標殖利率為3.290%，反映當地短期流動性調節現況。",
+          "event_time": "2026-11-30T10:36:35+08:00"
         },
         {
-          "source_id": "675402c055eee29f2786e5d86e1f862dfd71b88e850e16bc43f319165ce1b954",
+          "source_id": "9e40c3095afd5a856a53a66e714aeceef25a17ed4ecb1a335cb0425778779802",
           "category": "債市",
-          "importance_score": 2,
+          "importance_score": 3,
           "highlight": false,
-          "headline_zh": "外資上週買超日本債券2,085億日圓",
-          "summary_zh": "外國投資人持續流入日本債券市場，淨買超規模由前一週的6,501億日圓放緩至2,085億日圓。",
-          "event_time": "2026-11-27T07:50:28+08:00"
+          "headline_zh": "美擔保隔夜融資利率（SOFR）微升至3.98%",
+          "summary_zh": "美國擔保隔夜融資利率（SOFR）11月27日報3.98%，高於11月25日的3.95%，顯示短期貨幣市場融資成本略微上行。",
+          "event_time": "2026-11-30T20:59:44+08:00"
         },
         {
-          "source_id": "101eb8e87d03b21a305af1eca6f6f1d0e9c913eed25d111baafab0044a07b5b7",
+          "source_id": "10feea23bc3008aba7e977f0617047f72fa31696d8e69f83f8f9e85a530919ae",
           "category": "債市",
-          "importance_score": 2,
+          "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國擔保隔夜融資利率（SOFR）微升至3.95%",
-          "summary_zh": "11月25日美國擔保隔夜融資利率（SOFR）自前一日的3.94%升至3.95%，短期貨幣市場融資流動性保持穩定。",
-          "event_time": "2026-11-27T20:59:34+08:00"
-        },
-        {
-          "source_id": "528a2c5e9f8dcceaaca5b9e2f7b0ffcd42dd7149d2a72ef4de7d05d9d60f1dfc",
-          "category": "債市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "標普將法國評級展望由穩定調降至負向",
-          "summary_zh": "評級機構標普（S&P）將法國的長期主權信用評級展望由「穩定」下調為「負向」，反映財政赤字整合風險及政策執行難度，加劇法債（OAT）利差擴大壓力。",
-          "event_time": "2026-11-28T05:13:52+08:00"
-        },
-        {
-          "source_id": "bdd943aff43957c2fcc1a8909ebd160bb149002c770b482ce90add760b594d0b",
-          "category": "債市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "標普：2027年法國總統大選後政治分裂風險仍高將持續限制政策成效",
-          "summary_zh": "標普警告法國政治高度破碎化將持續至2027年大選後，阻礙財政改革與結構性減赤措施，不利法國主權債券長期展望。",
-          "event_time": "2026-11-28T05:14:28+08:00"
-        },
-        {
-          "source_id": "93ff61c92b8e830996b6a30e2b6d8aa07dde45e2cf25de8cf6287c1c1b73476a",
-          "category": "債市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "標普確認法國A+/A-1評級但因預算整頓風險將展望降至負向",
-          "summary_zh": "標普確認法國「A+/A-1」評級，但指出預算整頓風險高企，且政治分裂可能削弱政策效力，對歐洲主權債市帶來警訊。",
-          "event_time": "2026-11-28T05:18:19+08:00"
+          "headline_zh": "美財政部招標3個月與6個月期國庫券，中標殖利率分別達4.22%與4.37%",
+          "summary_zh": "美國財政部標售3個月與6個月期國庫券，中標殖利率分別為4.22%（前次4.18%）及4.37%（前次4.34%），投標倍數分別為2.70與2.97倍，顯示短端收益率略有墊高。",
+          "event_time": "2026-12-01T00:31:41+08:00"
         }
       ]
     },
@@ -88,103 +59,67 @@
       "category": "股市",
       "news": [
         {
-          "source_id": "fe32d95e4e4575c71f5533c3888326663b6c12f72b0ce86ecbc0084decf7dd93",
+          "source_id": "cb08d01d91d46efed7d23d1d956d8551198e33027c99a9d46b3cb58ee40e9af8",
           "category": "股市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "JERA傳與亞馬遜、微軟及谷歌洽談電力合作，並擬建Anthropic與Meta資料中心",
-          "summary_zh": "日本最大發電商JERA高層透露正與Amazon、Microsoft及Google接洽，並規劃在發電廠旁為Anthropic與Meta興建專用資料中心以供應充足電力。",
-          "event_time": "2026-11-27T05:56:10+08:00"
+          "headline_zh": "南韓主管機關擴大證券市場穩定基金規模",
+          "summary_zh": "南韓金融監管機構宣布將擴大證券市場穩定基金（Securities Market Stabilization Fund），金融機構亦將自週一起擴大資金募集以支撐市場流動性。",
+          "event_time": "2026-11-30T09:54:34+08:00"
         },
         {
-          "source_id": "9b19545a7c4181ef55d787630e8c88d5782298c87cf06119a474df0dcb77653f",
+          "source_id": "e6bb1edf233c9bf005d9dfde1ee8861ba8ae4f4b87c1d3e4ca15e9b9a75f26f6",
           "category": "股市",
-          "importance_score": 2,
+          "importance_score": 3,
           "highlight": false,
-          "headline_zh": "外資上週賣超日股5,716億日圓",
-          "summary_zh": "日本官方數據顯示外資大舉調節日股，單週淨賣超達5,716億日圓，前值為淨賣超2,241億日圓。",
-          "event_time": "2026-11-27T07:50:16+08:00"
+          "headline_zh": "Anthropic推遲下一代AI模型預訓練至少六週以加強安全",
+          "summary_zh": "AI業者Anthropic執行長阿莫迪（Dario Amodei）表示，已將下一代模型的預訓練由11月延後至1月，以確保系統安全性與對齊度，並呼籲針對前沿AI立法規範。",
+          "event_time": "2026-11-30T21:38:48+08:00"
         },
         {
-          "source_id": "fb126e32457eca1d9dbee581d7f2cf3c81b7ea409808f6f5dcc3005eb6eece7e",
+          "source_id": "500332ebd583da3141936b18275ad6a7e08096360b56594830d385ff4ae58e21",
           "category": "股市",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "川普表示近期可能與輝達執行長黃仁勳進行對話",
-          "summary_zh": "美國總統川普（Trump）表示可能很快將與輝達（Nvidia）執行長黃仁勳（Jensen Huang）展開溝通，並提及對先前市場波動的關注，牽動科技板塊與AI供應鏈情緒。",
-          "event_time": "2026-11-27T07:54:38+08:00"
+          "headline_zh": "輝達全球落實美商務部遠端存取規定，設立法規長防範走私",
+          "summary_zh": "輝達（Nvidia）宣布在全球實施美國商務部遠端存取規範，並設立直屬執行長與董事會的法規長（Chief Compliance Officer）職位，配合政府設定管制晶片出口限制。",
+          "event_time": "2026-11-30T22:01:14+08:00"
         },
         {
-          "source_id": "aa615d063487fda06070a31fa7ab3c12c395755bdc005bc62b740cb6e49f2032",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "兩家中國企業在上海廠區安裝輝達高階Blackwell GPU",
-          "summary_zh": "報導指出兩家中國企業已在上海據點安裝輝達高階Blackwell晶片，反映即便面臨出口限制，先進AI晶片在中國市場的供應流向依然備受市場矚目。",
-          "event_time": "2026-11-27T19:47:10+08:00"
-        },
-        {
-          "source_id": "7ef9c871ce096089e73554d5edefa2834b1c94dbe6b01d5f3e86378ae39ad0a3",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "歐盟考慮加強出口管制以防止電池廢料流向中國",
-          "summary_zh": "據英國金融時報（FT）報導，歐盟正評估實施更嚴格的出口管制，以遏制廢舊電池及關鍵原材料外流至中國，聚焦本土綠色供應鏈安全。",
-          "event_time": "2026-11-27T21:28:05+08:00"
-        },
-        {
-          "source_id": "c21ae60ec2ca6491fd7a46ab71f793282ca84cba8d79b9b6ed0c4733dddb5416",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "巴克萊：股市回檔之際股票基金資金流入動能增強",
-          "summary_zh": "巴克萊（Barclays）報告指出，近期全球股市拉回修正期間，流入股票型基金的資金步伐不減反增，顯示逢低買盤積極承接。",
-          "event_time": "2026-11-27T21:52:08+08:00"
-        },
-        {
-          "source_id": "8e88574578dd2878d8f3492727ef88df4c6ef0d3dac4520a11bafc099aec1508",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "法國與荷蘭聯手反對美國研擬之新晶片出口管制",
-          "summary_zh": "法國加入荷蘭行列，對美國政府計畫實施的進一步半導體出口管制措施表達反對立場，引發歐洲晶片產業與跨大西洋貿易關係關注。",
-          "event_time": "2026-11-28T01:06:00+08:00"
-        },
-        {
-          "source_id": "6f121106e230c74868927288fe2b245e580679c5a36c0fd89c9536df9d970b4a",
+          "source_id": "1a1873379d2ec598f84a528517ffbbc21c150666ba2559f4f21359af1189805d",
           "category": "股市",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "OpenAI反訴蘋果竊取商業機密",
-          "summary_zh": "據金融時報（Financial Times），OpenAI正式向蘋果公司（Apple, AAPL）提出反訴，指控其竊取商業機密，大型科技龍頭間的AI智慧財產權爭端升溫。",
-          "event_time": "2026-11-28T02:23:15+08:00"
+          "headline_zh": "美眾院外委會主席指控黃仁勳規避出口管制，黃仁勳將宣誓作證",
+          "summary_zh": "美國眾議院外交事務委員會主席馬斯特（Brian Mast）批評輝達（Nvidia）執行長黃仁勳（Jensen Huang）設法規避出口管制，發言人確認黃仁勳將於週二在國會委員會宣誓作證。",
+          "event_time": "2026-11-30T22:42:17+08:00"
         },
         {
-          "source_id": "9c49e640f0b34c795930bdf0a96ec3ebca1f8bdd911eca13bf1f9e0276520182",
-          "category": "股市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "Cryptostar宣佈與美國AI平台供應商結盟並計畫業務轉型",
-          "summary_zh": "Cryptostar Corp宣布與美國AI平台商達成策略聯盟，將業務重心轉向猶他州的AI與高效能運算（HPC）設備託管，並將表決股票合併案。",
-          "event_time": "2026-11-28T06:43:53+08:00"
-        },
-        {
-          "source_id": "620136265d42f4fb616159605954f712abcd378a9a2768d9dae4a3028552e6bf",
+          "source_id": "a1174a20ece001f6bad2e8b4ef3427a55d6e4c7d77d9ce623cf0dadb37a7b6f4",
           "category": "股市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "馬斯克：Google展現向SpaceX租用額外算力之興趣",
-          "summary_zh": "馬斯克（Elon Musk）表示Google（Alphabet）有意向SpaceX租賃額外運算容量，反映大型科技巨頭對AI與高效能運算基礎設施的強勁需求，利好相關供應鏈預期。",
-          "event_time": "2026-11-28T14:59:35+08:00"
+          "headline_zh": "消息人士澄清輝達董事會目前無大規模改組計劃",
+          "summary_zh": "針對市場傳言輝達董事會可能大幅換血與擴編，知情人士向媒體澄清董事會目前並無進行全面變更的規劃。",
+          "event_time": "2026-12-01T02:03:13+08:00"
         },
         {
-          "source_id": "5225bda39b99f2bec894020eb06bec86f1dabb724bf00b82d43f1449e00b7b23",
+          "source_id": "249c3af3993fbe35ad45b9b097198220716673431f20a97a3b39800e3e9c8143",
           "category": "股市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "SpaceX駁斥《華盛頓郵報》關於伊朗在攻擊美軍時使用星鏈的報導",
-          "summary_zh": "SpaceX針對《華盛頓郵報》（Washington Post）指稱伊朗在襲擊美軍部隊中使用星鏈（Starlink）的報導發表聲明，直指該報導完全不實，澄清其衛星通訊技術並未被用於攻擊美軍。",
-          "event_time": "2026-11-30T01:22:34+08:00"
+          "headline_zh": "OpenAI提出超級智慧安全原則，要求重大能力突破前須具備足夠防護",
+          "summary_zh": "OpenAI提出超級智慧發展準則，強調寧可不開發也不願失去人類對未來的控制權，主張在超越各階段能力門檻時必須先證實具備充分的安全機制。",
+          "event_time": "2026-12-01T02:51:17+08:00"
+        },
+        {
+          "source_id": "ea6d66e17c929b670f218e1e3e42ed2eb22a31a79c5726aa73f1b9d18b8c6bac",
+          "category": "股市",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "標普道瓊指數將為基礎模型與平台供應商增設全新子行業分類",
+          "summary_zh": "標普道瓊指數公司（S&P Dow Jones Indices）宣布將在軟體業中為基礎模型與平台供應商設立新的子產業，並調整加密貨幣挖礦公司的產業分類。",
+          "event_time": "2026-12-01T06:42:05+08:00"
         }
       ]
     },
@@ -192,49 +127,49 @@
       "category": "央行",
       "news": [
         {
-          "source_id": "cd01edfee2546a6bf436fb5ec24b2080bd0cc5d55142c795b28f197e8f6430b2",
-          "category": "央行",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "歐洲央行調查：歐元區消費者一年期通膨預期跳升至3.5%",
-          "summary_zh": "歐洲央行最新調查顯示，歐元區消費者對未來1年的通膨預期由9月的3.1%跳升至10月的3.5%，對通膨現狀的感知亦大幅提高，名目所得成長預期則下滑。",
-          "event_time": "2026-11-27T17:00:39+08:00"
-        },
-        {
-          "source_id": "760f931e92ca85709a08acc13ce0a6b1f0cbc34ed26e6baea878985efdb8b062",
-          "category": "央行",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "中國人民銀行承諾化解風險並維持人民幣匯率基本穩定",
-          "summary_zh": "中國人民銀行（PBOC）強調外部不確定性上升，重申將積極化解金融風險，並堅決保持人民幣匯率在合理均衡水準上的基本穩定。",
-          "event_time": "2026-11-27T20:05:00+08:00"
-        },
-        {
-          "source_id": "4adcdbc71fe69dd8be4cfc5bbe263ce6a2d84077f5ccef269c4aca29c5072522",
-          "category": "央行",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "歐洲央行多倫茨警告迄今兩次升息不足以抑制通膨",
-          "summary_zh": "歐洲央行官員多倫茨（Primoz Dolenc）表示，目前的兩次升息尚不足以將通膨壓制回目標水準，凸顯決策層內部維持緊縮政策立場的傾向。",
-          "event_time": "2026-11-27T20:16:30+08:00"
-        },
-        {
-          "source_id": "9a0d273717cb876c700249cf21ee5a1eebacf8fb9ad91bf7b484a0c2b381dc94",
+          "source_id": "98b52bb77d5f90c66cf3b8b13047684ba9e71e511cf7d8752e0b0cb60d118dad",
           "category": "央行",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "歐洲央行納格爾表示可能需要進一步升息並預期2027年通膨持續高於3%",
-          "summary_zh": "歐洲央行（ECB）管委納格爾（Joachim Nagel）發表鷹派言論，預期2027年通膨將持久高於3%且充滿挑戰，歐洲央行可能必須在利率政策上採取更多行動。",
-          "event_time": "2026-11-27T21:05:07+08:00"
+          "headline_zh": "日銀總裁植田和男：密切關注通膨風險，否認演說刻意暗示12月升息",
+          "summary_zh": "日本央行（BoJ）總裁植田和男（Kazuo Ueda）表示，潛在通膨可能因各類衝擊偏離目標，核心CPI財年底可能破3%，需維持警惕；但強調先前發言並無刻意暗示12月升息，政策需持續評估對中小企業與區域銀行的影響。",
+          "event_time": "2026-11-30T09:17:32+08:00"
         },
         {
-          "source_id": "b553047159b25df02dfba2307858c9fcf241250a451fd45e4187e3c1ad8618b7",
+          "source_id": "422ebd7afcf45992e07c5fc4c5f3d67d234e62d55118c71afeca7364c8c40ff6",
           "category": "央行",
-          "importance_score": 2,
+          "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國有效聯邦基金利率持平於3.88%",
-          "summary_zh": "紐約聯準銀行公布11月25日有效聯邦基金利率（EFFR）維持在3.88%，與前一日持平，顯示政策基準利率環境穩定。",
-          "event_time": "2026-11-27T21:59:54+08:00"
+          "headline_zh": "中國央行透過隔夜逆回購投放1.0835兆元創單日天量",
+          "summary_zh": "中國人民銀行透過利率1.25%的隔夜逆回購向市場投放1.0835兆元人民幣流動性，創下單日操作規模歷史紀錄，維護月末資金面穩定。",
+          "event_time": "2026-11-30T09:21:44+08:00"
+        },
+        {
+          "source_id": "5e0c8955adb14e8957366370fda934ea69cb006910367730d8873ac55639c82c",
+          "category": "央行",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "傳中國大型銀行調降同業活期存款利率至1.25%",
+          "summary_zh": "消息指出中國部分大型銀行計劃將同業活期存款利率自1.4%下調至1.25%，以降低銀行端資金成本並配合寬鬆流動性基調。",
+          "event_time": "2026-11-30T13:42:30+08:00"
+        },
+        {
+          "source_id": "48fd4ac4bcf293fe02c6ba6d4467a92de8dded53bf515c23029b8051f632e663",
+          "category": "央行",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "惠譽預期英國央行重返降息前可能再升息1碼",
+          "summary_zh": "國際信評機構惠譽（Fitch Ratings）指出，受通膨及利率壓抑，預期英國央行在2027年底啟動降息循環前，可能還會再升息1碼（25個基點）。",
+          "event_time": "2026-11-30T20:11:36+08:00"
+        },
+        {
+          "source_id": "0ff2eca9c07c7e187f44885eee7e8db3145707c15be6a10ef43f451e2efb845c",
+          "category": "央行",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "歐洲央行總裁拉加德：政策維持謹慎，融資成本上升將抑制成長",
+          "summary_zh": "歐洲央行（ECB）總裁拉加德（Christine Lagarde）發表演說指出，2026年經濟成長預計超出9月預期，但高融資成本將壓抑未來幾個月擴張；面對通膨上行與經濟下行風險，維持謹慎的貨幣政策立場最為合適，且必要時可創建新工具以落實政策目標。",
+          "event_time": "2026-11-30T22:30:44+08:00"
         }
       ]
     },
@@ -242,118 +177,46 @@
       "category": "財政政策",
       "news": [
         {
-          "source_id": "8832bccf0c2c383113b4f69f2205934be2e00d3437c86fa4e29bad821b8521a5",
-          "category": "財政政策",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "德國聯邦議院通過2027年預算案包含2,100億歐元新借款",
-          "summary_zh": "德國聯邦議院下議院正式表決通過2027年財政預算案，規模涵蓋2,100億歐元的新增淨借款，擴張性財政支出與發債規模將對歐洲債券市場發行供給帶來顯著影響。",
-          "event_time": "2026-11-27T21:50:50+08:00"
-        },
-        {
-          "source_id": "a15f0630e3f1bfeb1736ab1a5a735cff55ddc747bcb8a859f625042b116f3338",
+          "source_id": "ebcd1d33f2a8c490155444279c040bde6599d4aabaad21fb9ae34576397658b8",
           "category": "財政政策",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "加拿大公布最新財政預算赤字達51.4億加幣",
-          "summary_zh": "加拿大公布最新政府預算餘額為赤字51.4億加幣，較前值的赤字2.2億加幣大幅走擴，顯示已開發國家財政收支壓力持續擴大。",
-          "event_time": "2026-11-28T00:00:20+08:00"
+          "headline_zh": "英國明日將公布國防融資憲章以改革資金運作",
+          "summary_zh": "英國政府預計於明日正式揭曉國防融資憲章（Defence finance charter），藉以改善國防預算配置及吸引民營資本支持國防產業。",
+          "event_time": "2026-11-30T17:21:56+08:00"
         },
         {
-          "source_id": "a81e1887a59b2f83d50465e82791d0b6e28c603b1ad51cec8e183d52cb858a91",
+          "source_id": "6062db89d851c7ea6bd4e79df1644eeb5ba73259d7465ffdfbd6b4cdcc37ba29",
+          "category": "財政政策",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "歐盟執委塞夫喬維奇對美MATCH法案表嚴重關切，誓言捍衛歐盟利益",
+          "summary_zh": "歐盟執委會貿易主管塞夫喬維奇（Maros Sefcovic）表示，雖肯定穩定美歐貿易的努力，但對美國《MATCH法案》深表關切，歐盟將全力維護自身經濟利益並駁斥歐洲產能過剩的說法。",
+          "event_time": "2026-11-30T23:00:11+08:00"
+        },
+        {
+          "source_id": "a60229bd16eb7f6d253cc413cfbe62c6cbd7210fa6cf83c51b20b3216c86871c",
           "category": "財政政策",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "法國財長勒斯庫爾回應評級下調：確保預算安全已刻不容緩",
-          "summary_zh": "針對標普調降信評展望，法國財政部長勒斯庫爾（Roland Lescure）表示標普的評估說明確保財政預算平衡與安全具有極大迫切性，法國經濟前景仍充滿不確定性。",
-          "event_time": "2026-11-28T05:20:02+08:00"
+          "headline_zh": "美財長貝森特與英國財相希利會晤，深化經濟合作並持續制裁伊朗",
+          "summary_zh": "美國財政部長貝森特（Scott Bessent）與英國財政大臣希利（John Healey）會面，討論促進勞工與農業機會等雙邊經濟優先事項；貝森特並透過社群平台強調將持續切斷伊朗威脅全球安全的財政資源。",
+          "event_time": "2026-12-01T04:30:55+08:00"
+        },
+        {
+          "source_id": "1fabef25f5d78575539752959caaae00252c5f27146036d1049f80e50ed4eb79",
+          "category": "財政政策",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "泰晤士水務債權人注資逾10億英鎊協助解決歷史營運困境",
+          "summary_zh": "英國泰晤士水務（Thames Water）債權人將資金支持方案提高至超過10億英鎊，以因應其面臨的巨額財務壓力並避免公共基礎設施危機惡化。",
+          "event_time": "2026-12-01T06:09:20+08:00"
         }
       ]
     },
     {
       "category": "經濟",
       "news": [
-        {
-          "source_id": "dd7ed2f62dec9ad1bf9a8f6cde4fe27e99ff6618ab72ab2fccd05646897dd80d",
-          "category": "經濟",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "法國11月調和消費者物價指數（HICP）年增率放緩至3.2%",
-          "summary_zh": "法國11月HICP年增率初值自前月的3.7%降至3.2%，低於預期的3.6%；月增率降至-0.7%，顯示能源與消費品降溫帶動整體通膨放緩。",
-          "event_time": "2026-11-27T15:45:21+08:00"
-        },
-        {
-          "source_id": "4363aead14fe3abf3587be95fdb7cd8a4de95b5a37083e84a254fa5d0225ed3c",
-          "category": "經濟",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "法國第三季GDP終值下修為萎縮0.2%陷入負成長",
-          "summary_zh": "法國第三季實質國內生產毛額（GDP）季減0.2%，較修正前的-0.1%進一步下修，確認經濟陷入收縮，凸顯歐元區核心國家增長動能疲軟。",
-          "event_time": "2026-11-27T15:45:21+08:00"
-        },
-        {
-          "source_id": "7c8e669d084c8919bc6192720d9daf5d929af62052fc00c079c926eace7e6558",
-          "category": "經濟",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "西班牙11月調和CPI年增率初值放緩至4.1%",
-          "summary_zh": "西班牙11月HICP年增率由前月的4.9%回落至4.1%，顯著低於市場預期的4.7%，歐元區主要經濟體通膨壓力呈現廣泛降溫。",
-          "event_time": "2026-11-27T16:00:00+08:00"
-        },
-        {
-          "source_id": "fbc8991862f387da4c6c4fd29128c3be9704c1f23f2b4d878c90abf69ab73ae2",
-          "category": "經濟",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "德國11月季調後失業人數增加9,000人高於預期",
-          "summary_zh": "德國11月季調後失業人數增加9,000人，高於市場預期的4,500人，失業率維持在6.4%，顯示歐洲最大經濟體的勞動市場持續承壓。",
-          "event_time": "2026-11-27T16:55:01+08:00"
-        },
-        {
-          "source_id": "65b1ee8b9228cbf6d300a925bb52f928f8043e7795ac3cfe14d5a39f190dc130",
-          "category": "經濟",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "OPEC+消息人士透露已就2027年第一季維持產量目標不變達成原則協議",
-          "summary_zh": "三位消息人士指出，石油輸出國組織與盟國（OPEC+）原則上同意在2027年第一季維持現行石油生產配額目標不變，有助穩定國際原油供需預期。",
-          "event_time": "2026-11-27T17:18:32+08:00"
-        },
-        {
-          "source_id": "b36a6ac57c6ddd3aad031d12358f223b81da845b84f0acdab87f7f005c6e5550",
-          "category": "經濟",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "伊拉克正與OPEC商討調高產油上限並提升產能",
-          "summary_zh": "伊拉克石油部長表示該國產能將持續增加，且正與OPEC談判以調高生產上限；政府同時強調非國有石油公司（SOMO）管道的石油銷售皆屬走私。",
-          "event_time": "2026-11-27T20:49:08+08:00"
-        },
-        {
-          "source_id": "a128bc59853248bfe44399f7a7530517101c00cacfbb25b1c8865b99e263cd50",
-          "category": "經濟",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "美國10月商品貿易逆差擴大至1,495億美元遠遜預期",
-          "summary_zh": "美國公布最新商品貿易帳初值為逆差1,495億美元，超出市場預期的逆差1,360億美元及前值1,350.8億美元，進出口逆差擴大恐拖累第四季GDP淨出口表現。",
-          "event_time": "2026-11-27T21:30:00+08:00"
-        },
-        {
-          "source_id": "cc72e25dfff88f7a41b44e726fa4fb219a9057148e3c7efb431d8fe7c1e0787c",
-          "category": "經濟",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "美國10月躉售庫存初值月增0.9%高於預期",
-          "summary_zh": "美國10月躉售庫存初值月增0.9%，高於預期的0.5%，零售庫存（扣除汽車）亦月增0.6%，反映企業庫存持續累積。",
-          "event_time": "2026-11-27T21:30:00+08:00"
-        },
-        {
-          "source_id": "4e5363b0c4f4713c057dec4b930bf627911741ae4a74554520cfef1cbb471e41",
-          "category": "經濟",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "OPEC+在週日會議中決定維持現行石油產量目標不變",
-          "summary_zh": "阿爾及利亞能源部聲明指出，OPEC+於週日會議上決定維持目前的石油產量目標，暫不進行增減產調整，符合市場預期並穩定能源供應展望。",
-          "event_time": "2026-11-30T02:06:03+08:00"
-        },
         {
           "source_id": "2103e00d38f153f51c9f0118ae07ac9b5dc36a43625cd730a9918e0323f9c0e3",
           "category": "經濟",
@@ -362,6 +225,51 @@
           "headline_zh": "西班牙總理桑傑士致電人民黨黨魁費霍承認大選敗選",
           "summary_zh": "西班牙總理桑傑士（Pedro Sanchez）致電保守派人民黨（PP）黨魁費霍（Alberto Nunez Feijoo）承認大選敗選，西班牙政局將迎來政黨輪替與組閣進程。",
           "event_time": "2026-11-30T06:06:52+08:00"
+        },
+        {
+          "source_id": "803f0e5ebb4a1fae051661639d4d96d02c13866eeace19e59d30d1b08bdc1097",
+          "category": "經濟",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "中國11月官方製造業PMI為49.4，非製造業持平於49.7",
+          "summary_zh": "中國國家統計局公布11月製造業PMI由10月的49.3小幅回升至49.4，非製造業PMI持平於49.7，綜合PMI為50.0，顯示整體景氣仍處於榮枯線邊緣徘徊。",
+          "event_time": "2026-11-30T09:30:19+08:00"
+        },
+        {
+          "source_id": "903f8aef0e829b95bb7ebac5311e8ef43c1c42fda16787bdf535ec0f9b75a5a9",
+          "category": "經濟",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "德國11月CPI年增率初值放緩至2.6%，符合市場通膨降溫預期",
+          "summary_zh": "德國11月消費者物價指數（CPI）初值年增2.6%，調和消費者物價指數（HICP）年增2.7%，月減0.6%，反映歐元區最大經濟體的物價壓力持續緩和。",
+          "event_time": "2026-11-30T21:00:03+08:00"
+        },
+        {
+          "source_id": "da21e98e483208596796f6bf6b2faf61624be18dfda4601ec7556b2b39964d24",
+          "category": "經濟",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "加拿大第三季年化GDP成長2.2%超出預期，但單月經濟現萎縮",
+          "summary_zh": "加拿大第三季折合年率GDP增長2.2%，優於市場預期的1.5%；然而最新單月GDP呈現月減0.3%，反映下半年經濟動能出現分化。",
+          "event_time": "2026-11-30T21:30:01+08:00"
+        },
+        {
+          "source_id": "2cd880cfcbd1642ccb0ce295da46e0f94869de337a20c6c736ce42f883385913",
+          "category": "經濟",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "美國11月芝加哥PMI升至57.4強於預期",
+          "summary_zh": "美國11月芝加哥採購經理人指數（PMI）自前月的55.3上升至57.4，高於市場預期的55.0，展現中西部製造與商業活動強勁擴張。",
+          "event_time": "2026-11-30T22:45:00+08:00"
+        },
+        {
+          "source_id": "e3a33ac23b5c7403d8eafe6a32816667e5e0c901f7968b141625966a0f40418f",
+          "category": "經濟",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "美國多部會聯合示警在中國營運風險，直指北京法令使投資環境惡化",
+          "summary_zh": "美國國務院等多個政府部門發布聯合指引，警告美國企業在中國面臨重大風險，指出北京今年頒布的法令大幅惡化投資環境，企業恐因遵循美方制裁或遷移供應鏈而遭中方處罰甚至資產凍結。",
+          "event_time": "2026-12-01T04:02:26+08:00"
         }
       ]
     },
@@ -369,367 +277,61 @@
       "category": "戰爭",
       "news": [
         {
-          "source_id": "a5f668fdb0434ce8d932dc418b39b951d546847f5506bd4b318e86b682538673",
+          "source_id": "4614b7ef955927625605ccdd8fd54f42b7db8afaf57dafc3267c4bf4578b334f",
           "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地南部城市發布安全威脅警報，隨後宣布危機解除",
-          "summary_zh": "沙烏地阿拉伯防衛部門針對南部阿卜哈（Abha）與海米斯穆謝特（Khamis Mushait）發布空襲防禦威脅警告，隨後通報威脅已排除。",
-          "event_time": "2026-11-27T06:10:29+08:00"
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "伊拉克傳出考慮暫停OPEC成員資格後官方緊急澄清否認",
+          "summary_zh": "市場傳出伊拉克因尋求提高產量配額至每日590萬桶未果而考慮暫停OPEC成員資格，隨後伊拉克石油部發聲明強烈否認，強調無意退群且與沙烏地無分歧；沙烏地能源部長亦出面駁斥OPEC分裂傳言。",
+          "event_time": "2026-11-30T20:02:55+08:00"
         },
         {
-          "source_id": "60fc812a0daf829d53c292e31e797e14e20e6e460baeed7c7e45a858841b6b6d",
+          "source_id": "58a285ffd7e27316abc3cfbdf279cff2d2449b10cfb885b96ad21320e568f5a8",
           "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "駭客成功入侵美國空軍Cloud One旗艦雲端運算平台",
-          "summary_zh": "消息指出駭客已成功滲透美國空軍關鍵核心雲端系統Cloud One，造成美軍國防運算與資訊安全重大漏洞，國防資安風險拉警報。",
-          "event_time": "2026-11-27T19:00:26+08:00"
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "歐盟與北約代表團抵達基輔磋商和平談判與復興計畫",
+          "summary_zh": "烏克蘭談判代表透露，歐盟與北約（NATO）代表團已抵達基輔，就未來和平會談框架及烏克蘭戰後繁榮計畫展開深入討論。",
+          "event_time": "2026-11-30T21:46:37+08:00"
         },
         {
-          "source_id": "d9a1f15dfecbfa5a47a6a755b27419884059f6537d0e2925516e40e059fb1479",
+          "source_id": "1eb7fc9d01b1151bcd3261a01c92bb8458ef9ab23df23ac2f19c070657e0c914",
           "category": "戰爭",
           "importance_score": 5,
           "highlight": true,
-          "headline_zh": "伊朗官方證實油輪在荷姆茲海峽未授權航道觸雷",
-          "summary_zh": "伊朗革命衛隊海軍指出，一艘油輪在鄰近荷姆茲海峽、阿曼北部加南島（Ghanam Island）的「未經授權」航道上觸礁水雷，加劇國際原油航道安全風險與戰略航運恐慌。",
-          "event_time": "2026-11-27T19:17:29+08:00"
+          "headline_zh": "美軍於荷姆茲海峽打擊伊朗海上無人機，油輪遭砲火襲擊爆炸",
+          "summary_zh": "美軍證實前一日在荷姆茲海峽（Strait of Hormuz）打擊了一艘伊朗海上無人機；同時英國海事貿易行動辦公室（UKMTO）接獲通報，一艘油輪在阿曼哈薩伯（Khasab）外海通過海峽時遭拋射物擊中並發生爆炸，波斯灣航運緊張情勢急遽升溫。",
+          "event_time": "2026-12-01T00:24:36+08:00"
         },
         {
-          "source_id": "6f544208d7361e337b8103188b65e37199fe3f98ecd4aa2ca389ccdb3f089520",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "沙烏地領導之聯軍成功攔截鎖定首都利雅德的無人機攻擊",
-          "summary_zh": "沙烏地阿拉伯聯軍成功攔截朝向首都利雅德（Riyadh）襲擊的武裝無人機，民防部門隨後對東部省及阿爾哈吉（Al Kharj）發布警報，凸顯區域衝突擴散對中東石油重鎮的威脅。",
-          "event_time": "2026-11-27T19:25:13+08:00"
-        },
-        {
-          "source_id": "fc9de9fca05cb6aea08ebb727c1e98f51911dda4460168d4568ed3045506b72a",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "伊朗革命衛隊空天部隊司令警告敵人應對海空兩域打擊做好準備",
-          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）空天部隊指揮官穆薩維（Mousavi）發表強硬警告，宣告針對敵對勢力的海空聯合反擊即將展開，荷姆茲海峽與周邊空域衝突一觸即發。",
-          "event_time": "2026-11-27T23:01:10+08:00"
-        },
-        {
-          "source_id": "102e6a3be525c2aff817ee0b93ccb02d146d9c53c38a1ec704c51a39c3c6afca",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "烏克蘭向國際盟友提交黑海糧食出口停火提議且拒絕單獨納入俄羅斯石油",
-          "summary_zh": "烏克蘭外交部長表示已向盟友提出黑海糧食出口停火方案；針對俄羅斯要求將石油海運納入協議，烏方強調石油運輸只能作為更大規模全面能源停火協議的一部分，談判博弈持續進行。",
-          "event_time": "2026-11-27T23:03:02+08:00"
-        },
-        {
-          "source_id": "e5e0bdc74e9c34a665e8ababe6b0cfd1efc08f97330bfc6e491321a6418a4b7d",
+          "source_id": "5a9dffb0bccb4469a40f6aa7c4613700f23f8fb3cc919f69759d1be7cba210a0",
           "category": "戰爭",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "普丁親赴北德文斯克主持海軍核動力多用途潛艦部隊發展會議",
-          "summary_zh": "俄羅斯總統普丁（Vladimir Putin）赴北德文斯克造船廠召開海軍核子潛艦部隊戰略發展會議，顯示俄羅斯在戰事膠著之際強化戰略核威懾與深海投射能力。",
-          "event_time": "2026-11-27T23:27:13+08:00"
+          "headline_zh": "俄羅斯貨輪「波羅的海領袖號」疑遭無人機及小艇襲擊後沉沒",
+          "summary_zh": "多方消息指出，俄羅斯貨輪「波羅的海領袖號」（Baltic Leader）疑似在地中海靠近埃及沿海遭不明來源小型攻擊艇與無人機擊中後沉沒。",
+          "event_time": "2026-12-01T03:15:00+08:00"
         },
         {
-          "source_id": "7e76f6f8feaa407dd7fd0f65f68fbc43e979bec62032355f2032b2d242c9c82a",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "俄羅斯指責拉脫維亞向烏克蘭無人機開放領空並揚言採取報復措施",
-          "summary_zh": "俄羅斯外交部指控拉脫維亞開放領空供烏克蘭無人機過境攻擊俄境內目標，並宣布俄方保留對該北約成員國採取反制措施的權利，升高東歐地緣對抗風險。",
-          "event_time": "2026-11-28T00:44:22+08:00"
-        },
-        {
-          "source_id": "ad032f8e11c91b948a0c9127b85037d1c47508548e7d434d87b887d5909d6d7f",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "美軍中央司令部在阿曼灣以精準彈藥擊中自伊朗啟航之突破封鎖商船",
-          "summary_zh": "美國中央司令部（US CENTCOM）證實，美軍戰機發射精準導引彈藥擊中懸掛帛琉國旗的「太平洋弓箭手號」（M/V Pacific Archer）艦尾，因該船自伊朗港口啟航並試圖強行突破美方封鎖，中東軍事行動直接升級。",
-          "event_time": "2026-11-28T00:57:29+08:00"
-        },
-        {
-          "source_id": "8e4049b0ca95e9139a4a19a12dca2d55dc7c7b9b1c91030f11139035feb197f4",
+          "source_id": "1a8c2d353ac14aa7806b6d14385518864275bb925395bcbf2226a05d6e3769e0",
           "category": "戰爭",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "俄羅斯前往利比亞的第二支艦隊在地中海軍艦沉沒後返航",
-          "summary_zh": "消息人士指出，在11月22日俄軍艦艇遭擊沉後，原定前往利比亞的第二支俄羅斯海軍艦隊已在地中海調頭折返，顯示其在地中海海上行動受挫。",
-          "event_time": "2026-11-28T01:46:00+08:00"
-        },
-        {
-          "source_id": "1b2975e072f95ddfc81d3347052a7c975a0103b3ceda95e7d1df1f426f2198e7",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "沙烏地領導之聯軍攔截並摧毀胡塞武裝射向利雅德之巡弋飛彈",
-          "summary_zh": "葉門胡塞武裝向沙烏地阿拉伯首都利雅德（Riyadh）發射巡弋飛彈遭到攔截，顯示葉門衝突擴大並對沙國核心城市構成直接威脅，推升中東地緣政治風險溢價。",
-          "event_time": "2026-11-28T11:12:03+08:00"
-        },
-        {
-          "source_id": "7da178198cde2f631ea899c1967738e9b46adacbc6f9a39a4666009ec517701b",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "英國海事貿易行動辦公室回報葉門拜勒哈夫西南海域發生安全事件",
-          "summary_zh": "英國海事貿易行動辦公室（UKMTO）接獲通報，葉門拜勒哈夫（Balhaf）西南方64海浬處發生海上安全事件，凸顯亞丁灣及紅海周邊航運風險持續升溫。",
-          "event_time": "2026-11-28T15:50:34+08:00"
-        },
-        {
-          "source_id": "412e7c4af137470c4984c98429a9e981b093684f6928a6a8b05fc11de1d28fa8",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "UKMTO：貨船船長回報武裝未授權人員登船",
-          "summary_zh": "貨船船長回報在葉門外海遭未經授權的武裝人員強行登船，紅海周邊商船遭遇登檢與劫持風險顯著增加。",
-          "event_time": "2026-11-28T15:50:59+08:00"
-        },
-        {
-          "source_id": "2896a39f72fd44bb00d54ba49ea9201e8b4b2a0a786478cc87074bdaab7bc707",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "UKMTO：未授權人員已控制該貨船",
-          "summary_zh": "武裝人員進一步控制該艘貨船，航運安全形勢惡化，對行經紅海與亞丁灣航道的國際航運保險費率造成上行壓力。",
-          "event_time": "2026-11-28T15:51:18+08:00"
-        },
-        {
-          "source_id": "f7be6d5bdf5ea83d4c2ee80ad906c9abec8ad62abe05adcf124ae332fb97d3d7",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地民防部門對吉贊潛在威脅發布警告",
-          "summary_zh": "沙烏地民防部門針對南部重要能源基地吉贊（Jazan）發布潛在威脅警報，市場對沙國煉油設施遇襲產生短暫擔憂。",
-          "event_time": "2026-11-28T16:14:00+08:00"
-        },
-        {
-          "source_id": "d7d92900753f2df2f84da71664a84cf8d23bea70a49b527be4a437e67c7fd832",
-          "category": "戰爭",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "沙烏地民防部門：吉贊地區危機已解除",
-          "summary_zh": "民防部門隨後宣布吉贊地區的威脅警報解除，暫時平息市場對南部設施即時損害的疑慮。",
-          "event_time": "2026-11-28T16:16:59+08:00"
-        },
-        {
-          "source_id": "2e2026c4da14745c781de3565cfae08b056f03b318bf2bdf06d98b13893b7bfd",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍攔截並摧毀胡塞武裝射向南部地區之彈道飛彈",
-          "summary_zh": "沙烏地防空部隊攔截胡塞武裝向南部發射的彈道飛彈，展現持續的高強度空中防禦態勢。",
-          "event_time": "2026-11-28T17:26:38+08:00"
-        },
-        {
-          "source_id": "7915340042a5ac4be21da8716310eab7814056acf74d7b5a8857b91624bec1b0",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "伊朗最高領袖顧問在伊拉克關閉邊界後警告其勿淪為川普的工具",
-          "summary_zh": "在伊拉克關閉邊界關卡後，伊朗最高領袖顧問發文警告伊拉克不要成為川普（Donald Trump）的政治工具，顯示美伊在中東代理人競爭中地緣政治緊張升溫。",
-          "event_time": "2026-11-28T19:19:45+08:00"
-        },
-        {
-          "source_id": "106d6fae2c6ea0e7e11b16ce5bfc7f4f53a58357b7e9be0538bdb844a93ac39b",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地民防部門再次對吉贊市發出可能面臨威脅之警告",
-          "summary_zh": "吉贊市再度面臨潛在空中威脅並發布警報，反映胡塞武裝針對該區域的攻擊頻率相當密集。",
-          "event_time": "2026-11-28T21:59:17+08:00"
-        },
-        {
-          "source_id": "86e7ebe9d1bfd6de07132efe7554ef036a30e7822b41067c368d0c79f32e7780",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "UKMTO：登船之武裝人員已離開貨船，船員平安",
-          "summary_zh": "此前在葉門外海登船的武裝人員已經離艦，全體船員安全無恙，航運遭實質劫持扣押的風險暫告落幕。",
-          "event_time": "2026-11-28T22:05:48+08:00"
-        },
-        {
-          "source_id": "ba0807289e2aaacff21e4c973410d67a4ee73591381c8720b25e066d99fd4c5b",
-          "category": "戰爭",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "沙烏地民防部門：吉贊市威脅警報解除",
-          "summary_zh": "沙烏地官方宣布吉贊市當前威脅已經解除，當地運作逐步恢復正常。",
-          "event_time": "2026-11-28T22:06:11+08:00"
-        },
-        {
-          "source_id": "02ba2e85f10d542c2c8ea17c8c10980881f9902e6b8f2a5ffd45a067b2a416c8",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍攔截並摧毀胡塞武裝射向舒蓋格的彈道飛彈",
-          "summary_zh": "沙烏地聯軍成功攔截胡塞武裝朝舒蓋格（Al-Shugaiq）發射的彈道飛彈，該地為重要海水淡化與能源設施所在地。",
-          "event_time": "2026-11-28T22:10:20+08:00"
-        },
-        {
-          "source_id": "4c0617d397e34fef8f442450213a46d8763be655fad5725338fab72f7e7b5560",
-          "category": "戰爭",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍：飛彈碎片掉落未造成平民傷亡",
-          "summary_zh": "攔截造成的飛彈殘骸掉落未造成平民傷亡，關鍵基礎設施運作保持正常。",
-          "event_time": "2026-11-28T22:10:34+08:00"
-        },
-        {
-          "source_id": "a546c42e03f1846260b7318fab30199d51124dcbaa4322ca886380f2972c3351",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍：將對針對平民的攻擊企圖展開報復",
-          "summary_zh": "沙烏地聯軍發出嚴厲警告，強調將對鎖定平民設施的攻擊展開報復性軍事行動，使中東戰事面臨進一步升級風險。",
-          "event_time": "2026-11-28T22:11:01+08:00"
-        },
-        {
-          "source_id": "90c0413d5b80d4b52cf60d265e4aa81c9e56c8c8dfc9b290247368af53a51276",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "烏克蘭軍方襲擊俄羅斯羅斯托夫煉油廠及多處設施",
-          "summary_zh": "烏克蘭國防部表示襲擊了俄羅斯羅斯托夫（Rostov）煉油廠，以及位於薩馬拉（Samara）和巴什科爾托斯坦（Bashkortostan）的其他設施，可能持續衝擊俄國原油加工與成品油供應。",
-          "event_time": "2026-11-28T23:37:23+08:00"
-        },
-        {
-          "source_id": "07ddaf345b361f0d25a2d027e17ae15c1bc4e4a6ba2ea1ce8fdda68c795e3fb7",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "葉門胡塞武裝聲稱襲擊沙烏地利雅德機場",
-          "summary_zh": "胡塞武裝宣稱對沙烏地阿拉伯首都利雅德機場發動襲擊，若造成實質停運將嚴重衝擊中東航空與物流樞紐，推升避險情緒。",
-          "event_time": "2026-11-29T03:40:53+08:00"
-        },
-        {
-          "source_id": "9e605d0df86db35e701a24cd1703ae29ef969e03dce48026abe8944196089748",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "葉門胡塞武裝聲稱襲擊沙烏地吉贊煉油廠",
-          "summary_zh": "胡塞武裝聲稱擊中沙烏地阿美（Saudi Aramco）旗下的吉贊煉油廠，直接威脅全球原油提煉與供應安全，帶動國際油價風險溢價。",
-          "event_time": "2026-11-29T03:41:20+08:00"
-        },
-        {
-          "source_id": "3ec2696d4d8f6cdfc00afdfebf23db6b7bac6aafa22a749be33cf97a65cfa98b",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "葉門胡塞武裝：攻擊沙烏地南部兩座發電廠",
-          "summary_zh": "胡塞武裝宣布攻擊沙烏地南部兩座發電設施，顯示民生與能源基礎設施成為重點打擊目標，地緣衝突情勢嚴峻。",
-          "event_time": "2026-11-29T03:41:58+08:00"
-        },
-        {
-          "source_id": "26e9d993505732a6f361cb096c97127a5cb8090c9525dd6eb3dcfdf4150df88d",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍攔截並摧毀胡塞武裝射向南部之兩枚飛彈",
-          "summary_zh": "沙烏地聯軍確認再次攔截並摧毀胡塞武裝發射的兩枚飛彈，防禦系統持續運作以降低實體損害。",
-          "event_time": "2026-11-29T03:41:58+08:00"
-        },
-        {
-          "source_id": "98b5cb9a6615f135e421c7c0a3233d8167a1bd511ee5a1bdc3955feac3f76c8c",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "華盛頓郵報：伊朗曾利用馬斯克的星鏈網路支援對美攻擊",
-          "summary_zh": "《華盛頓郵報》（Washington Post）報導指出伊朗曾利用星鏈（Starlink）衛星網路協助針對美軍的攻擊行動，引發對關鍵民間通訊技術軍事化及美國對伊朗監管政策的關注。",
-          "event_time": "2026-11-29T05:03:16+08:00"
-        },
-        {
-          "source_id": "d7f48d88ba09d035ccbbb8056ecf1873b8ec1f79698245875dcb0ad355a4fb6f",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "伊朗軍方回報油輪在荷姆茲海峽附近未經授權航道觸雷起火",
-          "summary_zh": "伊朗通訊社引述軍方消息稱一艘油輪在荷姆茲海峽（Strait of Hormuz）附近未經許可的航道觸雷引發火災，全球關鍵原油咽喉要道航行安全風險急劇升高，對國際原油市場造成重大衝擊預期。",
-          "event_time": "2026-11-29T05:27:13+08:00"
-        },
-        {
-          "source_id": "5d51e0a5905937d0e3581885943dab7664df4f0e5ee841f3c6a1921c943a8ae8",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "沙烏地民防部門對哈薩與布蓋格省發布潛在威脅警告",
-          "summary_zh": "沙烏地民防部門向哈薩（Al Ahsa）與世界最大原油加工中心所在地布蓋格（Abqaiq）發布潛在威脅警告，市場對全球原油核心供應心臟可能遇襲極度敏感。",
-          "event_time": "2026-11-29T06:14:51+08:00"
-        },
-        {
-          "source_id": "eb1d4931ebe31dd06c5e623fe7c4647f131e8eee820bf01f812416626007f02b",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地民防部門：哈薩與布蓋格省威脅警報解除",
-          "summary_zh": "官方隨後確認哈薩及布蓋格省的警報解除，市場對世界最大原油處理設施遭受實體破壞的擔憂暫時獲得緩解。",
-          "event_time": "2026-11-29T06:21:05+08:00"
-        },
-        {
-          "source_id": "dca675818f85ebebd0a242f73f906dd998b8394d269656791b4145fcb82de172",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地民防部門在社群平台發文警告利雅德市存在潛在風險",
-          "summary_zh": "沙烏地阿拉伯民防部門在社交平台X上發布安全警告，提醒首都利雅德市面臨潛在空襲風險。",
-          "event_time": "2026-11-29T07:41:14+08:00"
-        },
-        {
-          "source_id": "b35417500385e12a0f775342bc18c3eb56ed651c93075127e8c6f57a0aebf0e2",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "沙烏地領導之聯軍攔截並摧毀葉門青年運動向利雅德發射的彈道飛彈",
-          "summary_zh": "沙烏地領導的多國聯軍宣布，成功攔截並摧毀葉門青年運動（Houthis）朝沙國首都利雅德（Riyadh）發射的彈道飛彈，葉門戰火威脅沙國核心政經中樞。",
-          "event_time": "2026-11-29T08:09:50+08:00"
-        },
-        {
-          "source_id": "1d86351ecce2054cf17bf3d236b2f362a5dedec31420b6483e601188aaf5e2aa",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "葉門青年運動宣稱襲擊沙烏地吉達港，沙方尚未證實",
-          "summary_zh": "葉門青年運動聲稱擊中沙烏地阿拉伯紅海重要港口吉達港（Jeddah port），目前沙國官方尚未證實此攻擊事件。",
-          "event_time": "2026-11-30T03:02:00+08:00"
-        },
-        {
-          "source_id": "7040986933fd9702e09685fe33a0dd217032e3512eac29b6b64c007b14738412",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "葉門青年運動宣稱襲擊沙烏地東部省兩座天然氣廠",
-          "summary_zh": "葉門青年運動聲稱對沙烏地阿拉伯東部省的兩座天然氣處理設施發動攻擊，直接威脅全球關鍵能源基礎設施。",
-          "event_time": "2026-11-30T03:03:49+08:00"
-        },
-        {
-          "source_id": "65f916ae9eab816a40f6245a4e818673f71445cfc64960b3772b4ff0fdd3c60e",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍攔截並摧毀青年運動向西部省發射的三枚巡弋飛彈",
-          "summary_zh": "沙烏地多國聯軍表示，成功攔截並摧毀葉門青年運動朝沙國西部省方向發射的三枚巡弋飛彈。",
-          "event_time": "2026-11-30T04:16:17+08:00"
-        },
-        {
-          "source_id": "15b3251b0d358be490ec7135838a321fd15c59601d9ca5048f8ec0a47fbd1dbd",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "伊朗革命衛隊稱一艘違規油輪在荷姆茲海峽觸雷起火",
-          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）表示，一艘「違規」油輪在荷姆茲海峽（Strait of Hormuz）附近海域觸發水雷後起火燃燒，加劇中東原油海運通道的安全疑慮及地緣政治風險溢價。",
-          "event_time": "2026-11-30T04:17:47+08:00"
+          "headline_zh": "金正恩搭乘專列出訪中國，外界關注與美中地緣協調",
+          "summary_zh": "北韓領導人金正恩（Kim Jong Un）啟程搭火車赴中國進行訪問，南韓情報機構研判金正恩可能在訪中期間協調對美訊息。",
+          "event_time": "2026-12-01T05:12:03+08:00"
         }
       ]
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 13660,
-    "candidatesTokenCount": 474,
-    "totalTokenCount": 14134,
+    "promptTokenCount": 6001,
+    "candidatesTokenCount": 446,
+    "totalTokenCount": 6447,
     "promptTokensDetails": [
       {
         "modality": "TEXT",
-        "tokenCount": 13660
+        "tokenCount": 6001
       }
     ],
     "serviceTier": "standard"

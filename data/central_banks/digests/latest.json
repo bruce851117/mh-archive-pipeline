@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T07:41:09.259641+08:00",
+  "generated_at": "2026-12-01T07:40:45.002393+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-09-01T07:41:09.259641+08:00",
-  "period_end": "2026-11-30T07:41:09.259641+08:00",
+  "period_start": "2026-09-02T07:40:45.002393+08:00",
+  "period_end": "2026-12-01T07:40:45.002393+08:00",
   "lookback_days": 90,
   "voter_version": "2026-09-09",
   "model": "gemini-3.8-flash",
-  "input_headline_count": 4079,
-  "talk_count": 312,
+  "input_headline_count": 4097,
+  "talk_count": 308,
   "central_banks": [
     {
       "central_bank": "FED",
@@ -1651,7 +1651,7 @@
             },
             {
               "date": "2026-09-02",
-              "summary_zh": "表示通膨趨向走低且預期受控，殖利率上升反映強勁經濟與投資需求而非通膨展望，並希望分析更多數據後再做決策。",
+              "summary_zh": "威廉斯表示殖利率上升主因經濟強勁與投資需求而非通膨，通膨雖呈放緩趨勢但關稅與中東局勢帶來風險，需評估更多數據以達成2%物價目標。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -3640,71 +3640,6 @@
                   "time": "2026-09-23T22:06:23+08:00",
                   "central_bank": "FED",
                   "headline": "Fed's Barr: Inflation is not clearly trending toward our target in a timely way; economic growth is strong, the labor market is solid."
-                }
-              ]
-            },
-            {
-              "date": "2026-09-01",
-              "summary_zh": "表示通膨仍過高且持續存在風險，就業穩定且AI投資提振成長，若通膨短期內未見放緩將是升息時機。",
-              "topics": {
-                "economy": "",
-                "inflation": "",
-                "labor_market": "",
-                "monetary_policy": "",
-                "interest_rates": "",
-                "balance_sheet": ""
-              },
-              "source_ids": [
-                "c9d187fb544aeda4cc10a86e49052ad4cd6d69c0388c9c3c5057eb13ecaa7452",
-                "a4320f61032f30a44c0e5916d61784e1ecb1ab4182f4f573bb6622241af3bf21",
-                "a939d3807200fc0cd4b3a34a33aba3ab5f490c45db50e21615976eb5a7220be4",
-                "fb5278d7c0eed6c08c3b1ddf473a75be561bfe69dbbf9b13648443a81acd2268",
-                "9750da5d6d6e27e092f2d0132eed35f2641c5d9c365fdbaf300d61e3f0f03534",
-                "67209deac452ff90833cf61bf416e53c9e5bfab74ef9029e0dea5adaae81bd9e",
-                "5492f10430f151403bb8fdfd7d156180e8c04fc3af3d861fe977910ba6334aef"
-              ],
-              "source_headlines": [
-                {
-                  "id": "c9d187fb544aeda4cc10a86e49052ad4cd6d69c0388c9c3c5057eb13ecaa7452",
-                  "time": "2026-09-01T21:05:14+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Barr: Inflation remains too high."
-                },
-                {
-                  "id": "a4320f61032f30a44c0e5916d61784e1ecb1ab4182f4f573bb6622241af3bf21",
-                  "time": "2026-09-01T21:05:31+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Barr: I favour steady rates if confident inflation is moderating."
-                },
-                {
-                  "id": "a939d3807200fc0cd4b3a34a33aba3ab5f490c45db50e21615976eb5a7220be4",
-                  "time": "2026-09-01T21:05:42+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Barr: The labor market is stable with low unemployment."
-                },
-                {
-                  "id": "fb5278d7c0eed6c08c3b1ddf473a75be561bfe69dbbf9b13648443a81acd2268",
-                  "time": "2026-09-01T21:05:59+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Barr: The economy is growing solidly, boosted by artificial intelligence investment."
-                },
-                {
-                  "id": "9750da5d6d6e27e092f2d0132eed35f2641c5d9c365fdbaf300d61e3f0f03534",
-                  "time": "2026-09-01T21:06:08+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Barr: If inflation doesn't moderate soon, it will be time for an interest rate hike."
-                },
-                {
-                  "id": "67209deac452ff90833cf61bf416e53c9e5bfab74ef9029e0dea5adaae81bd9e",
-                  "time": "2026-09-01T21:06:18+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Barr: The persistence of inflation above target creates risks."
-                },
-                {
-                  "id": "5492f10430f151403bb8fdfd7d156180e8c04fc3af3d861fe977910ba6334aef",
-                  "time": "2026-09-01T21:42:30+08:00",
-                  "central_bank": "FED",
-                  "headline": "Fed's Barr: AI has a lots of potential, and lots of risk."
                 }
               ]
             }
@@ -12257,50 +12192,6 @@
                   "headline": "BoE: Chief economist Pill and MPC's Greene and Mann voted to raise rates to 4%"
                 }
               ]
-            },
-            {
-              "date": "2026-09-01",
-              "summary_zh": "認為利率略偏高後續再修正更為合適，近期經濟活動有所轉強，須避免通膨預期根植於明年的薪資協商。",
-              "topics": {
-                "economy": "",
-                "inflation": "",
-                "labor_market": "",
-                "monetary_policy": "",
-                "interest_rates": "",
-                "balance_sheet": ""
-              },
-              "source_ids": [
-                "f98c811bde226cc31d505843dde6aa20d5003e7792125511947eaf91e9dfee4f",
-                "5d2419b61f422d7a96311ae247bc2b34913dbf21d6b7232e2910fe4180e5afb8",
-                "63b58934ba67ddd5bf4a80442daf5132a8dfe76adc961636a304e89c1491257c",
-                "c00bb0dd6ff668fb0b8fb105058b9e0fe4b8c58927a8c1a79c0d5af9101d0df8"
-              ],
-              "source_headlines": [
-                {
-                  "id": "f98c811bde226cc31d505843dde6aa20d5003e7792125511947eaf91e9dfee4f",
-                  "time": "2026-09-01T23:04:51+08:00",
-                  "central_bank": "BOE",
-                  "headline": "BoE's Mann: It’s better for interest rates to be a little bit too high, and then of course, correct if necessary."
-                },
-                {
-                  "id": "5d2419b61f422d7a96311ae247bc2b34913dbf21d6b7232e2910fe4180e5afb8",
-                  "time": "2026-09-01T23:14:38+08:00",
-                  "central_bank": "BOE",
-                  "headline": "BoE's Mann: From the last MPC meeting to this one, we've seen somewhat stronger economic activity."
-                },
-                {
-                  "id": "63b58934ba67ddd5bf4a80442daf5132a8dfe76adc961636a304e89c1491257c",
-                  "time": "2026-09-01T23:25:13+08:00",
-                  "central_bank": "BOE",
-                  "headline": "BoE's Mann: Wage negotiation in Q1 is based on inflation in previous quarter."
-                },
-                {
-                  "id": "c00bb0dd6ff668fb0b8fb105058b9e0fe4b8c58927a8c1a79c0d5af9101d0df8",
-                  "time": "2026-09-01T23:26:09+08:00",
-                  "central_bank": "BOE",
-                  "headline": "BoE's Mann: I want to avoid inflation embedding into pay next year."
-                }
-              ]
             }
           ]
         },
@@ -13323,6 +13214,113 @@
           "active": true,
           "voter": true,
           "talks": [
+            {
+              "date": "2026-11-30",
+              "summary_zh": "拉加德指出融資成本上升將壓抑成長，面臨通膨上行與成長下行風險應保持謹慎政策，並強調必要時可設立新工具達成央行使命。",
+              "topics": {
+                "economy": "",
+                "inflation": "",
+                "labor_market": "",
+                "monetary_policy": "",
+                "interest_rates": "",
+                "balance_sheet": ""
+              },
+              "source_ids": [
+                "0ff2eca9c07c7e187f44885eee7e8db3145707c15be6a10ef43f451e2efb845c",
+                "23c4046e089b3b4d0edc2713b89c6ea8ce9373705ff9877e3abac8a81beaa0f8",
+                "7f9e64600e4f113f6eef7dcb7a59455814ef053e086339db15f3da6aa2f40984",
+                "daeda24e2e82514d1f20a78577e66faf69794a89a1b6dacfab8132498f1a06a9",
+                "c175e303e8546f3d571315c6e8e5af2b4f8a2aa05c021b58d70cebbb420eb5b4",
+                "04e2d26f4a56256a7c5d874aaa8c50cc8ee4e42f8fd0028040f4c6f568c0d8e0",
+                "99f7b9685d2be3df133f7cb607e56c159df3d3b6e4307cb1a90817941cf1735a",
+                "7068b7796186d02a26ca6d232bb0c7cfd1801c4e76f799ce10062fecd27046af",
+                "5908a75c5ebc03248a105f8b23bf0b985b1fb2e91ce28dcda2ee6babdf173d18",
+                "3c12f10e46405842caa1a70fea05fc7339394237313a78505fe5b875eb7ba699",
+                "4b62c218ac7ad0c5eaeb47485da332b0fed1eb27faf8f5458177b6473c11235d",
+                "503d2ac70b4faf849f2b2db3694e549c9b21bec28dbdb9543487dc6bc1890e62",
+                "666c245ab61c497a219b3acd4695df05973c277cf399e9c37eb3f2e46af54629"
+              ],
+              "source_headlines": [
+                {
+                  "id": "0ff2eca9c07c7e187f44885eee7e8db3145707c15be6a10ef43f451e2efb845c",
+                  "time": "2026-11-30T22:30:44+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB President Lagarde: growth in 2026 expected to exceed our September forecast"
+                },
+                {
+                  "id": "23c4046e089b3b4d0edc2713b89c6ea8ce9373705ff9877e3abac8a81beaa0f8",
+                  "time": "2026-11-30T22:31:01+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's President Lagarde: Higher financing costs are likely to weigh on growth in the coming months"
+                },
+                {
+                  "id": "7f9e64600e4f113f6eef7dcb7a59455814ef053e086339db15f3da6aa2f40984",
+                  "time": "2026-11-30T22:31:03+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB President Lagarde: increased financing costs likely to weigh on growth in coming months"
+                },
+                {
+                  "id": "daeda24e2e82514d1f20a78577e66faf69794a89a1b6dacfab8132498f1a06a9",
+                  "time": "2026-11-30T22:31:39+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB President Lagarde: Services have mostly rebounded from impact of Iran war"
+                },
+                {
+                  "id": "c175e303e8546f3d571315c6e8e5af2b4f8a2aa05c021b58d70cebbb420eb5b4",
+                  "time": "2026-11-30T22:31:41+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB President Lagarde: renewed rises in energy costs since late summer have hurt confidence, though they have recently eased"
+                },
+                {
+                  "id": "04e2d26f4a56256a7c5d874aaa8c50cc8ee4e42f8fd0028040f4c6f568c0d8e0",
+                  "time": "2026-11-30T22:31:43+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB President Lagarde: a cautious approach to policy choices remains suitable"
+                },
+                {
+                  "id": "99f7b9685d2be3df133f7cb607e56c159df3d3b6e4307cb1a90817941cf1735a",
+                  "time": "2026-11-30T22:31:46+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB President Lagarde: outlook remains uncertain, with upside inflation risks and downside growth risks"
+                },
+                {
+                  "id": "7068b7796186d02a26ca6d232bb0c7cfd1801c4e76f799ce10062fecd27046af",
+                  "time": "2026-11-30T22:31:49+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB President Lagarde: confidence and real incomes recovery, driven by falling energy prices and strong labour market, should support domestic demand"
+                },
+                {
+                  "id": "5908a75c5ebc03248a105f8b23bf0b985b1fb2e91ce28dcda2ee6babdf173d18",
+                  "time": "2026-11-30T22:31:50+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB President Lagarde: profit margin indicators to Q2 signal unit profits buffered rise in total costs"
+                },
+                {
+                  "id": "3c12f10e46405842caa1a70fea05fc7339394237313a78505fe5b875eb7ba699",
+                  "time": "2026-11-30T22:34:36+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's President Lagarde: Wages not showing material response to energy shock"
+                },
+                {
+                  "id": "4b62c218ac7ad0c5eaeb47485da332b0fed1eb27faf8f5458177b6473c11235d",
+                  "time": "2026-11-30T23:05:24+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's President Lagarde: Long-term yields are driven in part by global factors."
+                },
+                {
+                  "id": "503d2ac70b4faf849f2b2db3694e549c9b21bec28dbdb9543487dc6bc1890e62",
+                  "time": "2026-11-30T23:38:57+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's President Lagarde: If needed, we can create new tools to deliver on our mandate."
+                },
+                {
+                  "id": "666c245ab61c497a219b3acd4695df05973c277cf399e9c37eb3f2e46af54629",
+                  "time": "2026-11-30T23:39:15+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's President Lagarde: Those tools will be only used in accordance with conditions set by Governing Council"
+                }
+              ]
+            },
             {
               "date": "2026-11-18",
               "summary_zh": "歐洲經濟展現超乎預期的韌性，受到AI及財政政策支撐，但AI當前估值相當激進，未來勢必將面臨修正。",
@@ -15726,7 +15724,7 @@
             },
             {
               "date": "2026-09-02",
-              "summary_zh": "市場預期9月升息機率逾95%，德國今年GDP成長率有望達約1%。",
+              "summary_zh": "納格爾指出市場預期9月升息機率逾95%，並預估德國今年經濟成長率約為1%，須暫時容忍赤字上升。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -15765,36 +15763,6 @@
                   "time": "2026-09-02T15:02:32+08:00",
                   "central_bank": "ECB",
                   "headline": "ECB's Nagel: Germany on track for about 1% GDP growth this year"
-                }
-              ]
-            },
-            {
-              "date": "2026-09-01",
-              "summary_zh": "全球經濟維持增長，核心通膨放緩屬正面訊號且未見第二輪效應。",
-              "topics": {
-                "economy": "",
-                "inflation": "",
-                "labor_market": "",
-                "monetary_policy": "",
-                "interest_rates": "",
-                "balance_sheet": ""
-              },
-              "source_ids": [
-                "8fd28ca2cd8eb4e608b49b9839fbc4882d1c75808ddfce5413038ccbd88bd5f1",
-                "606419b6e81ceec6d4f0eeb876c75cf4b5638c4aab0bfef2b9fbf89fc5be887f"
-              ],
-              "source_headlines": [
-                {
-                  "id": "8fd28ca2cd8eb4e608b49b9839fbc4882d1c75808ddfce5413038ccbd88bd5f1",
-                  "time": "2026-09-01T20:36:34+08:00",
-                  "central_bank": "ECB",
-                  "headline": "ECB's Nagel: The global economy is on a growth path, despite the Middle East crisis."
-                },
-                {
-                  "id": "606419b6e81ceec6d4f0eeb876c75cf4b5638c4aab0bfef2b9fbf89fc5be887f",
-                  "time": "2026-09-01T20:39:35+08:00",
-                  "central_bank": "ECB",
-                  "headline": "ECB's Nagel: Easing in core and services inflation is good news, I am not seeing second-round effects on inflation."
                 }
               ]
             }
@@ -16870,29 +16838,6 @@
                   "headline": "ECB's Rehn: Can say we were in a good place on inflation given the latest shocks, signals situation not the same now"
                 }
               ]
-            },
-            {
-              "date": "2026-09-01",
-              "summary_zh": "警告地緣消耗戰可能使歐洲通膨在更長時間內維持高檔。",
-              "topics": {
-                "economy": "",
-                "inflation": "",
-                "labor_market": "",
-                "monetary_policy": "",
-                "interest_rates": "",
-                "balance_sheet": ""
-              },
-              "source_ids": [
-                "caa7eb22ed53cb9a1980d4aefacd1252e6c44af48f4c370b922909cfe48fb7d4"
-              ],
-              "source_headlines": [
-                {
-                  "id": "caa7eb22ed53cb9a1980d4aefacd1252e6c44af48f4c370b922909cfe48fb7d4",
-                  "time": "2026-09-01T12:10:44+08:00",
-                  "central_bank": "ECB",
-                  "headline": "‘Conflict of attrition’ in Iran could keep inflation high, ECB official Rehn warns - FT"
-                }
-              ]
             }
           ]
         },
@@ -17152,7 +17097,7 @@
             },
             {
               "date": "2026-09-02",
-              "summary_zh": "歐洲央行必須隨時準備進一步提高利率以應對物價壓力。",
+              "summary_zh": "馬克魯夫表示歐洲央行必須做好進一步升息的準備。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -17539,29 +17484,6 @@
                   "time": "2026-09-11T16:07:17+08:00",
                   "central_bank": "ECB",
                   "headline": "ECB's Kocher: Too early to say anything about next ECB decision."
-                }
-              ]
-            },
-            {
-              "date": "2026-09-01",
-              "summary_zh": "歐元區通膨近期面臨的上行風險有所增加。",
-              "topics": {
-                "economy": "",
-                "inflation": "",
-                "labor_market": "",
-                "monetary_policy": "",
-                "interest_rates": "",
-                "balance_sheet": ""
-              },
-              "source_ids": [
-                "eeeda890f87aa329867dd4fba7c89637603126730fea9ce9f1a060fa96556ecd"
-              ],
-              "source_headlines": [
-                {
-                  "id": "eeeda890f87aa329867dd4fba7c89637603126730fea9ce9f1a060fa96556ecd",
-                  "time": "2026-09-01T15:46:23+08:00",
-                  "central_bank": "ECB",
-                  "headline": "ECB's Kocher: Upside risks for Euro-Area inflation increased lately."
                 }
               ]
             }
@@ -18103,36 +18025,6 @@
                   "time": "2026-09-14T15:54:04+08:00",
                   "central_bank": "ECB",
                   "headline": "ECB's Simkus: Can't exclude action at any meeting."
-                }
-              ]
-            },
-            {
-              "date": "2026-09-01",
-              "summary_zh": "9月升息已屬明確，新的預測數據可能微幅上調利率路徑。",
-              "topics": {
-                "economy": "",
-                "inflation": "",
-                "labor_market": "",
-                "monetary_policy": "",
-                "interest_rates": "",
-                "balance_sheet": ""
-              },
-              "source_ids": [
-                "ce17f04a8e832400566d8298b12b64f09b7db6eac12546a3bccde40f15bea67d",
-                "a99c1edccbb3d3a2d8fa20a063077cfcafece50116306d7f4a9670498cebd09b"
-              ],
-              "source_headlines": [
-                {
-                  "id": "ce17f04a8e832400566d8298b12b64f09b7db6eac12546a3bccde40f15bea67d",
-                  "time": "2026-09-01T21:16:39+08:00",
-                  "central_bank": "ECB",
-                  "headline": "ECB's Simkus: It is clear that we should hike rates in September."
-                },
-                {
-                  "id": "a99c1edccbb3d3a2d8fa20a063077cfcafece50116306d7f4a9670498cebd09b",
-                  "time": "2026-09-01T21:17:25+08:00",
-                  "central_bank": "ECB",
-                  "headline": "ECB's Simkus: New projections are likely to move the rate path up a bit."
                 }
               ]
             }
@@ -18686,6 +18578,253 @@
           "active": true,
           "voter": true,
           "talks": [
+            {
+              "date": "2026-11-30",
+              "summary_zh": "植田和男表示核心通膨面臨上行風險且薪資成長可望持續，將持續評估過去升息對企業及金融情勢的緊縮效應，以衡量利率距離中性水準的差距。",
+              "topics": {
+                "economy": "",
+                "inflation": "",
+                "labor_market": "",
+                "monetary_policy": "",
+                "interest_rates": "",
+                "balance_sheet": ""
+              },
+              "source_ids": [
+                "98b52bb77d5f90c66cf3b8b13047684ba9e71e511cf7d8752e0b0cb60d118dad",
+                "b9a21482a68b010dd10f1d17bde0bd0a4badf4c49903a0393a501b995b3cd7e6",
+                "849e33e6d69d8b36142e07c625693a4af5909c1d9ace6e53526aa4dc3c4da98f",
+                "d275f0164fdd33728a2b41e76ab4f6436e65c94a344b15ea5059e1b433f09f7b",
+                "2d5a406c209815944c82dbb2875b9fc951642eb9b26fc63a6082320fae0c0331",
+                "a8c870f7d50fa3fdbcd61f904878d45d2cd2795875e3c925bba7400d73ccb81e",
+                "b9a06ec55ec5965257a81a6feb772b435552874a8d0e3cf621201f9241255c25",
+                "ce5c81f62102aaa49f146e0942727910d516b132df50a067a0e6bb19b2d78193",
+                "79a2b625fe33f62751c052015e7158a7d8a9fac77b5dfc974939278282eaf392",
+                "ae4b657b2e67c7e8bfc51ebc23cf268c54e39e272fb3d490dd9628cbca75d93b",
+                "a026c22070d7b0039151af0fd2a7c2305bffac77f63087116fe77b797550aca4",
+                "dbbbe351ccf3576c9d53108baa5e3e8f5db715a437fd26356e44ad7cb384fde8",
+                "b6b5b0efca673cb7a6741aab101effc053e7f95e56b1af3a59e2e05780a164d7",
+                "988e70680f9ea5e6e8626777fa2e63407f3d75df2745406d9455ca61218bb408",
+                "0a5c7e3087c69c71d63aaa3414db185202bd3ca6dbbdfc31d60439c029a08a88",
+                "e247a0c8c0566102e2ce17da1c3b0c6aa2c7c76ff1fa7e4be5f6c90f9da63339",
+                "30ea90b96bedeceab871593cc56fc520fc4b133d9a4ec1fd1a3c83517cd8978c",
+                "dd210287f9e0a727781b4294b22fbd644fe86a62778c31e281253f18c907792a",
+                "682ee7c0bf33fd8832fea309e287395f409faf220c38f3eb5b0281be3062d2eb",
+                "66ca71133c5ce93c1ef373c34afe3e584de4e6d7aac204f4466f4cbdf075e981",
+                "813ef626c6efbf1e0fa23d0c538166d551f9385c3d5b1de97429e345ac36c1b4",
+                "9b28e4c133ba67f14a82d7adc9ef2e097168c72db853737344fa2a4003265f32",
+                "85da3f798eb081aafa2b7b5d7ed5c39a94adedf7c953cb2ec595742ed7023445",
+                "d3b6399e36aaceaa1da2c7a9c9c30c3795a1e41b7242be14d13bc444efa91720",
+                "ad590c76307fd2250b7017737a7915ea90198ffa73ad92bf2a5b59fd60bb9aee",
+                "9c2f6f0ecae27e6736aaeca227633cc6d8690c902a8863a55336b2f966d0bff2",
+                "56beef8f061a3844b0893382dca3d868cda5de4671104f1739c65aa5a498fc0f",
+                "8456d248d77721754226336d53bba16b9fdb2b64fc8df0e0b0b8a1a30e8de330",
+                "80742be25b216ddb1f8bece0839c6508fdac50317b2c01f6327e38e0e560cf66",
+                "380daa830feda3bbeb8fb4d9eeea7a137dbe85901619d698b922f2d4bfe17a59",
+                "5ae6f12aa99e01f449854fae881e67f4b8b65c3f22f5d19d9d708158375e419d",
+                "c2fe536c885a4ffc91d0147bdf683402450760e5d824f81ed92b07ac4aac264f",
+                "1a67973461e1a2a7f29f82396ca8bcba5f1e8a9b60b1e0f66e3b37872e995c5c"
+              ],
+              "source_headlines": [
+                {
+                  "id": "98b52bb77d5f90c66cf3b8b13047684ba9e71e511cf7d8752e0b0cb60d118dad",
+                  "time": "2026-11-30T09:17:32+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: Inflation expectations may become unstable from various shocks, pushing core inflation away from 2%"
+                },
+                {
+                  "id": "b9a21482a68b010dd10f1d17bde0bd0a4badf4c49903a0393a501b995b3cd7e6",
+                  "time": "2026-11-30T09:17:34+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: labour and management seem eager to boost pay in next year's wage talks"
+                },
+                {
+                  "id": "849e33e6d69d8b36142e07c625693a4af5909c1d9ace6e53526aa4dc3c4da98f",
+                  "time": "2026-11-30T09:17:34+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: economy likely supported by factors like rise in AI-related demand, government initiatives"
+                },
+                {
+                  "id": "d275f0164fdd33728a2b41e76ab4f6436e65c94a344b15ea5059e1b433f09f7b",
+                  "time": "2026-11-30T09:17:35+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: Japan’s economic growth expected to increase moderately from fiscal 2027 onward"
+                },
+                {
+                  "id": "2d5a406c209815944c82dbb2875b9fc951642eb9b26fc63a6082320fae0c0331",
+                  "time": "2026-11-30T09:17:36+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: firms likely to sustain wage growth despite temporary price drop, supporting underlying inflation"
+                },
+                {
+                  "id": "a8c870f7d50fa3fdbcd61f904878d45d2cd2795875e3c925bba7400d73ccb81e",
+                  "time": "2026-11-30T09:17:37+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: price pressures in B2B transactions are clearly spreading to consumer prices recently"
+                },
+                {
+                  "id": "b9a06ec55ec5965257a81a6feb772b435552874a8d0e3cf621201f9241255c25",
+                  "time": "2026-11-30T09:17:40+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: growing number of companies cite rise in material costs and labor shortages as investment constraints"
+                },
+                {
+                  "id": "ce5c81f62102aaa49f146e0942727910d516b132df50a067a0e6bb19b2d78193",
+                  "time": "2026-11-30T09:17:41+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: consumer prices for a broad range of items expected to keep rising for now"
+                },
+                {
+                  "id": "79a2b625fe33f62751c052015e7158a7d8a9fac77b5dfc974939278282eaf392",
+                  "time": "2026-11-30T09:17:44+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ governor Ueda: pursuing price stability via monetary policy lays groundwork for firms to actively invest in growth"
+                },
+                {
+                  "id": "ae4b657b2e67c7e8bfc51ebc23cf268c54e39e272fb3d490dd9628cbca75d93b",
+                  "time": "2026-11-30T09:17:44+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: stabilising core inflation at 2% is key to avoiding excessive price rises, maintaining inflation at suitable level over medium term"
+                },
+                {
+                  "id": "a026c22070d7b0039151af0fd2a7c2305bffac77f63087116fe77b797550aca4",
+                  "time": "2026-11-30T09:17:45+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: monthly core CPI may exceed 3% near fiscal year-end"
+                },
+                {
+                  "id": "dbbbe351ccf3576c9d53108baa5e3e8f5db715a437fd26356e44ad7cb384fde8",
+                  "time": "2026-11-30T09:22:00+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: Rules on data centre building in US may soon be discussed"
+                },
+                {
+                  "id": "b6b5b0efca673cb7a6741aab101effc053e7f95e56b1af3a59e2e05780a164d7",
+                  "time": "2026-11-30T09:22:56+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ governor Ueda: key factor for Japan, global economies in mid- to long-term will be how AI-related demand holds up"
+                },
+                {
+                  "id": "988e70680f9ea5e6e8626777fa2e63407f3d75df2745406d9455ca61218bb408",
+                  "time": "2026-11-30T09:57:34+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ governor Ueda: stock prices volatile amid uncertainty on US AI regulation, monitoring moves closely"
+                },
+                {
+                  "id": "0a5c7e3087c69c71d63aaa3414db185202bd3ca6dbbdfc31d60439c029a08a88",
+                  "time": "2026-11-30T10:03:38+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: crucial for fx rates to adjust in line with fundamentals"
+                },
+                {
+                  "id": "e247a0c8c0566102e2ce17da1c3b0c6aa2c7c76ff1fa7e4be5f6c90f9da63339",
+                  "time": "2026-11-30T10:04:12+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: will keep close eye on fx market fluctuations"
+                },
+                {
+                  "id": "30ea90b96bedeceab871593cc56fc520fc4b133d9a4ec1fd1a3c83517cd8978c",
+                  "time": "2026-11-30T10:04:45+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: will consider impact of past rate hikes on small firms, regional banks in policy guidance"
+                },
+                {
+                  "id": "dd210287f9e0a727781b4294b22fbd644fe86a62778c31e281253f18c907792a",
+                  "time": "2026-11-30T12:42:15+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: true stock prices have declined recently but over the long term, Japanese stocks have risen compared with US and European shares"
+                },
+                {
+                  "id": "682ee7c0bf33fd8832fea309e287395f409faf220c38f3eb5b0281be3062d2eb",
+                  "time": "2026-11-30T12:44:21+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: despite stock price drop, we increased rates in June and September"
+                },
+                {
+                  "id": "66ca71133c5ce93c1ef373c34afe3e584de4e6d7aac204f4466f4cbdf075e981",
+                  "time": "2026-11-30T12:45:41+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: Annual demand remains very strong, this trend continues in November"
+                },
+                {
+                  "id": "813ef626c6efbf1e0fa23d0c538166d551f9385c3d5b1de97429e345ac36c1b4",
+                  "time": "2026-11-30T12:45:52+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: Corporate earnings around AI remain robust in Japan"
+                },
+                {
+                  "id": "9b28e4c133ba67f14a82d7adc9ef2e097168c72db853737344fa2a4003265f32",
+                  "time": "2026-11-30T12:48:26+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: we are communicating closely through various channels on future rate hikes"
+                },
+                {
+                  "id": "85da3f798eb081aafa2b7b5d7ed5c39a94adedf7c953cb2ec595742ed7023445",
+                  "time": "2026-11-30T12:50:25+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ governor Ueda: reviewing multiple data to assess impact of past rate increases on economy including surveys of smaller companies"
+                },
+                {
+                  "id": "d3b6399e36aaceaa1da2c7a9c9c30c3795a1e41b7242be14d13bc444efa91720",
+                  "time": "2026-11-30T12:50:44+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: we will assess how far policy rate is from neutral by monitoring survey results and data"
+                },
+                {
+                  "id": "ad590c76307fd2250b7017737a7915ea90198ffa73ad92bf2a5b59fd60bb9aee",
+                  "time": "2026-11-30T12:51:22+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: some companies depend on external financing for all capex, may face difficulties securing funds as we monitor how widespread these actions could be"
+                },
+                {
+                  "id": "9c2f6f0ecae27e6736aaeca227633cc6d8690c902a8863a55336b2f966d0bff2",
+                  "time": "2026-11-30T12:53:48+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: data since previous meeting in October show inflation roughly in line with forecast"
+                },
+                {
+                  "id": "56beef8f061a3844b0893382dca3d868cda5de4671104f1739c65aa5a498fc0f",
+                  "time": "2026-11-30T12:53:55+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: we cannot ease vigilance against rising price risks"
+                },
+                {
+                  "id": "8456d248d77721754226336d53bba16b9fdb2b64fc8df0e0b0b8a1a30e8de330",
+                  "time": "2026-11-30T12:55:28+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: headline consumer inflation likely to keep rising, potentially impacting underlying inflation and inflation expectations"
+                },
+                {
+                  "id": "80742be25b216ddb1f8bece0839c6508fdac50317b2c01f6327e38e0e560cf66",
+                  "time": "2026-11-30T12:57:16+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: immediate risk of core inflation, inflation expectations rising sharply not high"
+                },
+                {
+                  "id": "380daa830feda3bbeb8fb4d9eeea7a137dbe85901619d698b922f2d4bfe17a59",
+                  "time": "2026-11-30T12:58:19+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ governor Ueda: sharp drop in fund demand as rates rise suggests tightening financial conditions"
+                },
+                {
+                  "id": "5ae6f12aa99e01f449854fae881e67f4b8b65c3f22f5d19d9d708158375e419d",
+                  "time": "2026-11-30T12:59:37+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ governor Ueda: next year's wage talks likely to lead to increases similar to this year"
+                },
+                {
+                  "id": "c2fe536c885a4ffc91d0147bdf683402450760e5d824f81ed92b07ac4aac264f",
+                  "time": "2026-11-30T13:02:36+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: stock price fluctuations crucial for assessing financial conditions as they impact household spending, firms, and corporate fundraising"
+                },
+                {
+                  "id": "1a67973461e1a2a7f29f82396ca8bcba5f1e8a9b60b1e0f66e3b37872e995c5c",
+                  "time": "2026-11-30T13:02:52+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "BoJ Governor Ueda: will consider stock price impact on financial conditions from a somewhat long-term view, also factor in other elements"
+                }
+              ]
+            },
             {
               "date": "2026-11-19",
               "summary_zh": "表示因金融環境仍寬鬆且有通膨超標風險，計畫持續升息，升息步調視基準預測與風險而定，並會縮減購債使JGB持有量穩定下降。",
@@ -19628,7 +19767,7 @@
             },
             {
               "date": "2026-09-02",
-              "summary_zh": "指出貨幣情勢仍寬鬆且潛在通膨接近2%，傾向持續升息並評估累積效應，將更強烈因應匯率變動並關注通膨上行風險。",
+              "summary_zh": "植田和男表示目前貨幣環境仍寬鬆因此傾向持續升息，並將關注中東局勢、匯率與全球殖利率對通膨上行風險及經濟的累積影響。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -19638,7 +19777,6 @@
                 "balance_sheet": ""
               },
               "source_ids": [
-                "133c8ed33eba542f7367ee1d3601ba576a30965a8b98314294ae46c7b5f63439",
                 "95fbf4ffc886f429332859e43672342053c13c6425bc69ce384ca244fba4a255",
                 "b47459ac286b0ff5ea1c3298cf1137e8beed74f169699e1eb2e00aea3a1c6167",
                 "fb661f041c5b78d03eb5b9d351e79b4a20eaaab3e98d24891fb89d791e01339c",
@@ -19658,12 +19796,6 @@
                 "59f13081309a56a724056ca41a46af46030bba7731c1f87b3fe9bf470d334845"
               ],
               "source_headlines": [
-                {
-                  "id": "133c8ed33eba542f7367ee1d3601ba576a30965a8b98314294ae46c7b5f63439",
-                  "time": "2026-09-02T07:36:20+08:00",
-                  "central_bank": "BOJ",
-                  "headline": "BoJ Governor Ueda: discussed with central banks need to communicate for suitable monetary policy to achieve price stability amid changing global environment"
-                },
                 {
                   "id": "95fbf4ffc886f429332859e43672342053c13c6425bc69ce384ca244fba4a255",
                   "time": "2026-09-02T07:50:34+08:00",
@@ -20158,7 +20290,7 @@
             },
             {
               "date": "2026-09-02",
-              "summary_zh": "強調2026年進入政策體制轉換期，需打破常規靈活升息並評估連續升息或非1碼幅度的多元選項，使利率及早貼近中性水準以抑制通膨衝擊。",
+              "summary_zh": "高田創指出升息步調應更具彈性且不排除連續升息或非0.25%的幅度，需靈活升息以防通膨超標並使政策利率向中性利率靠攏。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -22371,21 +22503,34 @@
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 0,
-    "candidatesTokenCount": 0,
+    "promptTokenCount": 16774,
+    "candidatesTokenCount": 7062,
     "thoughtsTokenCount": 0,
-    "totalTokenCount": 0,
+    "totalTokenCount": 23836,
     "cachedContentTokenCount": 0,
     "toolUsePromptTokenCount": 0,
-    "by_batch": {},
+    "by_batch": {
+      "FED+BOE+ECB+BOJ+RBA": {
+        "promptTokenCount": 16774,
+        "candidatesTokenCount": 7062,
+        "totalTokenCount": 23836,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 16774
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
     "incremental": {
       "mode": "incremental",
-      "window_headline_count": 4079,
-      "regenerated_date_count": 0,
-      "regenerated_headline_count": 0,
-      "reused_headline_count": 4079,
-      "reused_talk_count": 508,
-      "regenerated_talk_count": 0
+      "window_headline_count": 4097,
+      "regenerated_date_count": 3,
+      "regenerated_headline_count": 128,
+      "reused_headline_count": 3969,
+      "reused_talk_count": 503,
+      "regenerated_talk_count": 7
     }
   }
 }
