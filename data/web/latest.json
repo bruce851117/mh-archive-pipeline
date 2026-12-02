@@ -1,143 +1,90 @@
 {
-  "generated_at": "2026-12-02T07:42:30.837584+08:00",
-  "summary_generated_at": "2026-12-02T07:42:30.837584+08:00",
-  "data_updated_at": "2026-12-02T06:50:50.334080+08:00",
+  "generated_at": "2026-12-03T07:42:10.955703+08:00",
+  "summary_generated_at": "2026-12-03T07:42:10.955703+08:00",
+  "data_updated_at": "2026-12-03T06:50:31.729202+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-12-01T05:00:00+08:00",
-  "period_end": "2026-12-02T06:50:50.334080+08:00",
+  "period_start": "2026-12-02T05:00:00+08:00",
+  "period_end": "2026-12-03T06:50:31.729202+08:00",
   "model": "gemini-3.8-flash",
   "source_digest_files": [
-    "data/digests/2026/11/2026-11-30.json",
     "data/digests/2026/12/2026-12-01.json",
-    "data/digests/2026/12/2026-12-02.json"
+    "data/digests/2026/12/2026-12-02.json",
+    "data/digests/2026/12/2026-12-03.json"
   ],
-  "event_count": 39,
+  "event_count": 37,
   "summary_points": [
-    "中東地緣局勢急遽升溫，荷姆茲海峽油輪遇襲帶動國際油價單日狂飆近5%，伊朗更強硬警告若美方持續海上封鎖，將全面切斷中東石油出口。",
-    "美國總統川普表態不尋求與伊朗達成妥協協議，強調目標是長期終結其威脅，並與以色列深入討論伊朗核濃縮風險，市場對衝突擴大的擔憂加劇。",
-    "美國11月ISM製造業PMI升至55.4，且10月JOLTS職缺數意外增至773.9萬個，雙雙大幅優於預期，顯示美國製造業強勁擴張且勞動需求極具韌性。",
-    "歐元區11月核心CPI年增率初值降至2.4%低於市場預期，顯示通膨穩步降溫，惟貝萊德智庫因財政與政治不確定性調降歐元區公債評級至「減碼」。",
-    "英國央行副總裁布里登示警能源衝擊恐推升未來通膨壓力，再度升息仍在選項中；澳洲央行總裁布拉克亦強調通膨過高，不排除祭出出乎市場意料的緊縮舉措。",
-    "輝達執行長黃仁勳赴美國國會應訊，強調恪守出口法規且未洩密，同時輝達宣布與夥伴計劃在美投資高達5,000億美元建置運算基礎設施。",
-    "中國人民銀行在公開市場開展隔夜逆回購，單日淨投放創紀錄的1.397兆元人民幣，展現積極呵護市場流動性的寬鬆立場。"
+    "中東地緣政治危機急遽惡化，荷姆茲海峽接連發生液化天然氣（LNG）運輸船遭飛行物擊中及兩艘油輪觸雷爆炸事件，對全球能源航運通道構成直接威脅並引發油市震盪。",
+    "美國司法部針對高階AI晶片非法走私中國案正式向輝達發出傳票，執行長黃仁勳亦遭美國國會馬拉松式質詢近12小時，加深市場對晶片出口管制與監管風險的憂慮。",
+    "最新調查顯示經濟學家一致預期聯準會將於12月升息1碼至4.00%-4.25%，花旗更預測2027年1月將再度升息，打破先前市場對降息或暫停升息的預期。",
+    "歐洲央行執委連恩表態除非有重大意外，否則下次會議應當升息，同時示警全球長期公債殖利率顯著走高將對實質經濟需求構成阻力。",
+    "美國貿易代表格里爾指出目前對中國約25%的平均關稅可能再調高20個百分點，加拿大官員亦警告須嚴肅因應美方可能徵收50%關稅的威脅，全球貿易緊張局勢升溫。",
+    "川普提出擬將資本利得稅與通膨率掛鉤指數化以減輕投資人實質稅負，並強調整體1.5兆美元的國防與軍事預算絕不可刪減。",
+    "南韓國會正式通過規模825兆韓元的2027年總預算案，同時決議削減17.5兆韓元國債發行規模，金融監管機構亦同步延長100兆韓元債市穩定計畫以防範流動性風險。",
+    "受美方出口管制風險影響，騰訊與阿里巴巴傳出調整2027年資本支出，將原定採購輝達晶片之預算轉向中國本土替代品；Meta則傳出擬敲定租賃Crux AI晶片與Google雲端算力合作。"
   ],
   "blocks": [
     {
       "category": "債市",
       "news": [
         {
-          "source_id": "8336d74f820faf837eae7174aa4045e722ce4472a8beda1c91f10f6f310617d7",
+          "source_id": "539bbd2ed60cf7f8d84cb13b4e7035891005e7c76549f83e533d2d21f419d377",
           "category": "債市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "德國發售5年期聯邦債券，得標殖利率為3.12%",
-          "summary_zh": "德國發售5年期聯邦公債（Bobl），得標殖利率為3.12%，認購倍數（bid-to-cover）為1.4倍，反映市場需求維持穩定。",
-          "event_time": "2026-12-01T18:31:35+08:00"
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "南韓議會削減國債發行規模17.5兆韓元",
+          "summary_zh": "南韓國會朝野協商通過2027年預算案，決定將國債發行規模縮減17.5兆韓元，以緩和財政發債對公債市場的供給壓力。",
+          "event_time": "2026-12-02T08:40:00+08:00"
         },
         {
-          "source_id": "dbc9938c94941e7ad28bd92625e51025fba7ae41e7643a1cffb98a6745bbfeae",
+          "source_id": "cd6f0cdc4ec62dcfea328932597bdeb774c95e59765741afd1cba7ca6fb16040",
           "category": "債市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "美國擔保隔夜融資利率（SOFR）升至4.03%",
-          "summary_zh": "紐約聯準銀行數據顯示，11月30日的擔保隔夜融資利率（SOFR）從11月27日的3.98%上升至4.03%，反映短期融資市場利率微幅走高。",
-          "event_time": "2026-12-01T21:00:30+08:00"
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "南韓金融監管機構將100兆韓元債券市場支持計畫延長至明年",
+          "summary_zh": "南韓金融當局宣布延長100兆韓元的債券市場穩定支持計畫至明年底，並承諾若市場出現流動性壓力將迅速擴大規模。",
+          "event_time": "2026-12-02T09:51:06+08:00"
         },
         {
-          "source_id": "49cfcd800e2b58393d81408bb0de4b196890d6da9efd405c13fd1c6b82005740",
+          "source_id": "7457f0d0eef457bbe325fdf8e648881f2d7bd4fb2477dd77647aaddf0a934455",
           "category": "債市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "貝萊德智庫因財政隱憂與政治不確定性調降歐元區公債至「減碼」",
-          "summary_zh": "貝萊德投資研究所（BlackRock Investment Institute）指出，因歐元區揮之不去的財政擔憂及不確定的政治背景，決定將歐元區政府債券評級下調至減碼（underweight）。",
-          "event_time": "2026-12-01T21:12:46+08:00"
+          "headline_zh": "亞馬遜發行130億美元可轉換優先票據",
+          "summary_zh": "亞馬遜（Amazon.com Inc.）為其2030年到期的130億美元可轉換優先票據定價，票面利率為0.75%，大規模吸納市場流動性以支持擴張與AI投資。",
+          "event_time": "2026-12-02T11:38:12+08:00"
         },
         {
-          "source_id": "f0b3599a72f10e9a4f6e7465c3e1408fa266649df035a01b8acfda24b3860033",
+          "source_id": "e5bb425f5484fed8cc5616c9c9e2c28719d16434e45e2e0304ae296b769ed641",
+          "category": "債市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "歐洲央行首席經濟學家連恩：長期公債殖利率大幅上升對需求構成阻力",
+          "summary_zh": "歐洲央行（ECB）首席經濟學家連恩（Philip Lane）指出，全球長期殖利率顯著走高主要由實質期限溢價推動，這將壓抑總體需求並對未來通膨產生拖累效果。",
+          "event_time": "2026-12-02T23:01:37+08:00"
+        },
+        {
+          "source_id": "1714f59fe2a785835d34f7c52523f381c959bee2ba9a4fc13b7bc5a43b70e6fe",
           "category": "債市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國財政部計劃發售1,000億美元4週券",
-          "summary_zh": "美國財政部宣布將於12月3日發售規模達1,000億美元的4週天期國庫券（bills），並於12月8日交割結算，顯示短期流動性融資需求龐大。",
-          "event_time": "2026-12-02T00:01:15+08:00"
+          "headline_zh": "歐洲央行連恩：法國預算不確定性推高法債殖利率但外溢效應仍有限",
+          "summary_zh": "連恩表示法國主權債券殖利率上升主要受自身預算不確定性影響，雖觀察到外溢跡象但目前相對受控，歐洲央行將密切監控。",
+          "event_time": "2026-12-02T23:08:20+08:00"
+        },
+        {
+          "source_id": "0b2d57597e5cf5a2db580180b8f47575878a82f715c9ca3864f24cdecda083d4",
+          "category": "債市",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "美國貨幣市場基金資產規模首次突破8.5兆美元",
+          "summary_zh": "Crane Data數據顯示，在利率維持高檔與金融市場波動背景下，美國貨幣市場基金（MMF）總資產規模史上首次突破8.5兆美元大關。",
+          "event_time": "2026-12-02T23:31:04+08:00"
         }
       ]
     },
     {
       "category": "股市",
       "news": [
-        {
-          "source_id": "ea6d66e17c929b670f218e1e3e42ed2eb22a31a79c5726aa73f1b9d18b8c6bac",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "標普道瓊指數將為基礎模型與平台供應商增設全新子行業分類",
-          "summary_zh": "標普道瓊指數公司（S&P Dow Jones Indices）宣布將在軟體業中為基礎模型與平台供應商設立新的子產業，並調整加密貨幣挖礦公司的產業分類。",
-          "event_time": "2026-12-01T06:42:05+08:00"
-        },
-        {
-          "source_id": "a6eda6512bc9d10d54005c94d52d64d661a533d723e8852d0d9aa73abddd8329",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "蘋果指控OpenAI挖角並竊取至少481項商業機密",
-          "summary_zh": "蘋果（Apple）聲稱已確認至少481項商業機密在OpenAI的一連串挖角行動中遭竊，兩大科技巨頭間的智慧財產權與人才競爭法律風險升溫。",
-          "event_time": "2026-12-01T07:55:44+08:00"
-        },
-        {
-          "source_id": "d7645e2ddc9f31aee88d3eea10a8b7ff850da895096df5d5e09a67288c57bf24",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "川普透露曾與黃仁勳通話並提及美國政府入股輝達構想",
-          "summary_zh": "川普向媒體透露曾與黃仁勳通話討論即將推出的兩款先進晶片，並稱政府的介入阻止了市場崩盤；《Semafor》報導川普曾提出美國政府收購輝達股權的構想。",
-          "event_time": "2026-12-01T17:58:24+08:00"
-        },
-        {
-          "source_id": "4131bc3c0a996082c63c3f01b6a134d3e2e7c2fc4a4e17c813b047dfd17e2b7d",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "輝達與合作夥伴計劃在美國投資高達5,000億美元建設運算基礎設施",
-          "summary_zh": "輝達宣布與合作夥伴計劃在美國投資高達5,000億美元用於運算基礎設施，展示對AI硬體生態系統的長期承諾與資本支出規模。",
-          "event_time": "2026-12-01T18:05:42+08:00"
-        },
-        {
-          "source_id": "e23b8be9065c36a116aba296ce9da60d7dcc4f3f0ebb6b9fdab6224d55957d05",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "亞馬遜發行130億美元可轉換優先票據並發表新一代AI晶片與模型",
-          "summary_zh": "亞馬遜（Amazon）宣布計劃發行130億美元可轉換優先票據，同時發表新一代AI晶片及開源模型Amazon Ergo，Trainium4預計於2027年下半年推出。",
-          "event_time": "2026-12-01T20:04:49+08:00"
-        },
-        {
-          "source_id": "c7a9353fcff80931f04800810dc0b729d6d8dd88969b444bb2f07eac456f2717",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "黃仁勳赴國會應訊，強調未向疑似間諜洩密且輝達恪守出口法規",
-          "summary_zh": "輝達（NVIDIA）執行長黃仁勳抵達國會山莊接受質詢。黃仁勳向英國《金融時報》（FT）等媒體強調，輝達並未向中國出售受限晶片，亦恪守所有出口管制規範，並表示Megaspeed並未轉運晶片給中國。",
-          "event_time": "2026-12-01T21:26:57+08:00"
-        },
-        {
-          "source_id": "1ec16ffd18cfe273850aa878c38eb14f7480d122680c464502886e4474ad824e",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "Waymo與超微（AMD）簽署多年期車載自駕運算合作協議",
-          "summary_zh": "Alphabet旗下自駕車部門Waymo宣布選擇超微（AMD）處理器來大規模驅動其自動駕駛運算平台，帶動AMD車用與邊緣運算布局前景。",
-          "event_time": "2026-12-01T23:58:39+08:00"
-        },
-        {
-          "source_id": "ca6db54187cb115a07bf92ec4b773dba90db966bfd7f9aecaac2b1122e1c841a",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "OpenAI預計今年現金消耗達450億美元，2027年營收挑戰千億美元",
-          "summary_zh": "據《The Information》報導，OpenAI預估今年現金消耗（cash burn）將激增至450億美元，但預測2027年營收將翻三倍至1,050億美元。",
-          "event_time": "2026-12-02T02:38:10+08:00"
-        },
         {
           "source_id": "8fe462ebee8338be4483f2d4d6f154de9bf25cd3fd45994c408eb09d9a5761bf",
           "category": "股市",
@@ -146,6 +93,78 @@
           "headline_zh": "美國商務部長盧特尼克拒絕赴參院銀行委員會就對中出口管制出席作證",
           "summary_zh": "參議員甘迺迪（John Kennedy）透露，商務部長盧特尼克（Howard Lutnick）已拒絕出席下週的參議院銀行委員會聽證會，國會正考慮發出傳票以調查晶片出口管制執行不力的問題。",
           "event_time": "2026-12-02T06:36:30+08:00"
+        },
+        {
+          "source_id": "3fcaac56d9a160f09ac0646554cf11a3d7b98f57f3ee83245fc24e7d1d7a3ff5",
+          "category": "股市",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "美國商務部長盧特尼克在白宮指示後轉向將赴國會就輝達事件作證",
+          "summary_zh": "美國商務部長盧特尼克（Howard Lutnick）推翻先前立場，確認將於12月17日出席參議院銀行委員會宣誓作證，回應針對輝達出口管制與國安調查之爭端。",
+          "event_time": "2026-12-02T09:30:52+08:00"
+        },
+        {
+          "source_id": "2029d22fd86d37328c8d6c01fbe7021950992426e43061e84597a3e8a09018b2",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "輝達執行長黃仁勳於美國國會完成近12小時馬拉松式聽證質詢",
+          "summary_zh": "美國眾議院針對高階AI晶片流向受限國家一事密集質詢輝達執行長黃仁勳近12小時，國會議員抨擊其對關鍵問題迴避，眾院情報委員會更要求出席機密聽證會。",
+          "event_time": "2026-12-02T09:51:50+08:00"
+        },
+        {
+          "source_id": "a490e92c44dea11e9f880a84387fce01c01d9b93b0bead9a77f7bd437fe3fcab",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "美國司法部就晶片走私調查向輝達發出傳票",
+          "summary_zh": "美國司法部（DOJ）就先進人工智慧晶片非法走私至中國的調查正式向輝達（Nvidia）發出傳票，加劇市場對該公司法規遵循與監管風險的擔憂。",
+          "event_time": "2026-12-02T10:26:46+08:00"
+        },
+        {
+          "source_id": "c840a2078816d7a60544685d8e75a4dc44599598c43bf725d4e5a89fba8779ee",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "騰訊與阿里巴巴傳將部分輝達晶片預算轉向中國本土替代品",
+          "summary_zh": "消息指出中國科技巨頭騰訊、阿里巴巴與字節跳動因擔憂出口管制收緊，正重新調整2027年資本支出，將原本預計採購輝達的高額預算轉向本土晶片製造商。",
+          "event_time": "2026-12-02T12:15:04+08:00"
+        },
+        {
+          "source_id": "bc01106df185f2da7a1b942bb62e4a5e9af07b25d7182fcf5d042c32d4319013",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "Terafab先進製程遇阻並傳洽談英特爾代工特斯拉AI晶片",
+          "summary_zh": "新創晶圓廠Terafab建廠與向ASML採購最先進曝光機遭遇延遲，傳出正與英特爾（Intel）洽談若時程延誤由其代工生產特斯拉（Tesla）AI晶片。",
+          "event_time": "2026-12-02T22:04:12+08:00"
+        },
+        {
+          "source_id": "58ef78e7702f806087911f5836c5be1d2b2b6591e6b2a67973ab277cae14c72f",
+          "category": "股市",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "Alphabet旗下谷歌宣布在喬治亞州投資170億美元建置新資料中心",
+          "summary_zh": "Google宣布將在美國喬治亞州哥倫比亞郡投資170億美元設立大型資料中心園區，以支援日益擴張的雲端及AI運算需求。",
+          "event_time": "2026-12-03T00:01:08+08:00"
+        },
+        {
+          "source_id": "6767d1f196182c16ea96af895084ab5727fc2c88554bc22fcc112bd75ee34190",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "Meta傳將敲定租用Crux AI晶片並接近與谷歌雲達成算力協議",
+          "summary_zh": "Meta正接近達成一項數十億美元協議向Crux AI租賃AI晶片，同時接近與Google Cloud敲定算力採購合作，以擴大其大模型基礎設施算力供應。",
+          "event_time": "2026-12-03T03:06:15+08:00"
+        },
+        {
+          "source_id": "f35d539ba05c19ce6bc086f35f7daee43a1d977deabb52207d12629f35fa49b1",
+          "category": "股市",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "蘋果因摺疊機零組件裂紋出現螢幕短缺問題",
+          "summary_zh": "市場傳出蘋果公司（Apple）新推出的iPhone Duo因零件出現裂紋瑕疵導致面板供應短缺，儘管零售庫存近期有所改善，仍衝擊供應鏈信心。",
+          "event_time": "2026-12-03T04:24:17+08:00"
         }
       ]
     },
@@ -153,58 +172,58 @@
       "category": "央行",
       "news": [
         {
-          "source_id": "fbc169c252b5345768b656db8432dba27ddcf5088c7e3574caa470fa1a1e2651",
+          "source_id": "1ce41591567dcfbf98ce2fc4dc1710646931449e62670ad089d4dc18cb583187",
           "category": "央行",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "南韓總統李在明表示為穩定物價將不可避免調整利率",
-          "summary_zh": "南韓總統李在明（Lee）公開表態，為了穩定國內物價，利率的調整是不可避免的，暗示南韓央行未來可能進一步採取緊縮或調整貨幣政策的措施。",
-          "event_time": "2026-12-01T09:19:14+08:00"
+          "headline_zh": "南韓央行示警核心通膨將維持在接近3%的高檔",
+          "summary_zh": "南韓央行（BOK）發表聲明指出，受成本外溢效應與需求壓力上升影響，預計高通膨狀態將維持較長時間，核心通膨率將持續徘徊在接近3%水準。",
+          "event_time": "2026-12-02T08:04:37+08:00"
         },
         {
-          "source_id": "b2c9aed38362e21e9b8507f1d7e86fd2238586df6b7d1d6ef5987ebd57026873",
+          "source_id": "479015c357db9c5ff3308a58e3a1a34ab10a8acc92470406f4b2536821a47454",
           "category": "央行",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "中國人行創紀錄透過隔夜逆回購注入1.397兆元人民幣",
-          "summary_zh": "中國人民銀行（PBOC）在公開市場開展利率1.25%的隔夜逆回購操作，單日淨投放規模達1.397兆元人民幣，創下歷史新高，展現極力呵護流動性的寬鬆立場。",
-          "event_time": "2026-12-01T09:21:23+08:00"
+          "headline_zh": "英國央行曼恩警告行為研究顯示通膨黏性持久",
+          "summary_zh": "英國央行（BoE）貨幣政策委員會委員曼恩（Catherine Mann）指出，2027年的通膨不確定性很大程度來自微觀行為，所有行為研究均指向通膨具有強大持久性，央行必須以行動引導預期。",
+          "event_time": "2026-12-02T18:53:17+08:00"
         },
         {
-          "source_id": "93fc1bb63f7f5c5559eeb0678c545922968d2e52d1a7bffb68a6157314023f93",
+          "source_id": "7978553882cdd98a75c0de45fd0f4c901401f3a01fce9778a8ae5dff13eb7a6f",
+          "category": "央行",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "歐洲央行管委科赫爾預警將上修CPI通膨預測",
+          "summary_zh": "歐洲央行管委科赫爾（Martin Kocher）表示，未來數月預計將出現實質性的第二輪效應，歐洲央行極有可能在接下來的預測中上調消費者物價指數（CPI）展望。",
+          "event_time": "2026-12-02T19:17:11+08:00"
+        },
+        {
+          "source_id": "37ee942718385e146271ae12b7917e034f023ed605d842c943da7429c134ccc1",
           "category": "央行",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "澳洲央行總裁布拉克強調通膨過高，貨幣政策仍具限制性且不排斥意外舉措",
-          "summary_zh": "澳洲央行（RBA）總裁布拉克（Michele Bullock）表示通膨仍然過高，10月數據令人不安，央行擔憂通膨預期根深蒂固，目前政策具限制性，央行對政策上出乎市場意料並不排斥。",
-          "event_time": "2026-12-01T16:18:34+08:00"
+          "headline_zh": "花旗預期聯準會將於2027年1月升息25個基點",
+          "summary_zh": "花旗集團（Citigroup）大幅調整其利率預期，認為因應潛在通膨回溫，聯準會（Fed）將在12月及2027年1月連續各升息25個基點，徹底打破先前暫停升息的看法。",
+          "event_time": "2026-12-02T20:18:09+08:00"
         },
         {
-          "source_id": "584c954bd1758c5662a3148b18fae650b254d95140cf7489be7fdb583fc8e65a",
+          "source_id": "2b097171e550d8888349b1a533aad5c3a296a960a1b4d3dd09792d736b880cef",
           "category": "央行",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "英國央行副總裁布里登表示再度升息仍在選項中",
-          "summary_zh": "英國央行（BoE）副總裁布里登（Sarah Breeden）表示，能源衝擊持續越久，未來的通膨壓力就越大，目前進一步升息的可能性仍在考慮範圍內，但尚未成定局。",
-          "event_time": "2026-12-01T21:03:09+08:00"
+          "headline_zh": "外媒調查：受訪經濟學家一致預期聯準會將於12月9日升息至4.00%-4.25%",
+          "summary_zh": "最新調查顯示，全部93位受訪經濟學家均預測聯準會將在12月會議升息1碼至4.00%-4.25%，多數經濟學家更預估終點利率將攀升至4.25%-4.50%。",
+          "event_time": "2026-12-02T20:22:35+08:00"
         },
         {
-          "source_id": "ab477fbcaa476d288354ef92d71def3e3ae974794ad4ff3885f96bbf3cc62d6b",
+          "source_id": "74e2af997b4378042afe877f61abfec90063d8e4736a78c9c8b0d1ddaaf55a9d",
           "category": "央行",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "歐洲央行銀行監管委員會主席布赫警告金融市場劇烈重新定價風險",
-          "summary_zh": "歐洲央行（ECB）單一監管機制主席布赫（Claudia Buch）表示，金融市場突發的重新定價、有限的緩衝財政空間以及較高的融資成本，可能加劇金融體系的衝擊放大效應。",
-          "event_time": "2026-12-01T21:32:30+08:00"
-        },
-        {
-          "source_id": "3dcee47d04a196c92aef6a477802fc5081d77ef5f1f18004482dbf0fd2a4bd4a",
-          "category": "央行",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "聯準會副主席鮑曼預期年底前將敲定巴塞爾銀行資本新規",
-          "summary_zh": "聯準會（Fed）副主席鮑曼（Michelle Bowman）表示，預計在今年年底前敲定並完成「巴塞爾協定III終局方案（Basel III Endgame）」的銀行資本新規架構。",
-          "event_time": "2026-12-01T23:54:47+08:00"
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "歐洲央行連恩明言：除非出現意外否則下次會議應當升息",
+          "summary_zh": "歐洲央行執委連恩接受採訪時明確表示，除非經濟情勢出現未預期的重大轉折，否則在下次貨幣政策會議上升息是明智之舉，並預估通膨將於明年初見頂。",
+          "event_time": "2026-12-02T23:55:00+08:00"
         }
       ]
     },
@@ -212,49 +231,49 @@
       "category": "財政政策",
       "news": [
         {
-          "source_id": "1fabef25f5d78575539752959caaae00252c5f27146036d1049f80e50ed4eb79",
+          "source_id": "b3fcbcbca97563a0da49d027b99ebf0f823ea349b4ba6f3dcb63c6d54797d14b",
           "category": "財政政策",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "泰晤士水務債權人注資逾10億英鎊協助解決歷史營運困境",
-          "summary_zh": "英國泰晤士水務（Thames Water）債權人將資金支持方案提高至超過10億英鎊，以因應其面臨的巨額財務壓力並避免公共基礎設施危機惡化。",
-          "event_time": "2026-12-01T06:09:20+08:00"
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "南韓國會通過825兆韓元2027年總預算案",
+          "summary_zh": "南韓國會正式通過2027會計年度預算案，支出總額達825兆韓元，較政府最初提案增加4.1兆韓元，顯示其財政刺激與社會支出力道擴大。",
+          "event_time": "2026-12-02T22:46:51+08:00"
         },
         {
-          "source_id": "0f9bf290e13a0514d9d37b6f3462920e5d1e2af4436b9ed623f424802663ec18",
+          "source_id": "1d6ca26d066edd5ccf60614f9379e96c79001dee89af10881422bba032c958d5",
           "category": "財政政策",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "歐元集團主席皮埃拉卡基斯預期法國財政預算案將順利過關",
-          "summary_zh": "歐元集團（Eurogroup）主席皮埃拉卡基斯（Kyriakos Pierrakakis）表示，預期陷入爭議的法國財政預算案將會順利獲得通過，暫時緩解市場對法國財政失控與主權債利差擴大的擔憂。",
-          "event_time": "2026-12-01T15:36:01+08:00"
+          "headline_zh": "英國首相伯納姆擬將Rosebank油田開發決策推遲至明年",
+          "summary_zh": "英國首相伯納姆（Burnham）傳出將推遲對具爭議的北海Rosebank油田開發許可做出的最終決定至明年，反映出在財政氣候規則與能源安全間的政策權衡。",
+          "event_time": "2026-12-02T23:24:24+08:00"
         },
         {
-          "source_id": "e32a4420b0b354c40c4f54f1d201902434e2eabe08b5b985e041c1834d5daac9",
+          "source_id": "abc3af546cbcdba312637d122894996f33725ada7bb97002ad61f50983ffec5c",
           "category": "財政政策",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "日本政府首度設立防衛裝備出口金額目標，擬於2035年前達到1兆日圓",
-          "summary_zh": "日本政府計劃首次為防衛裝備出口設定具體數值目標，目標是在2035年左右達到約1兆日圓（約63億美元），展現強化國防工業與擴大國防預算效益的意圖。",
-          "event_time": "2026-12-01T16:04:05+08:00"
+          "headline_zh": "法國財政部官員穆蘭表態支持歐盟發行共同債務推動專案",
+          "summary_zh": "法國財政高層官員穆蘭（Moulin）公開表示支持歐盟透過共同發債（Joint Borrowing）來資助重點戰略投資與防衛專案，引發各國對歐洲財政整合與負債分擔的討論。",
+          "event_time": "2026-12-03T00:59:01+08:00"
         },
         {
-          "source_id": "b61bb1d23ec1f86a432de86b49bdb5a486b3f357f555f9f1a77f866cc6f4c9f1",
+          "source_id": "c59648b1c3d2876b2397f768703bb59271047b79916a48c1c790b7b9962a35d0",
           "category": "財政政策",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "洛克希德馬丁執行長示警美國國防預算難以應對威脅升級",
-          "summary_zh": "美國國防承包龍頭洛克希德馬丁（Lockheed Martin）執行長直言，美國當前國防預算支出規模無法滿足地緣衝突與威脅加速升級的實際需求，呼籲擴大國防財政支出。",
-          "event_time": "2026-12-01T23:37:16+08:00"
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "川普強調1.5兆美元軍事預算需求絕不可刪減並批中國軍費創紀錄",
+          "summary_zh": "美國總統川普（Donald Trump）在社群平台發文強調，美國1.5兆美元的國防與軍事支出預算絕不能縮減，並指責中國包含補貼在內的軍費開支已超過4兆美元。",
+          "event_time": "2026-12-03T03:35:29+08:00"
         },
         {
-          "source_id": "8741ccd22e50d5e5863f7c9aeb4d31a0676919c90e64087b24e9c1cd7805b4e4",
+          "source_id": "b8951729bc5aff8b649e3c682dadf8feb285d7a64e87a6a9515c8a6c31a53128",
           "category": "財政政策",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "美國重大能源許可法案跨越眾議院關鍵程序性表決門檻",
-          "summary_zh": "美國眾議院針對具里程碑意義的重大能源許可改革法案（Permitting Bill）通過關鍵程序性投票，儘管民主黨高層全體反對，法案朝最終立法再邁進一步，將加速能源與基建審批。",
-          "event_time": "2026-12-02T03:09:36+08:00"
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "川普考慮推動資本利得稅與通膨掛鉤指數化",
+          "summary_zh": "據媒體報導，川普正考慮透過財政行政命令或立法，將資本利得稅與通貨膨脹率進行指數化掛鉤，以減輕投資人在高通膨環境下的實質稅負負擔。",
+          "event_time": "2026-12-03T05:40:33+08:00"
         }
       ]
     },
@@ -262,58 +281,49 @@
       "category": "經濟",
       "news": [
         {
-          "source_id": "53f39c4d5b5dc8ec1560a34d877a769e1e2afcedc7d9fc4090b1032778be5755",
+          "source_id": "f3b6e16f900ac7537476d4aca8672b9d14fb19c724466dc928e62e1037230c18",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "南韓11月出口激增100.2%，進出口數據全面擊敗市場預期",
-          "summary_zh": "南韓官方公佈11月出口初值較去年同期飆升100.2%，優於市場預期的96.8%，貿易順差擴大至486.1億美元，主要受全球半導體與高科技零組件需求強勁支撐。",
-          "event_time": "2026-12-01T08:00:02+08:00"
+          "headline_zh": "澳洲第三季實質GDP季增0.3%低於市場預期",
+          "summary_zh": "澳洲第三季實質國內生產毛額（GDP）季增0.3%、年增1.9%，雙雙略低於市場預期，反映出高利率政策持續壓抑家庭消費與經濟活動增長。",
+          "event_time": "2026-12-02T08:30:03+08:00"
         },
         {
-          "source_id": "8af48a6f2a12309a1e5db574b216d1d8eb8bcae08f49bace36f19e172fa7e44d",
+          "source_id": "fbb0a9e19424d38bc3a70c476f97cad78572035abd0e2775647c4e02c8047215",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "中國11月財新製造業PMI錄得51.6，持續維持在榮枯線上",
-          "summary_zh": "中國11月製造業PMI錄得51.6，高於市場預期的51.4或51.5，雖較前月略有放緩，但連續處於擴張區間，顯示製造業景氣保持穩健修復態勢。",
-          "event_time": "2026-12-01T09:45:00+08:00"
+          "headline_zh": "川普聲明：外國企業在美設廠開工後將免徵產品關稅",
+          "summary_zh": "川普對企業界承諾，外國跨國企業只要在美國本土建立生產設施並正式投產，其在美國製造的產品將享有完全免關稅待遇，以此吸引海外製造業回流。",
+          "event_time": "2026-12-02T12:51:49+08:00"
         },
         {
-          "source_id": "b95f317fafd55b78256290922a04764e4917a21bb5fc3a4af50c647fe819cd96",
+          "source_id": "c3015e709047895cca5ab2025dc55e9cb3edaf9e3825c2efd7384cf864c3e096",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "德國11月製造業PMI終值達55.1，歐元區製造業普遍回暖",
-          "summary_zh": "德國11月製造業PMI終值確認為55.1，帶動整體歐元區製造業PMI終值升至53.0，顯示歐洲最大經濟體的製造業活動正從低谷加速復甦。",
-          "event_time": "2026-12-01T16:55:00+08:00"
+          "headline_zh": "美國11月ADP就業人數增加7.6萬人低於預期",
+          "summary_zh": "美國11月ADP私人部門就業人數增加7.6萬人，低於市場預期的8萬人，顯示在高利率與勞動成本上升壓力下，美國就業市場增長動能溫和放緩。",
+          "event_time": "2026-12-02T21:15:00+08:00"
         },
         {
-          "source_id": "c360fbbb9fcdee975c5f95aae5f9557c8db4b8ae1f363d1b29c0ce506dcbf1ac",
+          "source_id": "eadc1426c1354ad4033425bbc2bae0f8ff79452c5565670d6746823f8b5099d2",
           "category": "經濟",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "歐元區11月核心CPI年增率初值降至2.4%，低於預期與前值",
-          "summary_zh": "歐元區11月調和消費者物價指數（CPI）年增率初值降至3.7%（預期3.8%），排除能源與食品的核心CPI年增率初值則降至2.4%，低於市場預期的2.6%，顯示歐元區通膨降溫趨勢穩固。",
-          "event_time": "2026-12-01T18:00:02+08:00"
+          "headline_zh": "加拿大對美貿易談判代表：必須嚴肅面對川普可能於1月1日徵收50%關稅的言論",
+          "summary_zh": "加拿大首席對美貿易談判代表指出，加方正全力因應川普關稅威脅，可能無法維持原USMCA貿易架構，正尋求在即將舉行的G20峰會上與美方達成涵蓋所有車型的關稅協議。",
+          "event_time": "2026-12-02T22:09:25+08:00"
         },
         {
-          "source_id": "5fb46d1dd35830ad1b3971f8dda1805da5963d101b033ee52ed980bef4b6c3ae",
+          "source_id": "69f8a224e08817cfd7e5254dbcad9d2ec6c5f8ce2b081e8ddf1c6c2407783d91",
           "category": "經濟",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "美國11月ISM製造業PMI錄得55.4優於預期，新訂單大幅增長",
-          "summary_zh": "美國供應管理協會（ISM）公佈11月製造業採購經理人指數（PMI）達55.4，高於預期的55.0；其中新訂單指數升至56.9、就業指數達54.2，顯示製造業重返強勁擴張區間。",
-          "event_time": "2026-12-01T23:00:00+08:00"
-        },
-        {
-          "source_id": "bb8c358f15f590c8c432cbf963167955290522c4c962e2bcc685f278a3c80132",
-          "category": "經濟",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "美國10月JOLTS職缺數升至773.9萬，大幅優於市場預期",
-          "summary_zh": "美國10月JOLTS職位空缺數意外增加至773.9萬個，大幅超出市場預期的743.15萬個，前值亦上修至752.5萬個，印證美國勞動市場需求依然保有顯著韌性。",
-          "event_time": "2026-12-01T23:00:05+08:00"
+          "headline_zh": "美國貿易代表格里爾：目前對中平均關稅約25%，可能再提高20個百分點",
+          "summary_zh": "美國貿易代表格里爾（Jamieson Greer）表示，當前對中國商品的平均關稅約25%，後續可能進一步調高20個百分點，並認為市場已大致消化301條款調查帶來的影響。",
+          "event_time": "2026-12-03T05:20:12+08:00"
         }
       ]
     },
@@ -321,97 +331,70 @@
       "category": "戰爭",
       "news": [
         {
-          "source_id": "1a8c2d353ac14aa7806b6d14385518864275bb925395bcbf2226a05d6e3769e0",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "金正恩搭乘專列出訪中國，外界關注與美中地緣協調",
-          "summary_zh": "北韓領導人金正恩（Kim Jong Un）啟程搭火車赴中國進行訪問，南韓情報機構研判金正恩可能在訪中期間協調對美訊息。",
-          "event_time": "2026-12-01T05:12:03+08:00"
-        },
-        {
-          "source_id": "0e3c1fafb34ded8f31bb004f6ab84162e4ec9ac437b466fe015bb1cbecb4c0df",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "伊朗革命衛隊宣稱已備妥反制美國海上封鎖的作戰計劃",
-          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）政治顧問向法斯通訊社表示，德黑蘭已制定好反制美軍海上封鎖的全面作戰計劃，並將在近期付諸實施，波斯灣戰雲密布。",
-          "event_time": "2026-12-01T19:07:53+08:00"
-        },
-        {
-          "source_id": "da9a312f745df353a56fdbe117299a20d2499102353a5d4691ba3b434cb5d06e",
+          "source_id": "b04ad816f57ed304ab714d721fe7c6b7f61f7ba7ca862aab7ad4ed4f2eeb114b",
           "category": "戰爭",
           "importance_score": 5,
           "highlight": true,
-          "headline_zh": "荷姆茲海峽傳出油輪遇襲，國際油價單日狂飆近5%",
-          "summary_zh": "伊朗塔斯尼姆通訊社（Tasnim）報導荷姆茲海峽有油輪遭到鎖定攻擊；伊朗此前亦稱兩艘油輪在阿曼外海觸雷。地緣軍事衝突風險急遽升高，紐約WTI原油與布蘭特原油期貨單日雙雙暴漲逾4.8%。",
-          "event_time": "2026-12-01T21:20:48+08:00"
+          "headline_zh": "伊朗革命衛隊海軍：兩艘油輪在荷姆茲海峽以東觸碰水雷爆炸",
+          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）海軍表示，昨夜有兩艘油輪在荷姆茲海峽東部及阿曼卡薩卜北部海域觸發水雷，海峽航運安全風險全面升級引發原油市場震盪。",
+          "event_time": "2026-12-02T14:45:32+08:00"
         },
         {
-          "source_id": "e4cb506ad253cc2b2c9309b192d6b465aa3dadec016ae1841d851fc45c94fe08",
+          "source_id": "afd0cc792b5e6c65010218f008620a1c2a13a7d050952df495f87d0a9f843cff",
           "category": "戰爭",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "沙烏地東部阿美石油設施傳遭攻擊，胡塞武裝發動無人機與飛彈突襲",
-          "summary_zh": "伊朗邁赫爾通訊社（Mehr News）報導沙烏地阿拉伯東部省阿美石油（Aramco）設施遭到攻擊；此前沙烏地聯軍剛宣布攔截了兩枚由葉門胡塞武裝射向利雅德的飛彈及六架襲擊東部地區的無人機。",
-          "event_time": "2026-12-01T22:12:35+08:00"
+          "headline_zh": "美卿盧比歐強硬表態：美方保留反擊中東駐軍任何迫切威脅之權利",
+          "summary_zh": "美國國務卿盧比歐（Marco Rubio）針對伊朗情勢發表強硬聲明，強調美軍保留打擊中東駐軍任何即時威脅的一切權利，並指出伊朗經濟正在惡化；但同時強調美方將持續投入推動談判和平協議。",
+          "event_time": "2026-12-02T18:38:15+08:00"
         },
         {
-          "source_id": "842b8236eeb771044e18d4562522dde8829f687de416413c4b5bd7347827387c",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "美軍於加勒比海打擊船隻致6人身亡；西方盟國研擬登船搜查俄羅斯影子油輪",
-          "summary_zh": "美軍南方司令部宣布在加勒比海針對涉案船隻發動打擊致6人死亡；同時西方盟國在即將召開的部長級會議前擬定概念文件，考慮大幅加強對俄羅斯影子油輪船隊的強制登船與安全檢查。",
-          "event_time": "2026-12-01T22:44:07+08:00"
-        },
-        {
-          "source_id": "efe4cf047dfc4f0058f759ab6e9bdd1e0e76bea4903aa265383f7e11ced447c3",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "川普與以色列反對派領袖艾森科特通話，聚焦伊朗核濃縮與軍事打擊威脅",
-          "summary_zh": "川普與以色列反對派重要領袖艾森科特（Gadi Eisenkot）通話，確認美以在對抗伊朗立場上高度一致。雙方深入討論伊朗持有440公斤純度60%濃縮鈾的核威脅、解除哈瑪斯武裝及伊朗研發化學武器的情資。",
-          "event_time": "2026-12-01T22:54:10+08:00"
-        },
-        {
-          "source_id": "7277466624ebf38fdf7ed08977a247ddbc4ffb826cfaf9b1a96164f4ee0af22e",
+          "source_id": "8b0f260a3f6013356e0f43e02574ba228c4ce3b1c8af65de352cdd4eb02806ce",
           "category": "戰爭",
           "importance_score": 5,
           "highlight": true,
-          "headline_zh": "伊朗首席談判代表警告：若美方持續海上封鎖，將切斷所有中東石油出口",
-          "summary_zh": "伊朗國會議長兼首席談判代表加利巴夫（Mohammad Bagher Ghalibaf）強硬警告美方，若美國持續實施海上封鎖，伊朗必將採取行動；並揚言「若伊朗無法出口石油，無論透過船運、碼頭或管道，其他國家也休想出口」。",
-          "event_time": "2026-12-01T23:02:18+08:00"
+          "headline_zh": "英國海事貿易行動辦公室：LNG油輪在出境荷姆茲海峽時遭不明飛行物體擊中",
+          "summary_zh": "英國海事貿易行動辦公室（UKMTO）通報，一艘液化天然氣（LNG）運輸船在駛離荷姆茲海峽（Strait of Hormuz）時遭不明飛行物體襲擊，標誌著中東戰火對全球能源要道的直接威脅急遽升高。",
+          "event_time": "2026-12-02T21:15:57+08:00"
         },
         {
-          "source_id": "db4acef1a6fba2fba8022c3db3fb7cc0f325fbe4013cae199fd75f4252b7589c",
+          "source_id": "a3b224f3e2b65b2efe4389ea8faddab4f05483c0c0aea68c93d29e906c1aae66",
           "category": "戰爭",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "川普表態不尋求與伊朗達成協議，強調目標是長期終結伊朗威脅",
-          "summary_zh": "川普在公開發言中表示伊朗目前狀況非常糟糕，美方並不尋求與伊朗達成妥協協議，指責伊朗未履行過往義務；並強調美方要的是永久且長期地解決伊朗問題，而非短期方案，甚至稱「若伊朗政權更迭也很好」。",
-          "event_time": "2026-12-02T01:52:32+08:00"
+          "headline_zh": "美國財政部制裁涉及伊朗影子銀行網絡超過7.75億美元交易的阿聯酋機構",
+          "summary_zh": "美國財政部外國資產控制辦公室（OFAC）對巴基斯坦聯合銀行阿聯酋分行員工實施制裁，並著手切斷其美金代理行關係，指控其處理超過7.75億美元的伊朗影子銀行非法交易。",
+          "event_time": "2026-12-02T22:20:31+08:00"
         },
         {
-          "source_id": "897a93fb2dc68ebaaf376fa97fa835c8c486a805889818199eeb7938c1ccf78e",
+          "source_id": "9501d76eee44f63a6dce65f848b4b6249c10d56874d0151f2f08d7395f120959",
           "category": "戰爭",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "英國美軍基地傳化學物質可疑包裹事件，警方展開國安調查",
-          "summary_zh": "英國劍橋郡一處供美軍使用的皇家空軍基地發現可疑包裹，經現場化學物質檢測呈現陽性反應，引發英美軍方與反恐安全部門高度戒備並展開調查。",
-          "event_time": "2026-12-02T03:38:12+08:00"
+          "headline_zh": "烏克蘭國防部：俄羅斯無人機擊中基輔市中心德國大使館入口旁",
+          "summary_zh": "烏克蘭方面指出，俄羅斯無人機在對基輔的夜間空襲中擊中德國大使館入口處周邊設施，恐引發歐洲各國對俄羅斯襲擊外交使館的強烈外交與軍事反彈。",
+          "event_time": "2026-12-02T23:01:11+08:00"
+        },
+        {
+          "source_id": "6c272024e756c7d886e13ae1131e28258553c3c693499344afd1e54d593e490f",
+          "category": "戰爭",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "英國警方依國家安全法逮捕兩名涉嫌為伊朗情報機構工作之嫌疑人",
+          "summary_zh": "英國反恐警察依《國家安全法》逮捕兩名涉及與伊朗情資活動相關的嫌疑人，顯示地緣對抗的外溢風險已擴散至主要西方國家的本土安全防務層面。",
+          "event_time": "2026-12-03T00:47:58+08:00"
         }
       ]
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 7819,
-    "candidatesTokenCount": 413,
-    "totalTokenCount": 8232,
+    "promptTokenCount": 7272,
+    "candidatesTokenCount": 506,
+    "totalTokenCount": 7778,
     "promptTokensDetails": [
       {
         "modality": "TEXT",
-        "tokenCount": 7819
+        "tokenCount": 7272
       }
     ],
     "serviceTier": "standard"
