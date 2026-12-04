@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T07:40:27.662869+08:00",
+  "generated_at": "2026-12-05T07:40:23.145200+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-09-05T07:40:27.662869+08:00",
-  "period_end": "2026-12-04T07:40:27.662869+08:00",
+  "period_start": "2026-09-06T07:40:23.145200+08:00",
+  "period_end": "2026-12-05T07:40:23.145200+08:00",
   "lookback_days": 90,
   "voter_version": "2026-09-09",
   "model": "gemini-3.8-flash",
-  "input_headline_count": 4024,
-  "talk_count": 308,
+  "input_headline_count": 4042,
+  "talk_count": 310,
   "central_banks": [
     {
       "central_bank": "FED",
@@ -12104,7 +12104,7 @@
           "talks": [
             {
               "date": "2026-12-03",
-              "summary_zh": "主張貨幣政策尚未具實質限制性且央行行動落後於情勢，薪資協議面臨上行風險，央行應主動應對通膨預期，不能僅仰賴市場機制調整。",
+              "summary_zh": "強調通膨易推升薪資與物價且薪資協議偏高，央行行動落後市場需更具緊縮性，應積極應對通膨預期而非交由市場調節。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -14160,7 +14160,7 @@
           "talks": [
             {
               "date": "2026-12-03",
-              "summary_zh": "表示歐洲央行應採取審慎且循序漸進的政策步調。",
+              "summary_zh": "表示歐洲央行應採取審慎漸進的政策方式。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -14814,6 +14814,64 @@
           "active": true,
           "voter": false,
           "talks": [
+            {
+              "date": "2026-12-04",
+              "summary_zh": "表示通膨過高可能需進一步緊縮至微幅限制性區間，歐洲央行正採行平衡手段抗通膨，樂觀預期2027年底前重返2%目標。",
+              "topics": {
+                "economy": "",
+                "inflation": "",
+                "labor_market": "",
+                "monetary_policy": "",
+                "interest_rates": "",
+                "balance_sheet": ""
+              },
+              "source_ids": [
+                "cf0826cee3d71d10c67ffbe22f7664573210791193a2c759e0135019bab2b212",
+                "ba1923492dfd5e50319d5e798f28c7974d0264e76aaf1021b47e893f50fa0f78",
+                "8c49a2e19c38065ec3eaf8bba0d983c7402e9b868ae45d4ec0e9622cfb9045c1",
+                "c92c01af8a2b6f912cb3c9031297f4cafe5293bd0f7263848ce5d6cd9e0f71a4",
+                "2f39c6968bac62f2b8db9242ed03844e8d4cdc125e8076b04bc084414be1372d",
+                "8597af922db2f9cde169c985d5c1fa8468cfd01d4be9507ca64c771cb92b948b"
+              ],
+              "source_headlines": [
+                {
+                  "id": "cf0826cee3d71d10c67ffbe22f7664573210791193a2c759e0135019bab2b212",
+                  "time": "2026-12-04T22:14:05+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's Nagel: Inflation is too high."
+                },
+                {
+                  "id": "ba1923492dfd5e50319d5e798f28c7974d0264e76aaf1021b47e893f50fa0f78",
+                  "time": "2026-12-04T22:14:30+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's Nagel: It might be necessary to add to tightening"
+                },
+                {
+                  "id": "8c49a2e19c38065ec3eaf8bba0d983c7402e9b868ae45d4ec0e9622cfb9045c1",
+                  "time": "2026-12-04T22:14:46+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's Nagel: We may get into slightly restrictive territory."
+                },
+                {
+                  "id": "c92c01af8a2b6f912cb3c9031297f4cafe5293bd0f7263848ce5d6cd9e0f71a4",
+                  "time": "2026-12-04T22:16:04+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's Nagel: Optimistic ECB can return inflation to 2% by end-2027"
+                },
+                {
+                  "id": "2f39c6968bac62f2b8db9242ed03844e8d4cdc125e8076b04bc084414be1372d",
+                  "time": "2026-12-04T22:26:44+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's Nagel: The ECB is following a rather balanced approach."
+                },
+                {
+                  "id": "8597af922db2f9cde169c985d5c1fa8468cfd01d4be9507ca64c771cb92b948b",
+                  "time": "2026-12-04T22:28:46+08:00",
+                  "central_bank": "ECB",
+                  "headline": "ECB's Nagel: Our role is fighting inflation and I believe we are following a rather balanced approach; we are doing what is necessary"
+                }
+              ]
+            },
             {
               "date": "2026-11-27",
               "summary_zh": "預期通膨至2027年仍具挑戰性且將持續高於3%，央行在利率上可能必須採取更多行動。",
@@ -16218,7 +16276,7 @@
           "talks": [
             {
               "date": "2026-12-03",
-              "summary_zh": "表示歐洲央行可能會認為12月升息是合理的，但認為對2027年利率路徑給予具體指引並無太大價值。",
+              "summary_zh": "指出歐洲央行可能認為12月升息是合理的，但對釋出2027年具體利率路徑的訊號持保留態度。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -16513,7 +16571,7 @@
           "talks": [
             {
               "date": "2026-12-03",
-              "summary_zh": "指出歐元區經濟相當具韌性且通膨放緩是好消息，通膨存在需求衝擊因素，歐洲央行12月升息機率高，但尚無法預測2027年利率走向。",
+              "summary_zh": "認為通膨放緩是好消息但仍含需求衝擊因素，歐洲經濟頗具韌性，12月升息機率高，尚難斷言2027年利率走向。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -19552,6 +19610,29 @@
           "voter": true,
           "talks": [
             {
+              "date": "2026-12-04",
+              "summary_zh": "表示日本央行先前的貨幣寬鬆與政府措施提振了經濟，並支撐薪資和通膨適度成長。",
+              "topics": {
+                "economy": "",
+                "inflation": "",
+                "labor_market": "",
+                "monetary_policy": "",
+                "interest_rates": "",
+                "balance_sheet": ""
+              },
+              "source_ids": [
+                "82fa21da62e72ef7a91aacf657c87fc6fcd52284c8f71927a9c776a25a3210f3"
+              ],
+              "source_headlines": [
+                {
+                  "id": "82fa21da62e72ef7a91aacf657c87fc6fcd52284c8f71927a9c776a25a3210f3",
+                  "time": "2026-12-04T11:07:10+08:00",
+                  "central_bank": "BOJ",
+                  "headline": "Bank of Japan deputy governor Himino: BoJ's previous monetary easing and government actions boosted economy, supported modest wage and inflation gains"
+                }
+              ]
+            },
+            {
               "date": "2026-10-21",
               "summary_zh": "指出基礎通膨接近目標且上行風險偏高，推遲政策調整可能引發通膨風險並損害經濟，金融環境目前仍屬寬鬆。",
               "topics": {
@@ -21999,21 +22080,21 @@
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 10589,
-    "candidatesTokenCount": 2686,
+    "promptTokenCount": 8620,
+    "candidatesTokenCount": 2013,
     "thoughtsTokenCount": 0,
-    "totalTokenCount": 13275,
+    "totalTokenCount": 10633,
     "cachedContentTokenCount": 0,
     "toolUsePromptTokenCount": 0,
     "by_batch": {
       "FED+BOE+ECB+BOJ+RBA": {
-        "promptTokenCount": 10589,
-        "candidatesTokenCount": 2686,
-        "totalTokenCount": 13275,
+        "promptTokenCount": 8620,
+        "candidatesTokenCount": 2013,
+        "totalTokenCount": 10633,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 10589
+            "tokenCount": 8620
           }
         ],
         "serviceTier": "standard"
@@ -22021,12 +22102,12 @@
     },
     "incremental": {
       "mode": "incremental",
-      "window_headline_count": 4024,
-      "regenerated_date_count": 4,
-      "regenerated_headline_count": 75,
-      "reused_headline_count": 3949,
-      "reused_talk_count": 511,
-      "regenerated_talk_count": 7
+      "window_headline_count": 4042,
+      "regenerated_date_count": 3,
+      "regenerated_headline_count": 59,
+      "reused_headline_count": 3983,
+      "reused_talk_count": 515,
+      "regenerated_talk_count": 6
     }
   }
 }
