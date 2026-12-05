@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T07:40:23.145200+08:00",
+  "generated_at": "2026-12-06T07:41:11.439818+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-09-06T07:40:23.145200+08:00",
-  "period_end": "2026-12-05T07:40:23.145200+08:00",
+  "period_start": "2026-09-07T07:41:11.439818+08:00",
+  "period_end": "2026-12-06T07:41:11.439818+08:00",
   "lookback_days": 90,
   "voter_version": "2026-09-09",
   "model": "gemini-3.8-flash",
-  "input_headline_count": 4042,
+  "input_headline_count": 4041,
   "talk_count": 310,
   "central_banks": [
     {
@@ -14816,7 +14816,7 @@
           "talks": [
             {
               "date": "2026-12-04",
-              "summary_zh": "表示通膨過高可能需進一步緊縮至微幅限制性區間，歐洲央行正採行平衡手段抗通膨，樂觀預期2027年底前重返2%目標。",
+              "summary_zh": "認為通膨過高，央行採平衡做法且可能需進一步緊縮以進入微幅限制性領域，但樂觀看待通膨於2027年底回落至2%。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -19611,7 +19611,7 @@
           "talks": [
             {
               "date": "2026-12-04",
-              "summary_zh": "表示日本央行先前的貨幣寬鬆與政府措施提振了經濟，並支撐薪資和通膨適度成長。",
+              "summary_zh": "指出日本央行先前的貨幣寬鬆與政府措施提振了經濟，並支持薪資與通膨適度成長。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -22080,21 +22080,21 @@
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 8620,
-    "candidatesTokenCount": 2013,
+    "promptTokenCount": 5031,
+    "candidatesTokenCount": 641,
     "thoughtsTokenCount": 0,
-    "totalTokenCount": 10633,
+    "totalTokenCount": 5672,
     "cachedContentTokenCount": 0,
     "toolUsePromptTokenCount": 0,
     "by_batch": {
       "FED+BOE+ECB+BOJ+RBA": {
-        "promptTokenCount": 8620,
-        "candidatesTokenCount": 2013,
-        "totalTokenCount": 10633,
+        "promptTokenCount": 5031,
+        "candidatesTokenCount": 641,
+        "totalTokenCount": 5672,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 8620
+            "tokenCount": 5031
           }
         ],
         "serviceTier": "standard"
@@ -22102,12 +22102,12 @@
     },
     "incremental": {
       "mode": "incremental",
-      "window_headline_count": 4042,
+      "window_headline_count": 4041,
       "regenerated_date_count": 3,
-      "regenerated_headline_count": 59,
-      "reused_headline_count": 3983,
-      "reused_talk_count": 515,
-      "regenerated_talk_count": 6
+      "regenerated_headline_count": 28,
+      "reused_headline_count": 4013,
+      "reused_talk_count": 519,
+      "regenerated_talk_count": 2
     }
   }
 }

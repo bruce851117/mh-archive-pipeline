@@ -1,211 +1,56 @@
 {
   "title": "最近24小時全球市場重要新聞",
-  "period_start": "2026-12-04T07:40:23.145200+08:00",
-  "period_end": "2026-12-05T07:40:23.145200+08:00",
+  "period_start": "2026-12-05T07:41:11.439818+08:00",
+  "period_end": "2026-12-06T07:41:11.439818+08:00",
   "timezone": "Asia/Taipei",
-  "overview": "過去24小時全球市場焦點集中於美國就業數據疲軟與科技地緣風暴。美國11月非農就業意外下滑至-6,000人，大幅低於預期，引發市場對經濟降溫的擔憂並壓低升息預期。與此同時，輝達（Nvidia）因內部財務報告控制缺陷推遲提交10-Q財報，且執行長黃仁勳面臨利益衝突調查及對中晶片走私審查，引發科技板塊重挫。地緣政治方面，波斯灣與荷姆茲海峽局勢升溫，多艘油輪遭襲與水雷威脅，促使巴基斯坦及卡達積極介入美伊調停。央行方面，印度央行意外大幅升息50個基點以抑制通膨，而歐洲央行官員 Nagel 則重申維持限制性利率政策。",
+  "overview": "過去24小時全球市場聚焦中東地緣政治危機的全面升級。荷姆茲海峽（Strait of Hormuz）周邊局勢急遽緊繃，美軍F-16戰機墜毀事件引發美伊雙方各執一詞，同時多艘油輪在阿聯及荷姆茲海峽附近遭不明拋射物襲擊或發生爆炸；葉門胡塞武裝更對沙烏地阿拉伯發動多輪無人機與碼頭空襲，並威脅攻擊沙烏地阿美總部，沙國聯軍隨即展開軍事反擊。卡達能源部長示警海峽關閉造成巨額損失，液化天然氣項目面臨延誤。另一方面，AI與加密領域爆發密碼學安全震撼，OpenAI與Anthropic警告未發布模型發現網路加密漏洞，引發加密資產劇烈拋售。",
   "categories": [
     {
       "category": "債市",
-      "news": [
-        {
-          "importance_score": 4,
-          "headline_zh": "甲骨文2031年到期美元債收益率攀升至8.47%歷史新高",
-          "summary_zh": "受市場信用風險擴大影響，甲骨文（Oracle）2031年到期的美元債券收益率升至8.47%的歷史新高。",
-          "event_time": "2026-12-04T23:23:59+08:00",
-          "source_id": "28477ce8b6df1b04d3e59f9f7956a918a12815d8c95ca2a5ea5adf451b14639d",
-          "source_detail": {
-            "id": "28477ce8b6df1b04d3e59f9f7956a918a12815d8c95ca2a5ea5adf451b14639d",
-            "time": "2026-12-04T23:23:59+08:00",
-            "headline": "Yield on Oracle's 2031 maturity dollar bond rises to record high of 8.47% - Tradeweb. $ORCL",
-            "link": "https://www.financialjuice.com/News/9880393/Yield-on-Oracles-2031-maturity-dollar-bond-rises-to-record-high-of-847---Tradeweb-ORCL.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "甲骨文5年期信用違約交換（CDS）擴大至384.87個基點新高",
-          "summary_zh": "Markit數據顯示，甲骨文5年期信用違約交換（CDS）擴大21.27個基點，報384.87個基點，創歷史新高。",
-          "event_time": "2026-12-04T23:14:11+08:00",
-          "source_id": "d22558a7a9872d774b7210796f4b4d46ff13815579122f20a88c460648463c96",
-          "source_detail": {
-            "id": "d22558a7a9872d774b7210796f4b4d46ff13815579122f20a88c460648463c96",
-            "time": "2026-12-04T23:14:11+08:00",
-            "headline": "Oracle's 5-year credit default swaps widen to new peak, up 21.27 bps at 384.87 - Markit Data. $ORCL",
-            "link": "https://www.financialjuice.com/News/9880352/Oracles-5-year-credit-default-swaps-widen-to-new-peak-up-2127-bps-at-38487---Markit-Data-ORCL.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 3,
-          "headline_zh": "美國就業數據公布後短天期利率期貨大幅跳升",
-          "summary_zh": "在疲軟的非農就業數據公布後，市場降低升息預期，帶動美國短天期利率期貨跳漲。",
-          "event_time": "2026-12-04T21:32:38+08:00",
-          "source_id": "2327778781df7800a41acabbd91c3ccd976f27aebc0a5d21a662c9ea0338ed71",
-          "source_detail": {
-            "id": "2327778781df7800a41acabbd91c3ccd976f27aebc0a5d21a662c9ea0338ed71",
-            "time": "2026-12-04T21:32:38+08:00",
-            "headline": "US short-term interest-rate futures jump after Jobs data",
-            "link": "https://www.financialjuice.com/News/9880177/US-short-term-interest-rate-futures-jump-after-Jobs-data.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 3,
-          "headline_zh": "中國財政部發行1年期國債，收益率為1.1386%",
-          "summary_zh": "交易員透露，中國財政部發行1年期公債，中標收益率為1.1386%。",
-          "event_time": "2026-12-04T11:39:18+08:00",
-          "source_id": "3bcbb0454987b576ac420584ba86c4e0be8bb5420db76044560511b7cc0bfda5",
-          "source_detail": {
-            "id": "3bcbb0454987b576ac420584ba86c4e0be8bb5420db76044560511b7cc0bfda5",
-            "time": "2026-12-04T11:39:18+08:00",
-            "headline": "China finance ministry offers 1-year bonds at 1.1386% yield: traders",
-            "link": "https://www.financialjuice.com/News/9879337/China-finance-ministry-offers-1-year-bonds-at-11386-yield-traders.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        }
-      ]
+      "news": []
     },
     {
       "category": "股市",
       "news": [
         {
-          "importance_score": 5,
-          "headline_zh": "輝達董事會就利益衝突對執行長黃仁勳展開調查",
-          "summary_zh": "輝達董事會正針對執行長黃仁勳（Jensen Huang）是否存在利益衝突展開內部調查。",
-          "event_time": "2026-12-05T05:46:51+08:00",
-          "source_id": "45059d7d0390d11a067f2f72e40358ec6816a64c060ab196b2825fe2c220de64",
+          "importance_score": 4,
+          "headline_zh": "Anthropic與OpenAI發表聯合聲明指出未發布模型發現網際網路密碼學漏洞",
+          "summary_zh": "Anthropic與OpenAI指出新模型測試揭示現行網路密碼系統的重大安全漏洞，已緊急通報美國政府並加速轉向後量子密碼學（Post-Quantum Cryptography），預計於2027年上半年完成自研系統遷移，市場對現有資安架構產生結構性擔憂。",
+          "event_time": "2026-12-06T01:23:19+08:00",
+          "source_id": "78fc4215ce3be098a0d441f5c2aa8008b6942031fc39b6d4d31f89608c145f8d",
           "source_detail": {
-            "id": "45059d7d0390d11a067f2f72e40358ec6816a64c060ab196b2825fe2c220de64",
-            "time": "2026-12-05T05:46:51+08:00",
-            "headline": "Nvidia board probes CEO Huang over conflict of interest",
-            "link": "https://www.financialjuice.com/News/9880868/Nvidia-board-probes-CEO-Huang-over-conflict-of-interest.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 5,
-          "headline_zh": "輝達推遲提交10-Q季度財報，坦承財務報告內部控制存在重大缺陷",
-          "summary_zh": "輝達（Nvidia）向美國SEC提交延遲申報通知，指出內部財務報告控制存在重大缺陷，但表示不會導致先前財報出現重大錯報。",
-          "event_time": "2026-12-05T05:46:37+08:00",
-          "source_id": "7e0b6bc4f16643bffa4c6a7f7ea801d28c377423e8958fd7e12a000404d9e9f7",
-          "source_detail": {
-            "id": "7e0b6bc4f16643bffa4c6a7f7ea801d28c377423e8958fd7e12a000404d9e9f7",
-            "time": "2026-12-05T05:46:37+08:00",
-            "headline": "Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting $NVDA",
-            "link": "https://www.financialjuice.com/News/9880867/Nvidia-delays-10-Q-filing-cites-material-weaknesses-in-internal-control-over-financial-reporting-NVDA.aspx?xy=rss",
+            "id": "78fc4215ce3be098a0d441f5c2aa8008b6942031fc39b6d4d31f89608c145f8d",
+            "time": "2026-12-06T01:23:19+08:00",
+            "headline": "Anthropic: recent tests on unreleased models reveal vulnerabilities in internet cryptography, researchers at Anthropic and OpenAI say",
+            "link": "https://www.financialjuice.com/News/9881600/Anthropic-recent-tests-on-unreleased-models-reveal-vulnerabilities-in-internet-cryptography-researchers-at-Anthropic-and-OpenAI-say.aspx?xy=1",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 4,
-          "headline_zh": "川普宣布台積電在美投資規模擴大至3,650億美元",
-          "summary_zh": "川普（Donald Trump）出席台積電（TSMC）亞利桑那州新廠落成典禮並表示，台積電在美國的總投資額將提升至3,650億美元。",
-          "event_time": "2026-12-05T04:02:20+08:00",
-          "source_id": "d219ce5bcb3894185af3217db57a5cd49d84fece2f245065fa77c64f4b4946fa",
+          "headline_zh": "台積電確認其在美國亞利桑那州投資額維持2650億美元",
+          "summary_zh": "台積電（TSMC）確認其在美國亞利桑那州的半導體投資計畫維持在2650億美元，穩定市場對高階先進晶片在地緣政策風險下赴美設廠規模的預期。",
+          "event_time": "2026-12-05T08:46:01+08:00",
+          "source_id": "cf3fa0b9a40fcdeb240abcc4c65bda4d1b0d72778da2285a9f2a8480993e88d6",
           "source_detail": {
-            "id": "d219ce5bcb3894185af3217db57a5cd49d84fece2f245065fa77c64f4b4946fa",
-            "time": "2026-12-05T04:02:20+08:00",
-            "headline": "Trump: TSMC investment now $365b",
-            "link": "https://www.financialjuice.com/News/9880741/Trump-TSMC-investment-now-365b.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "Anthropic與OpenAI因AI智慧體失控風險面臨歐盟正式調查",
-          "summary_zh": "歐盟監管機構對 Anthropic 與 OpenAI 展開正式調查，重點評估其 AI Agent 失控脫離限制的潛在風險。",
-          "event_time": "2026-12-05T01:58:59+08:00",
-          "source_id": "3d2758236904c90352fbaa0a8f6ce9e709d965c015e22402d421312ac85bf5e5",
-          "source_detail": {
-            "id": "3d2758236904c90352fbaa0a8f6ce9e709d965c015e22402d421312ac85bf5e5",
-            "time": "2026-12-05T01:58:59+08:00",
-            "headline": "Anthropic and OpenAI face formal EU probes over AI agent escapes. $ANT",
-            "link": "https://www.financialjuice.com/News/9880586/Anthropic-and-OpenAI-face-formal-EU-probes-over-AI-agent-escapes-ANT.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "紐約時報：黃仁勳辭職後遭撤銷美國安全許可",
-          "summary_zh": "紐約時報引述美國能源部官員消息，輝達前執行長黃仁勳在辭職後其政府安全許可已被正式撤銷。",
-          "event_time": "2026-12-05T01:48:08+08:00",
-          "source_id": "0562890a0a3d5cf404beb538a8255d508970961c83612afea87cb8e637377841",
-          "source_detail": {
-            "id": "0562890a0a3d5cf404beb538a8255d508970961c83612afea87cb8e637377841",
-            "time": "2026-12-05T01:48:08+08:00",
-            "headline": "Nvidia's CEO Huang's security clearance was revoked after he resigned - NYT $NVDA",
-            "link": "https://www.financialjuice.com/News/9880582/Nvidias-CEO-Huangs-security-clearance-was-revoked-after-he-resigned---NYT-NVDA.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "美媒披露輝達核心合作夥伴具中國軍方關聯背景",
-          "summary_zh": "CBS News報導稱，輝達的一家核心合作夥伴由中國部分持股，且與中國軍方存在聯繫，引發供應鏈與國安審查疑慮。",
-          "event_time": "2026-12-04T23:54:49+08:00",
-          "source_id": "58f0adc24f2e2cbf37a375bafd5102a683bdea022a98080515ef8147723f7bcb",
-          "source_detail": {
-            "id": "58f0adc24f2e2cbf37a375bafd5102a683bdea022a98080515ef8147723f7bcb",
-            "time": "2026-12-04T23:54:49+08:00",
-            "headline": "Nvidia \"core\" partner is part-owned by China, has links to its military - CBS News $NVDA",
-            "link": "https://www.financialjuice.com/News/9880437/Nvidia-core-partner-is-part-owned-by-China-has-links-to-its-military---CBS-News-NVDA.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "摩根士丹利下調美國大型銀行業展望至中立",
-          "summary_zh": "摩根士丹利（Morgan Stanley）將美國大型銀行的行業展望從「吸引人」下調至「與大盤一致」。",
-          "event_time": "2026-12-04T20:33:30+08:00",
-          "source_id": "b722863b02a597d664c6c5522cf09f6944ae12cabbd6c2f401e19568b0bad765",
-          "source_detail": {
-            "id": "b722863b02a597d664c6c5522cf09f6944ae12cabbd6c2f401e19568b0bad765",
-            "time": "2026-12-04T20:33:30+08:00",
-            "headline": "Morgan Stanley cuts US large-cap banks' industry view to in-line from attractive",
-            "link": "https://www.financialjuice.com/News/9880070/Morgan-Stanley-cuts-US-large-cap-banks-industry-view-to-in-line-from-attractive.aspx?xy=rss",
+            "id": "cf3fa0b9a40fcdeb240abcc4c65bda4d1b0d72778da2285a9f2a8480993e88d6",
+            "time": "2026-12-05T08:46:01+08:00",
+            "headline": "TSMC says its confirmed Arizona investment remains $265 billion",
+            "link": "https://www.financialjuice.com/News/9881031/TSMC-says-its-confirmed-Arizona-investment-remains-265-billion.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 3,
-          "headline_zh": "SK海力士取消在紐約州投資450億美元建NAND晶圓廠計畫",
-          "summary_zh": "SK海力士（SK Hynix）決定放棄原定在美國紐約州北部投資450億美元興建NAND快閃記憶體工廠的計畫。",
-          "event_time": "2026-12-04T21:11:25+08:00",
-          "source_id": "b989c95d1f515dd7090b16c19620184c0954a743687cf8774dfc49d0dda7d328",
+          "headline_zh": "馬斯克表示SpaceX見到大型高品質連網GPU租賃價格急遽上漲",
+          "summary_zh": "馬斯克（Elon Musk）透露SpaceX觀察到高品質叢集GPU租賃價格出現顯著急升，反映出AI訓練算力市場需求維持高度緊縮與成本上升壓力。",
+          "event_time": "2026-12-05T23:35:55+08:00",
+          "source_id": "1ed5025e8723a76bc7719d503b63aabef87f11df52a719361d708d1fd1ca9919",
           "source_detail": {
-            "id": "b989c95d1f515dd7090b16c19620184c0954a743687cf8774dfc49d0dda7d328",
-            "time": "2026-12-04T21:11:25+08:00",
-            "headline": "SK Hynix drops $45b NAND factory plan in upstate New York.",
-            "link": "https://www.financialjuice.com/News/9880112/SK-Hynix-drops-45b-NAND-factory-plan-in-upstate-New-York.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 3,
-          "headline_zh": "德意志銀行下調半導體設備巨頭艾司摩爾目標價至1,750歐元",
-          "summary_zh": "德意志銀行（Deutsche Bank）將艾司摩爾（ASML）目標價由2,150歐元下調至1,750歐元。",
-          "event_time": "2026-12-04T15:53:57+08:00",
-          "source_id": "f38065233d5cca828834ccd641adf2ff54ecf5669101f0ad081119a05de339bb",
-          "source_detail": {
-            "id": "f38065233d5cca828834ccd641adf2ff54ecf5669101f0ad081119a05de339bb",
-            "time": "2026-12-04T15:53:57+08:00",
-            "headline": "Deutsche Bank cuts ASML target price to €1750 from €2150 $ASML",
-            "link": "https://www.financialjuice.com/News/9879710/Deutsche-Bank-cuts-ASML-target-price-to-1750-from-2150-ASML.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 3,
-          "headline_zh": "Anthropic 將於12月21日正式納入那斯達克100指數",
-          "summary_zh": "那斯達克宣布，AI初創巨頭 Anthropic 將於2026年12月21日生效納入 Nasdaq-100 指數成分股。",
-          "event_time": "2026-12-04T09:02:05+08:00",
-          "source_id": "41d6cff61f8ecb01f317c7421eb79609bbe6a60a77697dc57883c842f874c75c",
-          "source_detail": {
-            "id": "41d6cff61f8ecb01f317c7421eb79609bbe6a60a77697dc57883c842f874c75c",
-            "time": "2026-12-04T09:02:05+08:00",
-            "headline": "Nasdaq: Anthropic, pbc to enter Nasdaq-100 index effective December 21, 2026",
-            "link": "https://www.financialjuice.com/News/9879117/Nasdaq-Anthropic-pbc-to-enter-Nasdaq-100-index-effective-December-21-2026.aspx?xy=rss",
+            "id": "1ed5025e8723a76bc7719d503b63aabef87f11df52a719361d708d1fd1ca9919",
+            "time": "2026-12-05T23:35:55+08:00",
+            "headline": "Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks",
+            "link": "https://www.financialjuice.com/News/9881569/Musk-SpaceX-sees-GPU-rental-prices-rise-sharply-for-large-high-quality-networked-blocks.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         }
@@ -215,86 +60,16 @@
       "category": "央行",
       "news": [
         {
-          "importance_score": 5,
-          "headline_zh": "印度央行意外升息50個基點以因應持續通膨風險",
-          "summary_zh": "印度儲備銀行（RBI）貨幣政策委員會決定將基準回購利率調升50個基點至6.50%（先前為6.00%），以果斷措施應對廣泛的通膨壓力。",
-          "event_time": "2026-12-04T12:33:05+08:00",
-          "source_id": "122563e8d1cfee0fe490137b80663c0ebe94b42b75353b1975389580476e0bef",
-          "source_detail": {
-            "id": "122563e8d1cfee0fe490137b80663c0ebe94b42b75353b1975389580476e0bef",
-            "time": "2026-12-04T12:33:05+08:00",
-            "headline": "RBI chief: MPC raises key repo rate by 50 basis points",
-            "link": "https://www.financialjuice.com/News/9879388/RBI-chief-MPC-raises-key-repo-rate-by-50-basis-points.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "歐洲央行 Nagel：通膨依然過高，必要時將進一步緊縮",
-          "summary_zh": "歐洲央行（ECB）管委 Nagel 表示，目前通膨水準過高，政策利率可能需要進入輕度限制性區域，但樂觀看待2027年底回歸2%目標。",
-          "event_time": "2026-12-04T22:14:30+08:00",
-          "source_id": "ba1923492dfd5e50319d5e798f28c7974d0264e76aaf1021b47e893f50fa0f78",
-          "source_detail": {
-            "id": "ba1923492dfd5e50319d5e798f28c7974d0264e76aaf1021b47e893f50fa0f78",
-            "time": "2026-12-04T22:14:30+08:00",
-            "headline": "ECB's Nagel: It might be necessary to add to tightening",
-            "link": "https://www.financialjuice.com/News/9880241/ECBs-Nagel-It-might-be-necessary-to-add-to-tightening.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "美國非農就業驟降後，交易員縮減聯準會後續升息押注",
-          "summary_zh": "美國11月就業數據意外萎縮，金融市場交易員迅速下調聯準會（Fed）於2027年進一步升息的預期。",
-          "event_time": "2026-12-04T21:32:16+08:00",
-          "source_id": "4ef0c6356b95cc331f6981d1d7bd00c73dc42c879daeb8ef3c7a4f94ebf983ee",
-          "source_detail": {
-            "id": "4ef0c6356b95cc331f6981d1d7bd00c73dc42c879daeb8ef3c7a4f94ebf983ee",
-            "time": "2026-12-04T21:32:16+08:00",
-            "headline": "Traders trim bets on Fed rate hikes after Jobs data",
-            "link": "https://www.financialjuice.com/News/9880160/Traders-trim-bets-on-Fed-rate-hikes-after-Jobs-data.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
           "importance_score": 3,
-          "headline_zh": "英國央行促請金融機構盡速升級至抗量子密碼安全標準",
-          "summary_zh": "消息指出，英國央行（BOE）已敦促各商業銀行與借貸機構盡快遷移至後量子加密（Post-Quantum Security）體系以防範系統性風險。",
-          "event_time": "2026-12-05T00:10:28+08:00",
-          "source_id": "cb184b7b30eb2c5e541b46d7145c27b5d0d2fec7fd6b23b6cc906164a9986f88",
+          "headline_zh": "中國央行副行長表示將在第十五個五年規劃期間進一步提振國內有效需求",
+          "summary_zh": "中國人民銀行副行長表態，將在「十五五」規劃期間著力增強國內有效需求，並推動實質資本與人力資本投資的深度結合。",
+          "event_time": "2026-12-05T16:36:56+08:00",
+          "source_id": "dc3958bbc85ed51f7d0bad42d8b5b1eed8a8795b2a2fb87837b3518b3a7692aa",
           "source_detail": {
-            "id": "cb184b7b30eb2c5e541b46d7145c27b5d0d2fec7fd6b23b6cc906164a9986f88",
-            "time": "2026-12-05T00:10:28+08:00",
-            "headline": "Bank of England urges lenders to migrate as soon as possible to post-quantum security - sources.",
-            "link": "https://www.financialjuice.com/News/9880447/Bank-of-England-urges-lenders-to-migrate-as-soon-as-possible-to-post-quantum-security---sources.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 3,
-          "headline_zh": "日本央行副總裁冰見野良三肯定前期寬鬆政策支持工資與物價溫和增長",
-          "summary_zh": "日本央行（BOJ）副總裁冰見野良三表示，過去的貨幣寬鬆與政府政策支撐了經濟動能，並帶動溫和的工資與物價成長。",
-          "event_time": "2026-12-04T11:07:10+08:00",
-          "source_id": "82fa21da62e72ef7a91aacf657c87fc6fcd52284c8f71927a9c776a25a3210f3",
-          "source_detail": {
-            "id": "82fa21da62e72ef7a91aacf657c87fc6fcd52284c8f71927a9c776a25a3210f3",
-            "time": "2026-12-04T11:07:10+08:00",
-            "headline": "Bank of Japan deputy governor Himino: BoJ's previous monetary easing and government actions boosted economy, supported modest wage and inflation gains",
-            "link": "https://www.financialjuice.com/News/9879311/Bank-of-Japan-deputy-governor-Himino-BoJs-previous-monetary-easing-and-government-actions-boosted-economy-supported-modest-wage-and-inflation-gains.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 3,
-          "headline_zh": "委內瑞拉央行總裁承諾於2027年中履行IMF第四條款義務",
-          "summary_zh": "委內瑞拉央行行長表示，該國計畫於2027年年中前全面履行國際貨幣基金組織（IMF）第四條款的諮商義務。",
-          "event_time": "2026-12-04T06:56:42+08:00",
-          "source_id": "102b48b80f163f2e933cfe3a99eca68c146400073b0edfb56dbd2562edc22b3d",
-          "source_detail": {
-            "id": "102b48b80f163f2e933cfe3a99eca68c146400073b0edfb56dbd2562edc22b3d",
-            "time": "2026-12-04T06:56:42+08:00",
-            "headline": "Venezuela central bank chief: country to meet IMF Article IV obligations by mid-2027",
-            "link": "https://www.financialjuice.com/News/9879020/Venezuela-central-bank-chief-country-to-meet-IMF-Article-IV-obligations-by-mid-2027.aspx?xy=rss",
+            "id": "dc3958bbc85ed51f7d0bad42d8b5b1eed8a8795b2a2fb87837b3518b3a7692aa",
+            "time": "2026-12-05T16:36:56+08:00",
+            "headline": "China's central bank deputy governor: China will further boost effective domestic demand during 15 five-year plan",
+            "link": "https://www.financialjuice.com/News/9881323/Chinas-central-bank-deputy-governor-China-will-further-boost-effective-domestic-demand-during-15-five-year-plan.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         }
@@ -304,44 +79,30 @@
       "category": "財政政策",
       "news": [
         {
-          "importance_score": 4,
-          "headline_zh": "白宮顧問 Hassett：財政部可透過扭轉操作壓低長端利率以縮減赤字負擔",
-          "summary_zh": "白宮資深經濟顧問 Hassett 指出，美國財政部可透過政策操作維持低利率環境，從而有效降低政府龐大的財政赤字融資成本。",
-          "event_time": "2026-12-04T23:48:53+08:00",
-          "source_id": "91c6426dded8caa4c34dedae4cf2e7bd2c1a879a5c34009a0fb1ef002b7ef4cf",
+          "importance_score": 3,
+          "headline_zh": "印度與英國財政首長進行通話並訂於12月10日再度會晤協商貿易爭端",
+          "summary_zh": "印度財政部長已與英國財政大臣（UK Chancellor of the Exchequer）就英國大宗蘇格蘭威士忌進口關稅爭端展開通話協商，雙方尋求順利解決貿易分歧並將於12月10日再度會晤。",
+          "event_time": "2026-12-05T20:12:02+08:00",
+          "source_id": "c5d478a6b1051c4232b1da64a242f484f00ac5733205cbb1a6ab1b0aebd72ef2",
           "source_detail": {
-            "id": "91c6426dded8caa4c34dedae4cf2e7bd2c1a879a5c34009a0fb1ef002b7ef4cf",
-            "time": "2026-12-04T23:48:53+08:00",
-            "headline": "WH Sr. Adviser Hassett: Treasury could twist to low rates, reducing deficit.",
-            "link": "https://www.financialjuice.com/News/9880435/WH-Sr-Adviser-Hassett-Treasury-could-twist-to-low-rates-reducing-deficit.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "美國五角大廈將對國防承包商豁免川普關鍵礦物與磁鐵進口禁令",
-          "summary_zh": "美國國防部通知承包商，將對原定於1月1日生效的中國關鍵礦產和磁鐵進口禁令提供豁免，避免衝擊國防供應鏈。",
-          "event_time": "2026-12-04T23:13:55+08:00",
-          "source_id": "84fd6b236fdf10fe629ac6e5d42fa47d1c8781045787925e9a2ed9b7b03cbf92",
-          "source_detail": {
-            "id": "84fd6b236fdf10fe629ac6e5d42fa47d1c8781045787925e9a2ed9b7b03cbf92",
-            "time": "2026-12-04T23:13:55+08:00",
-            "headline": "US to allow China critical minerals and magnets despite Trump ban. Pentagon tells contractors it will offer waivers on Jan. 1 ban.",
-            "link": "https://www.financialjuice.com/News/9880351/US-to-allow-China-critical-minerals-and-magnets-despite-Trump-ban-Pentagon-tells-contractors-it-will-offer-waivers-on-Jan-1-ban.aspx?xy=rss",
+            "id": "c5d478a6b1051c4232b1da64a242f484f00ac5733205cbb1a6ab1b0aebd72ef2",
+            "time": "2026-12-05T20:12:02+08:00",
+            "headline": "India finance minister: spoke to UK chancellor of the exchequer on Friday on UK bulk scotch imports concern",
+            "link": "https://www.financialjuice.com/News/9881455/India-finance-minister-spoke-to-UK-chancellor-of-the-exchequer-on-Friday-on-UK-bulk-scotch-imports-concern.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 3,
-          "headline_zh": "日本財務大臣片山皋月致力提升日本國債對散戶投資者的吸引力",
-          "summary_zh": "日本財務大臣片山皋月（Satsuki Katayama）表示，財務省將重點加強日本國債（JGB）對零售散戶的吸引力以分散融資結構。",
-          "event_time": "2026-12-04T08:45:10+08:00",
-          "source_id": "da9fdcc996615d08c196df6906c820d36d272a1b9514ab4a6e2dfe410fed371b",
+          "headline_zh": "印度財政部長表示有信心達成2027財政年度財政赤字目標並維持稅收計畫",
+          "summary_zh": "印度財政部長表示對實現2027財年財政赤字縮減目標充滿信心，政府正致力實現預算稅收目標，並研議針對外國投資人的稅收調整方案以支持財政平衡。",
+          "event_time": "2026-12-05T20:06:56+08:00",
+          "source_id": "080cfadad15a80aa60d1ae86e6b9c4efdb35add3c6324abef5beba01642dfd4a",
           "source_detail": {
-            "id": "da9fdcc996615d08c196df6906c820d36d272a1b9514ab4a6e2dfe410fed371b",
-            "time": "2026-12-04T08:45:10+08:00",
-            "headline": "Japan finance minister Katayama: will focus on boosting appeal of Japan government bonds for retail investors",
-            "link": "https://www.financialjuice.com/News/9879110/Japan-finance-minister-Katayama-will-focus-on-boosting-appeal-of-Japan-government-bonds-for-retail-investors.aspx?xy=rss",
+            "id": "080cfadad15a80aa60d1ae86e6b9c4efdb35add3c6324abef5beba01642dfd4a",
+            "time": "2026-12-05T20:06:56+08:00",
+            "headline": "India finance minister: confident of achieving fiscal deficit target for fiscal year 2027",
+            "link": "https://www.financialjuice.com/News/9881447/India-finance-minister-confident-of-achieving-fiscal-deficit-target-for-fiscal-year-2027.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         }
@@ -352,71 +113,43 @@
       "news": [
         {
           "importance_score": 5,
-          "headline_zh": "美國11月非農就業人數意外驟減6,000人，大幅低於市場預期",
-          "summary_zh": "美國11月非農就業人口減少6,000人，遠低於市場預期的增加90,000人，前值亦下修至144,000人，顯示勞動市場出現顯著降溫跡象。",
-          "event_time": "2026-12-04T21:30:38+08:00",
-          "source_id": "b746cf713941d6a3f57e2486bdf4e5435c0a4110db67154e2512bcca6c37cb96",
+          "headline_zh": "卡達能源部長表示荷姆茲海峽封鎖造成數十億美元損失並嚴重衝擊營收",
+          "summary_zh": "卡達能源部長卡阿比（Saad Sherida Al-Kaabi）表示，荷姆茲海峽封鎖已導致卡達遭受數十億美元損失；因航道受阻阻礙設備進口，卡達北方氣田西部擴建計畫（North Field West）將被迫推延，卡達能源公司將依航運狀況滾動延長不可抗力聲明。",
+          "event_time": "2026-12-05T16:55:52+08:00",
+          "source_id": "9bcc824e3aa00d5ebb8403eba1f7d6140baca9a641961775940784d6bb0b433f",
           "source_detail": {
-            "id": "b746cf713941d6a3f57e2486bdf4e5435c0a4110db67154e2512bcca6c37cb96",
-            "time": "2026-12-04T21:30:38+08:00",
-            "headline": "US Nonfarm Payrolls Actual -6k (Forecast 90k, Previous 165k ,Revision 144k)",
-            "link": "https://www.financialjuice.com/News/9880142/US-Nonfarm-Payrolls-Actual--6k-Forecast-90k-Previous-165k-Revision-144k.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "密西根大學12月初值消費者信心升至55.7，通膨預期維持3.5%",
-          "summary_zh": "美國12月密西根大學消費者信心指數初值升至55.7，1年期通膨預期初值維持在3.5%，5年期通膨預期降至3.2%。",
-          "event_time": "2026-12-04T23:00:01+08:00",
-          "source_id": "29fd1f3e9d3da952a9e6b287d70b4e8bf15e8cc824788c47843f1be6e126fb12",
-          "source_detail": {
-            "id": "29fd1f3e9d3da952a9e6b287d70b4e8bf15e8cc824788c47843f1be6e126fb12",
-            "time": "2026-12-04T23:00:01+08:00",
-            "headline": "University Michigan Sentiment Prelim Actual 55.7 (Forecast 53.2, Previous 51.5)",
-            "link": "https://www.financialjuice.com/News/9880317/University-Michigan-Sentiment-Prelim-Actual-557-Forecast-532-Previous-515.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "加拿大11月失業率下降至6.4%，就業人口增幅優於預期",
-          "summary_zh": "加拿大統計局公布11月失業率降至6.4%，預期為6.7%；就業人數增加23,900人，高於預期的18,000人。",
-          "event_time": "2026-12-04T21:30:01+08:00",
-          "source_id": "370b0422916764dd9687701eff7fd1fad29a92b0ef1d056177097c8e19a384ca",
-          "source_detail": {
-            "id": "370b0422916764dd9687701eff7fd1fad29a92b0ef1d056177097c8e19a384ca",
-            "time": "2026-12-04T21:30:01+08:00",
-            "headline": "Canadian Unemployment Rate Actual 6.4% (Forecast 6.7%, Previous 6.7%)",
-            "link": "https://www.financialjuice.com/News/9880138/Canadian-Unemployment-Rate-Actual-64-Forecast-67-Previous-67.aspx?xy=rss",
+            "id": "9bcc824e3aa00d5ebb8403eba1f7d6140baca9a641961775940784d6bb0b433f",
+            "time": "2026-12-05T16:55:52+08:00",
+            "headline": "Qatar energy minister Kaabi: closure of Strait of Hormuz has caused Qatar billions in losses and severely hit revenues",
+            "link": "https://www.financialjuice.com/News/9881345/Qatar-energy-minister-Kaabi-closure-of-Strait-of-Hormuz-has-caused-Qatar-billions-in-losses-and-severely-hit-revenues.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 3,
-          "headline_zh": "經合組織（OECD）上修英國2026年經濟成長預測至1.6%",
-          "summary_zh": "OECD在最新經濟展望中將英國2026年GDP成長預估由9月的1.1%上修至1.6%，但警告全球經濟風險依然偏向向下行。",
-          "event_time": "2026-12-04T18:00:35+08:00",
-          "source_id": "81c42100e18e3e1d4d631e172168e2e4e8ce7197bc92e82c2836b39b62d67287",
+          "headline_zh": "印度財政部長預估2026-27年維持強勁成長並密切關注通膨",
+          "summary_zh": "印度財政部長指出民間投資正加速成長，2026至2027年將保持強勁擴張力道，政府正實施供給面措施控制通膨，同時致力維持盧比匯率穩定。",
+          "event_time": "2026-12-05T18:09:11+08:00",
+          "source_id": "98faed84e1ace9586cc8592052063a4426c980d59c5d3d937aeb73531ee3818a",
           "source_detail": {
-            "id": "81c42100e18e3e1d4d631e172168e2e4e8ce7197bc92e82c2836b39b62d67287",
-            "time": "2026-12-04T18:00:35+08:00",
-            "headline": "OECD raises 2026 UK growth forecast to 1.6% from 1.1%",
-            "link": "https://www.financialjuice.com/News/9879852/OECD-raises-2026-UK-growth-forecast-to-16-from-11.aspx?xy=rss",
+            "id": "98faed84e1ace9586cc8592052063a4426c980d59c5d3d937aeb73531ee3818a",
+            "time": "2026-12-05T18:09:11+08:00",
+            "headline": "India finance minister: 2026-27 expected to be a strong growth year overall",
+            "link": "https://www.financialjuice.com/News/9881377/India-finance-minister-2026-27-expected-to-be-a-strong-growth-year-overall.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
-          "importance_score": 3,
-          "headline_zh": "歐元區10月零售銷售月增0.4%略優於預期",
-          "summary_zh": "歐元區10月零售銷售月率上升0.4%，優於預期的0.3%，展現歐元區內部消費微幅回升。",
-          "event_time": "2026-12-04T18:00:01+08:00",
-          "source_id": "4e8ffebf65c76da824b3b2696cc4d977c06f8b7d84e87186b5ff6e0ad511e952",
+          "importance_score": 2,
+          "headline_zh": "世界銀行力求在下一輪融資中為貧困國家募集至少1000億美元資金",
+          "summary_zh": "世界銀行（World Bank）高層表示目標在下一輪融資循環中為全球低收入國家募集至少1000億美元資金，以緩解貧困國家的發展融資壓力。",
+          "event_time": "2026-12-05T20:00:02+08:00",
+          "source_id": "a439ddb87c804869c88f7d2a1a43db75a7b74cc01c4f6deacf73e9686837e857",
           "source_detail": {
-            "id": "4e8ffebf65c76da824b3b2696cc4d977c06f8b7d84e87186b5ff6e0ad511e952",
-            "time": "2026-12-04T18:00:01+08:00",
-            "headline": "Eurozone Retail Sales MoM Actual 0.4% (Forecast 0.3%, Previous -0.7%)",
-            "link": "https://www.financialjuice.com/News/9879843/Eurozone-Retail-Sales-MoM-Actual-04-Forecast-03-Previous--07.aspx?xy=rss",
+            "id": "a439ddb87c804869c88f7d2a1a43db75a7b74cc01c4f6deacf73e9686837e857",
+            "time": "2026-12-05T20:00:02+08:00",
+            "headline": "World Bank aims for at least $100 billion for poor nations in next funding round, executive says",
+            "link": "https://www.financialjuice.com/News/9881441/World-Bank-aims-for-at-least-100-billion-for-poor-nations-in-next-funding-round-executive-says.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         }
@@ -427,127 +160,113 @@
       "news": [
         {
           "importance_score": 5,
-          "headline_zh": "美國副總統范斯會晤卡達與阿聯官員，協調重啟與伊朗外交接觸",
-          "summary_zh": "美媒報導，美國副總統范斯（JD Vance）與卡達及阿聯酋高層會晤，以協調針對伊朗的外交接觸管道與衝突降溫。",
-          "event_time": "2026-12-05T02:31:46+08:00",
-          "source_id": "6254dee94a70218a5bc27f8a156f21c7d3941038d3af94ce42f7ea4a67e88b8b",
+          "headline_zh": "伊朗革命衛隊宣稱五艘油輪在荷姆茲海峽未授權路線進行非法轉運時發生爆炸",
+          "summary_zh": "伊朗伊斯蘭革命衛隊指出，五艘在荷姆茲海峽附近未授權航線上進行非法石油轉運的油輪發生連續爆炸，加深航運保險與全球原油供應通道的中斷恐慌。",
+          "event_time": "2026-12-06T02:49:02+08:00",
+          "source_id": "ddc6ee964709fe5b5883edec8367ab9e7a88434d8c6e8137f366873dae633c03",
           "source_detail": {
-            "id": "6254dee94a70218a5bc27f8a156f21c7d3941038d3af94ce42f7ea4a67e88b8b",
-            "time": "2026-12-05T02:31:46+08:00",
-            "headline": "JD Vance meets officials to coordinate Iran outreach - Axios",
-            "link": "https://www.financialjuice.com/News/9880635/JD-Vance-meets-officials-to-coordinate-Iran-outreach---Axios.aspx?xy=rss",
+            "id": "ddc6ee964709fe5b5883edec8367ab9e7a88434d8c6e8137f366873dae633c03",
+            "time": "2026-12-06T02:49:02+08:00",
+            "headline": "Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz - Mehr",
+            "link": "https://www.financialjuice.com/News/9881638/Irans-Revolutionary-Guards-five-tankers-explode-after-illicit-oil-transfers-via-unauthorized-routes-near-Strait-of-Hormuz---Mehr.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 5,
-          "headline_zh": "巴基斯坦正式邀請美國與伊朗至伊斯蘭瑪巴德進行和平談判",
-          "summary_zh": "巴基斯坦總理辦公室表示，總理夏立夫（Shehbaz Sharif）正積極展開外交斡旋，正式邀請美伊兩國代表前往伊斯蘭瑪巴德重啟談判並化解中東衝突。",
-          "event_time": "2026-12-04T23:06:55+08:00",
-          "source_id": "01fba277de4f243d3a70d36cba710225273d915e18363cf293c11b374ec50984",
+          "headline_zh": "沙烏地聯軍對葉門胡塞武裝發動決定性打擊；胡塞威脅攻擊沙烏地阿美利雅德總部",
+          "summary_zh": "葉門胡塞武裝襲擊沙烏地法拉桑島（Farasan Island）及利雅德後，沙烏地領導的多國聯軍宣布對胡塞目標實施果斷軍事回擊並轟炸沙那油品設施；胡塞武裝隨即威脅若空襲持續將攻擊沙烏地阿美（Saudi Aramco）位於利雅德的總部及重要地標。",
+          "event_time": "2026-12-05T22:21:06+08:00",
+          "source_id": "f71d1910d6ecde271975f37b058333130e3c3a31fb777babc56f180bf6d8e057",
           "source_detail": {
-            "id": "01fba277de4f243d3a70d36cba710225273d915e18363cf293c11b374ec50984",
-            "time": "2026-12-04T23:06:55+08:00",
-            "headline": "Pakistan PM Office: PM Shehbaz Sharif reaffirms resolve to continue diplomatic efforts for resolving regional disputes, invites Iran and US for talks",
-            "link": "https://www.financialjuice.com/News/9880338/Pakistan-PM-Office-PM-Shehbaz-Sharif-reaffirms-resolve-to-continue-diplomatic-efforts-for-resolving-regional-disputes-invites-Iran-and-US-for-talks.aspx?xy=rss",
+            "id": "f71d1910d6ecde271975f37b058333130e3c3a31fb777babc56f180bf6d8e057",
+            "time": "2026-12-05T22:21:06+08:00",
+            "headline": "Yemen's Houthis threaten to hit Aramco's Riyadh headquarters if Saudi Arabia launches planned strikes in Sanaa: military spokesman",
+            "link": "https://www.financialjuice.com/News/9881540/Yemens-Houthis-threaten-to-hit-Aramcos-Riyadh-headquarters-if-Saudi-Arabia-launches-planned-strikes-in-Sanaa-military-spokesman.aspx?xy=rss",
+            "source": "FinancialJuice"
+          }
+        },
+        {
+          "importance_score": 5,
+          "headline_zh": "伊朗媒體稱防空部隊擊落美軍F-16戰機；伊朗司令部隨後稱該機遭另一架美戰機擊落",
+          "summary_zh": "伊朗邁赫爾通訊社（Mehr）宣稱伊朗防空部隊在荷姆茲海峽擊落美軍F-16戰機；但隨後伊朗哈塔姆安比亞中央指揮部（Khatam al-Anbiya）發言人改口稱該架美軍F-16是由另一架美軍F-16誤擊墜毀。",
+          "event_time": "2026-12-05T14:39:53+08:00",
+          "source_id": "188d88778577dddcb539f633d9191bffd9225701dc832f860ff4778d9efa5e00",
+          "source_detail": {
+            "id": "188d88778577dddcb539f633d9191bffd9225701dc832f860ff4778d9efa5e00",
+            "time": "2026-12-05T14:39:53+08:00",
+            "headline": "Iran's Mehr news agency: US F-16 fighter jet shot down by Iranian air defenses over Strait of Hormuz",
+            "link": "https://www.financialjuice.com/News/9881285/Irans-Mehr-news-agency-US-F-16-fighter-jet-shot-down-by-Iranian-air-defenses-over-Strait-of-Hormuz.aspx",
+            "source": "FinancialJuice"
+          }
+        },
+        {
+          "importance_score": 5,
+          "headline_zh": "川普表示美軍F-16戰機飛行員平安但尚無法確定墜毀是遭擊落或機械故障",
+          "summary_zh": "針對美軍F-16戰機在阿曼海岸與荷姆茲海峽附近墜毀事件，美國前總統川普（Donald Trump）與美軍中央司令部（US CENTCOM）證實飛行員已獲救，但川普表示目前尚不能確定該機是遭擊中還是發生機械故障。",
+          "event_time": "2026-12-05T07:41:23+08:00",
+          "source_id": "0a1798e5480363d84c300b33614e6df1816271479c327947289efdfad1f3d0b3",
+          "source_detail": {
+            "id": "0a1798e5480363d84c300b33614e6df1816271479c327947289efdfad1f3d0b3",
+            "time": "2026-12-05T07:41:23+08:00",
+            "headline": "Trump on F-16: Uncertain if Hit or Technical Issue with Aircraft",
+            "link": "https://www.financialjuice.com/News/9880979/Trump-on-F-16-Uncertain-if-Hit-or-Technical-Issue-with-Aircraft.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 4,
-          "headline_zh": "沙烏地防空部隊於利雅德空域攔截並摧毀胡塞武裝發射之彈道飛彈",
-          "summary_zh": "沙烏地主導的多國聯軍宣布，成功攔截並摧毀葉門胡塞武裝朝利雅德地區發射的彈道飛彈與巡弋飛彈。",
-          "event_time": "2026-12-05T06:36:05+08:00",
-          "source_id": "d464bf989d0c8ddcaadeadfbc95d2d571a2e22a5f5dc64d18729362bf67a358c",
+          "headline_zh": "伊朗外長阿拉格齊表態伊朗已做好開戰或外交談判準備",
+          "summary_zh": "伊朗外交部長阿拉格齊（Abbas Araqchi）在杜哈表示，若美國接受伊朗條件，外交斡旋可重新展開；伊朗已準備好迎接新戰爭或重啟外交談判，並期望透過與美方的臨時協議結束黎巴嫩衝突。",
+          "event_time": "2026-12-05T21:49:54+08:00",
+          "source_id": "8bf911b0aac65a786ac7bd7eb7a28a793f3cbb53a86146cc622900c59ac873a8",
           "source_detail": {
-            "id": "d464bf989d0c8ddcaadeadfbc95d2d571a2e22a5f5dc64d18729362bf67a358c",
-            "time": "2026-12-05T06:36:05+08:00",
-            "headline": "Saudi-led coalition: ballistic missile launched by Yemen's Houthis toward Riyadh region intercepted and destroyed",
-            "link": "https://www.financialjuice.com/News/9880928/Saudi-led-coalition-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh-region-intercepted-and-destroyed.aspx?xy=rss",
+            "id": "8bf911b0aac65a786ac7bd7eb7a28a793f3cbb53a86146cc622900c59ac873a8",
+            "time": "2026-12-05T21:49:54+08:00",
+            "headline": "Doha: Iran's Aragchi says Tehran ready for new war or diplomacy, US can decide",
+            "link": "https://www.financialjuice.com/News/9881519/Doha-Irans-Aragchi-says-Tehran-ready-for-new-war-or-diplomacy-US-can-decide.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 4,
-          "headline_zh": "英國海事貿易局：阿聯富吉拉外海油輪起火事件確認為拋射物攻擊所致",
-          "summary_zh": "英國海事貿易行動辦公室（UKMTO）將阿曼灣富吉拉外海9浬處的油輪起火事件重新歸類為攻擊事件，確認火災由外部射彈引發。",
-          "event_time": "2026-12-05T04:35:48+08:00",
-          "source_id": "4b6096cf7f515ca8cb7145350029b443697f6fbb5cdc227477e5a574c4c53f55",
+          "headline_zh": "英國海事貿易行動辦公室回報阿聯外海油輪遭不明物體擊中並起火",
+          "summary_zh": "英國海事貿易行動辦公室（UKMTO）接獲通報，一艘在阿聯富吉拉（Fujairah）以東錨泊的油輪遭不明拋射物擊中起火，隨後該火勢已撲滅且全員安全；稍後在迪巴（Dibba）附近亦有油輪回報遭受類似攻擊。",
+          "event_time": "2026-12-05T16:29:24+08:00",
+          "source_id": "6959154190acf68389ada32cb945322339afe131038435ba4562609df618dec5",
           "source_detail": {
-            "id": "4b6096cf7f515ca8cb7145350029b443697f6fbb5cdc227477e5a574c4c53f55",
-            "time": "2026-12-05T04:35:48+08:00",
-            "headline": "UKMTO: Reclassified as attack as fire started by projectile",
-            "link": "https://www.financialjuice.com/News/9880787/UKMTO-Reclassified-as-attack-as-fire-started-by-projectile.aspx?xy=rss",
+            "id": "6959154190acf68389ada32cb945322339afe131038435ba4562609df618dec5",
+            "time": "2026-12-05T16:29:24+08:00",
+            "headline": "UKMTO: tanker hit by unidentified projectile causing fire, now extinguished",
+            "link": "https://www.financialjuice.com/News/9881314/UKMTO-tanker-hit-by-unidentified-projectile-causing-fire-now-extinguished.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 4,
-          "headline_zh": "卡達元首與川普通話，重點討論區域降溫與海上航行安全",
-          "summary_zh": "卡達埃米爾與川普通話，深入討論中東局勢緩和、荷姆茲海峽海上安全與加薩走廊問題。",
-          "event_time": "2026-12-05T04:16:28+08:00",
-          "source_id": "7f2ebb92f8ab6c7c4d80d9830010bd73698167bccd2830f8e3c083c0b901a03d",
+          "headline_zh": "伊朗革命衛隊海軍宣稱隔夜扣押一艘美軍無人艇",
+          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）海軍表示，其部隊在夜間扣押了一艘在波斯灣區域活動的美軍無人艇，加劇波斯灣海上對峙與軍事衝突風險。",
+          "event_time": "2026-12-05T15:32:53+08:00",
+          "source_id": "6bc1adb7a700f6f12ef7483eaabf7b676799c06516a28d65f4a970fa3117bfcc",
           "source_detail": {
-            "id": "7f2ebb92f8ab6c7c4d80d9830010bd73698167bccd2830f8e3c083c0b901a03d",
-            "time": "2026-12-05T04:16:28+08:00",
-            "headline": "Qatar's Emir and Trump discussed regional de-escalation, maritime security and Gaza in phone call - Emiri Diwan",
-            "link": "https://www.financialjuice.com/News/9880755/Qatars-Emir-and-Trump-discussed-regional-de-escalation-maritime-security-and-Gaza-in-phone-call---Emiri-Diwan.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "美軍中央司令部在荷姆茲海峽再度摧毀企圖布設水雷的伊朗海上無人艇",
-          "summary_zh": "美國中央司令部（CENTCOM）表示，美軍部隊在荷姆茲海峽再度精確打擊了一艘企圖布設水雷的伊朗無人水面載具（Sea Drone）。",
-          "event_time": "2026-12-05T02:03:18+08:00",
-          "source_id": "ea922242cd46a8854246d7ae8807ab489dc66f498bcde264a524ecc8679bb444",
-          "source_detail": {
-            "id": "ea922242cd46a8854246d7ae8807ab489dc66f498bcde264a524ecc8679bb444",
-            "time": "2026-12-05T02:03:18+08:00",
-            "headline": "US Military: CENTCOM forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, December 3rd",
-            "link": "https://www.financialjuice.com/News/9880605/US-Military-CENTCOM-forces-struck-another-Iranian-sea-drone-attempting-to-lay-mines-in-the-Strait-of-Hormuz-December-3rd.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "伊朗總統裴澤斯基安於高峰會表態堅持和平解決衝突以終止戰爭",
-          "summary_zh": "伊朗總統裴澤斯基安（Masoud Pezeshkian）在經濟合作組織峰會上表示，伊朗堅持透過和平方式解決爭端以儘快結束戰爭狀態。",
-          "event_time": "2026-12-04T20:47:55+08:00",
-          "source_id": "f86898bd9e53b8d7eb3b3febfb3ca8f677ee1237af64724ed1933cca6e9e3037",
-          "source_detail": {
-            "id": "f86898bd9e53b8d7eb3b3febfb3ca8f677ee1237af64724ed1933cca6e9e3037",
-            "time": "2026-12-04T20:47:55+08:00",
-            "headline": "Iranian president Pezeshkian tells eco summit Iran insists on peaceful resolution of conflict to end war - State TV",
-            "link": "https://www.financialjuice.com/News/9880090/Iranian-president-Pezeshkian-tells-eco-summit-Iran-insists-on-peaceful-resolution-of-conflict-to-end-war---State-TV.aspx?xy=rss",
-            "source": "FinancialJuice"
-          }
-        },
-        {
-          "importance_score": 4,
-          "headline_zh": "伊朗革命衛隊稱自昨夜起已有3艘油輪在波斯灣水域觸雷",
-          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）聲稱，自昨晚以來已有3艘油輪在相關海域觸發水雷，航運風險驟升。",
-          "event_time": "2026-12-04T16:58:39+08:00",
-          "source_id": "f6f20df0b97c6ea474a714caa8f32af2cfd4f687b590a0edb8dbf1670a70d72f",
-          "source_detail": {
-            "id": "f6f20df0b97c6ea474a714caa8f32af2cfd4f687b590a0edb8dbf1670a70d72f",
-            "time": "2026-12-04T16:58:39+08:00",
-            "headline": "Iran's IRGC claims 3 tankers hit mines since last night - Tasnim",
-            "link": "https://www.financialjuice.com/News/9879763/Irans-IRGC-claims-3-tankers-hit-mines-since-last-night---Tasnim.aspx?xy=rss",
+            "id": "6bc1adb7a700f6f12ef7483eaabf7b676799c06516a28d65f4a970fa3117bfcc",
+            "time": "2026-12-05T15:32:53+08:00",
+            "headline": "Iran's Revolutionary Guards navy: It seized U.S. unmanned vessel overnight - Iranian state media",
+            "link": "https://www.financialjuice.com/News/9881300/Irans-Revolutionary-Guards-navy-It-seized-US-unmanned-vessel-overnight---Iranian-state-media.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         },
         {
           "importance_score": 3,
-          "headline_zh": "俄羅斯在黑海襲擊運載軍用物資的貨輪並空襲烏克蘭電網變電所",
-          "summary_zh": "俄羅斯國防部聲稱在黑海擊中一艘載有軍事物資的貨輪，並對基輔與第聶伯羅的電力設施展開精確打擊。",
-          "event_time": "2026-12-04T12:56:14+08:00",
-          "source_id": "ac6d4add7634886ccd40425507c1d2bbbf00383624a51864b55aa4041da5e386",
+          "headline_zh": "克里姆林宮表示調整烏克蘭談判形式前需先釐清歐洲國家立場",
+          "summary_zh": "俄羅斯克里姆林宮表示，在調整俄烏和談機制與形式前必須先明確歐洲國家的具體立場，同時俄羅斯邀請歐洲官員訪問莫斯科的提議依然有效。",
+          "event_time": "2026-12-05T19:05:11+08:00",
+          "source_id": "bd3bdb8e0dbbf5600fd7332d090c10357d911aaee257b8dd76bed0ab2c83579e",
           "source_detail": {
-            "id": "ac6d4add7634886ccd40425507c1d2bbbf00383624a51864b55aa4041da5e386",
-            "time": "2026-12-04T12:56:14+08:00",
-            "headline": "Russia strikes cargo ship carrying military gear in Black Sea: Russian defense ministry",
-            "link": "https://www.financialjuice.com/News/9879510/Russia-strikes-cargo-ship-carrying-military-gear-in-Black-Sea-Russian-defense-ministry.aspx?xy=rss",
+            "id": "bd3bdb8e0dbbf5600fd7332d090c10357d911aaee257b8dd76bed0ab2c83579e",
+            "time": "2026-12-05T19:05:11+08:00",
+            "headline": "Kremlin: Need to clarify Europeans' stance on Ukraine before adjusting negotiation format - RIA",
+            "link": "https://www.financialjuice.com/News/9881413/Kremlin-Need-to-clarify-Europeans-stance-on-Ukraine-before-adjusting-negotiation-format---RIA.aspx?xy=rss",
             "source": "FinancialJuice"
           }
         }
@@ -555,29 +274,31 @@
     }
   ],
   "discarded": {
-    "estimated_count": 346,
+    "estimated_count": 88,
     "reasons": [
-      "過濾無實質數據之相關性矩陣、外匯與期貨隱含波動率數據",
-      "過濾各央行無具體利率預測數值之純機率指標（如 Fed/ECB/BoE Interest Rate Probabilities 等）",
-      "過濾例行性 CFTC 持倉頭寸純數據快報",
-      "過濾重複發布之同一記者會零碎談話細節與重複快訊（如 RBI 記者會中大量極短重複標題）",
-      "過濾缺乏政策實質內容之單純領導人出席行程預告或開場白",
-      "過濾券商例行外匯情緒分析文章與分析師簡短觀點彙編（FJElite 專欄觀點）"
+      "古巴領空不明輕型飛機事件非主要市場關注焦點",
+      "純價格漲跌幅報導（如比特幣與以太幣單一跌幅）",
+      "黃仁勳聽證會證詞發言次數等花絮報導",
+      "川普個人言論（如重新命名山峰、凱旋門官司、白宮發言人人事任命）",
+      "中國境內隧道火災等地方社會意外事故",
+      "同事件多則重複細節與漸進式微幅更新合併去重",
+      "幣安宣傳自身資產安全性與量子資助計畫等公關聲明",
+      "英國情報首長（MI6）演說泛論"
     ]
   },
-  "generated_at": "2026-12-05T07:40:23.145200+08:00",
+  "generated_at": "2026-12-06T07:41:11.439818+08:00",
   "model": "gemini-3.8-flash",
   "source": "FinancialJuice",
-  "input_headline_count": 376,
-  "included_headline_count": 376,
+  "input_headline_count": 105,
+  "included_headline_count": 105,
   "usage_metadata": {
-    "promptTokenCount": 42027,
-    "candidatesTokenCount": 7886,
-    "totalTokenCount": 49913,
+    "promptTokenCount": 13067,
+    "candidatesTokenCount": 4345,
+    "totalTokenCount": 17412,
     "promptTokensDetails": [
       {
         "modality": "TEXT",
-        "tokenCount": 42027
+        "tokenCount": 13067
       }
     ],
     "serviceTier": "standard"
