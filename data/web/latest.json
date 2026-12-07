@@ -1,70 +1,58 @@
 {
-  "generated_at": "2026-12-07T07:41:23.122089+08:00",
-  "summary_generated_at": "2026-12-07T07:41:23.122089+08:00",
-  "data_updated_at": "2026-12-07T06:50:22.481887+08:00",
+  "generated_at": "2026-12-08T07:41:24.153902+08:00",
+  "summary_generated_at": "2026-12-08T07:41:24.153902+08:00",
+  "data_updated_at": "2026-12-08T07:14:19.452714+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-12-04T05:00:00+08:00",
-  "period_end": "2026-12-07T06:50:22.481887+08:00",
+  "period_start": "2026-12-07T05:00:00+08:00",
+  "period_end": "2026-12-08T07:14:19.452714+08:00",
   "model": "gemini-3.8-flash",
   "source_digest_files": [
-    "data/digests/2026/12/2026-12-03.json",
-    "data/digests/2026/12/2026-12-04.json",
-    "data/digests/2026/12/2026-12-05.json",
     "data/digests/2026/12/2026-12-06.json",
-    "data/digests/2026/12/2026-12-07.json"
+    "data/digests/2026/12/2026-12-07.json",
+    "data/digests/2026/12/2026-12-08.json"
   ],
-  "event_count": 83,
+  "event_count": 29,
   "summary_points": [
-    "中東地緣衝突急遽升溫，美軍在阿曼灣癱瘓商用油輪，且荷姆茲海峽多艘油輪遭襲受損，卡達能源部長示警封鎖已造成數十億美元損失並推延天然氣擴建計畫。",
-    "沙烏地聯軍與葉門胡塞武裝衝突擴大，胡塞襲擊沙烏地發電廠及首都利雅德地標建築，並威脅鎖定沙烏地阿美總部，聯軍則展開全面軍事回擊。",
-    "伊朗外長阿拉奇表示絕不退出談判桌，稱重啟荷姆茲海峽責任在美方，美方與巴基斯坦等國亦積極展開外交斡旋，顯示區域局勢在軍事對峙下仍保留外交談判途徑。",
-    "日本央行據報已通知政府擬於12月會議將政策利率升至1.50%，持續推進貨幣正常化並加劇全球利差交易平倉風險。",
-    "美國11月非農就業人口意外驟減6,000人，遠遜於市場預期，引發勞動力市場冷卻疑慮，並促使交易員迅速下調聯準會未來的升息押注。",
-    "印度央行意外大幅升息50個基點至6.50%，以強硬貨幣緊縮姿態應對廣泛且持續的通膨上行風險。",
-    "輝達面臨重大治理與監管挑戰，董事會針對前執行長黃仁勳展開利益衝突調查，公司因財務內控缺陷延遲提交10-Q財報，且美國司法部亦針對其關聯企業展開調查。",
-    "科技與半導體供應鏈板塊震盪，台積電確認維持美國亞利桑那州投資，而SK海力士則取消在紐約州450億美元的晶圓廠投資計畫。",
-    "受企業信用風險升高影響，甲骨文2031年到期美元債收益率攀升至8.47%歷史新高，5年期信用違約交換（CDS）同步飆升，反映科技巨頭融資環境承壓。",
-    "白宮顧問Hassett表示財政部可透過扭轉操作壓低長端利率以舒緩赤字成本，五角大廈則宣布對國防承包商豁免中國關鍵礦物進口禁令以確保供應鏈穩定。"
+    "美伊地緣政治局勢高度緊繃，荷姆茲海峽發生多起油輪觸雷起火事件，儘管美副總統范斯表示美軍尚未進入主要作戰階段且伊朗釋出談判意願，能源運輸風險仍急劇升高。",
+    "美國總統川普警告若因預算爭端導致聯邦政府停擺，將撤回海外駐軍並終止對烏克蘭援助，眾議院共和黨領袖正研擬精簡版臨時撥款法案以化解危機。",
+    "消息傳出日本央行預計於12月升息至1.50%並獲得日本政府支持，歐洲央行新任總裁被提名人德科斯則強調將堅守價格穩定並促請高債務國防範市場動盪。",
+    "美國財政部完成580億美元3年期公債標售，得標利率升至4.819%，投標倍數達2.74倍，顯示投資人對中期美債具備充足承接力道。",
+    "紐約聯準銀行調查顯示1年期通膨預期降至3.49%，但民眾對就業市場與信貸取得的悲觀情緒攀升，同時10月美國消費信貸增長大幅放緩，反映家庭信貸擴張顯著降溫。",
+    "美國戰略石油儲備降至2.671億桶歷史新低，加上荷姆茲海峽受阻及胡塞武裝攻擊沙烏地發電廠，加深市場對全球能源供應緩衝能力的疑慮。",
+    "科技巨頭輝達、微軟與OpenAI建立AI代理跨系統標準聯盟，同時美國國會公布輝達法務長聽證逐字稿，聚焦晶片銷中調查與政治獻金爭議。",
+    "全球電池大廠LG新能源因遭受嚴重網路攻擊，宣布暫停全球及南韓本土所有生產線運作，引發電動車供應鏈震盪。",
+    "俄羅斯持續對烏克蘭黑海沿岸港口貨船與軍事維修設施發動空襲，使區域海運與戰事風險居高不下。"
   ],
   "blocks": [
     {
       "category": "債市",
       "news": [
         {
-          "source_id": "3bcbb0454987b576ac420584ba86c4e0be8bb5420db76044560511b7cc0bfda5",
+          "source_id": "65cbd26ce2962ab6e5a04c34cb87057f09d91f624eb4f4f5b514585078541279",
           "category": "債市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "中國財政部發行1年期國債，收益率為1.1386%",
-          "summary_zh": "交易員透露，中國財政部發行1年期公債，中標收益率為1.1386%。",
-          "event_time": "2026-12-04T11:39:18+08:00"
+          "headline_zh": "南韓央行以3.280%得標殖利率發行91天期貨幣穩定債券",
+          "summary_zh": "南韓央行完成91天期貨幣穩定債券發行，中標殖利率為3.280%，反映當前短端韓元流動性定價狀況。",
+          "event_time": "2026-12-07T10:15:10+08:00"
         },
         {
-          "source_id": "2327778781df7800a41acabbd91c3ccd976f27aebc0a5d21a662c9ea0338ed71",
+          "source_id": "f460ca9653dcc9555819c4aec7366ad388eecab2c0f3c5616fd47e4dd30b3f58",
           "category": "債市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國就業數據公布後短天期利率期貨大幅跳升",
-          "summary_zh": "在疲軟的非農就業數據公布後，市場降低升息預期，帶動美國短天期利率期貨跳漲。",
-          "event_time": "2026-12-04T21:32:38+08:00"
+          "headline_zh": "美國財政部完成3個月與6個月期國庫券拍賣 得標殖利率分別為4.255%與4.390%",
+          "summary_zh": "美國財政部拍賣3個月與6個月期國庫券，中標殖利率分別達4.255%與4.390%，投標倍數分別為2.61與2.83，顯示短天期融資需求與利率保持高位。",
+          "event_time": "2026-12-08T00:32:42+08:00"
         },
         {
-          "source_id": "d22558a7a9872d774b7210796f4b4d46ff13815579122f20a88c460648463c96",
+          "source_id": "98f42312524ca1e62b5fa6e7cd4950017c9805d6d3a0ac5c6dd8f62cfe71624c",
           "category": "債市",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "甲骨文5年期信用違約交換（CDS）擴大至384.87個基點新高",
-          "summary_zh": "Markit數據顯示，甲骨文5年期信用違約交換（CDS）擴大21.27個基點，報384.87個基點，創歷史新高。",
-          "event_time": "2026-12-04T23:14:11+08:00"
-        },
-        {
-          "source_id": "28477ce8b6df1b04d3e59f9f7956a918a12815d8c95ca2a5ea5adf451b14639d",
-          "category": "債市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "甲骨文2031年到期美元債收益率攀升至8.47%歷史新高",
-          "summary_zh": "受市場信用風險擴大影響，甲骨文（Oracle）2031年到期的美元債券收益率升至8.47%的歷史新高。",
-          "event_time": "2026-12-04T23:23:59+08:00"
+          "headline_zh": "美國財政部完成580億美元3年期公債標售 得標利率4.819%",
+          "summary_zh": "美國財政部發行580億美元3年期國債，中標利率為4.819%，高於前次的4.627%，投標倍數達2.74，顯示投資人對中期美債具備充足承接力道。",
+          "event_time": "2026-12-08T02:03:05+08:00"
         }
       ]
     },
@@ -72,175 +60,58 @@
       "category": "股市",
       "news": [
         {
-          "source_id": "57cc7e2b047cc1cad7e5b39fe90a7b8af62fffcfdc7294188f4acdc393d2e797",
+          "source_id": "a630fbecd2478048d8e408620893ef8ad2b3781679f6360ad2523eb792406bf4",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "LG新能源因遭網路攻擊宣布全球及南韓所有工廠全面停產",
+          "summary_zh": "全球主要電池大廠LG新能源（LG Energy Solution）因遭受嚴重網路攻擊，宣布暫停全球及南韓本土所有生產線運作，引發電動車供應鏈震盪。",
+          "event_time": "2026-12-07T09:01:52+08:00"
+        },
+        {
+          "source_id": "aa94e2a543a659994498547ada91ea127f81bfbb76a34ca6900be93383bab429",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "SpaceX確認維持獨立運營 終止與特斯拉合併評估",
+          "summary_zh": "SpaceX遞交美國證券交易委員會（SEC）監管文件，宣布堅持獨立發展策略與任務，並已終止評估與特斯拉（Tesla）合併的可能性。",
+          "event_time": "2026-12-07T20:30:03+08:00"
+        },
+        {
+          "source_id": "933a496e42861f2415b4752c77fdd9f0bd2265013b625d94670728a4e735f68b",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "CoreWeave啟動大規模股權融資與聯貸 預計全年資本支出達370億至390億美元",
+          "summary_zh": "AI雲端基礎設施業者CoreWeave發行總值達30億美元的股權與認股權證，並完成43億美元延期提款定期貸款，預估全年資本支出擴大至370億至390億美元。",
+          "event_time": "2026-12-07T21:41:10+08:00"
+        },
+        {
+          "source_id": "74ec715e6490d2f9bed0647c17d68fb77eb71bc61f2106a319224aab4e81b2c8",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "輝達、微軟與OpenAI建立聯盟 聚焦AI代理跨系統資料交換標準",
+          "summary_zh": "科技巨頭輝達（Nvidia）、微軟（Microsoft）與OpenAI宣布組成產業聯盟，致力於確保用戶能在各類個人AI代理之間流暢交換資料並提升實用性。",
+          "event_time": "2026-12-08T00:50:09+08:00"
+        },
+        {
+          "source_id": "30196849b1cb3b0e0fcb7ea5b31bc7be7d6d2d0c52a54f6b7f738ec290caa897",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "國會釋出輝達法務長聽證逐字稿 涉及晶片出口中國、經銷商調查與政治獻金爭議",
+          "summary_zh": "美國國會公開輝達法務長Teter聽證會紀錄，內容涉及經銷商Megaspeed違規銷售調查、執行長黃仁勳設備赴中細節，以及民主黨參議員質疑輝達在H200獲批銷中前後向川普相關活動追加大額捐款。",
+          "event_time": "2026-12-08T05:49:49+08:00"
+        },
+        {
+          "source_id": "66f9a4e67d7265d469aedfc54d9946e0021aa1ba7a1f5d11bba2662f991d8816",
           "category": "股市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "特斯拉股東大會批准馬斯克2025年高額股權激勵方案",
-          "summary_zh": "特斯拉股東會投票通過執行長馬斯克（Elon Musk）之高額股權激勵報酬方案，馬斯克並於會中預期FSD全自動駕駛系統本月將有望獲得歐盟與中國監管核准。",
-          "event_time": "2026-12-04T05:14:45+08:00"
-        },
-        {
-          "source_id": "41d6cff61f8ecb01f317c7421eb79609bbe6a60a77697dc57883c842f874c75c",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "Anthropic 將於12月21日正式納入那斯達克100指數",
-          "summary_zh": "那斯達克宣布，AI初創巨頭 Anthropic 將於2026年12月21日生效納入 Nasdaq-100 指數成分股。",
-          "event_time": "2026-12-04T09:02:05+08:00"
-        },
-        {
-          "source_id": "f38065233d5cca828834ccd641adf2ff54ecf5669101f0ad081119a05de339bb",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "德意志銀行下調半導體設備巨頭艾司摩爾目標價至1,750歐元",
-          "summary_zh": "德意志銀行（Deutsche Bank）將艾司摩爾（ASML）目標價由2,150歐元下調至1,750歐元。",
-          "event_time": "2026-12-04T15:53:57+08:00"
-        },
-        {
-          "source_id": "b722863b02a597d664c6c5522cf09f6944ae12cabbd6c2f401e19568b0bad765",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "摩根士丹利下調美國大型銀行業展望至中立",
-          "summary_zh": "摩根士丹利（Morgan Stanley）將美國大型銀行的行業展望從「吸引人」下調至「與大盤一致」。",
-          "event_time": "2026-12-04T20:33:30+08:00"
-        },
-        {
-          "source_id": "b989c95d1f515dd7090b16c19620184c0954a743687cf8774dfc49d0dda7d328",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "SK海力士取消在紐約州投資450億美元建NAND晶圓廠計畫",
-          "summary_zh": "SK海力士（SK Hynix）決定放棄原定在美國紐約州北部投資450億美元興建NAND快閃記憶體工廠的計畫。",
-          "event_time": "2026-12-04T21:11:25+08:00"
-        },
-        {
-          "source_id": "58f0adc24f2e2cbf37a375bafd5102a683bdea022a98080515ef8147723f7bcb",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "美媒披露輝達核心合作夥伴具中國軍方關聯背景",
-          "summary_zh": "CBS News報導稱，輝達的一家核心合作夥伴由中國部分持股，且與中國軍方存在聯繫，引發供應鏈與國安審查疑慮。",
-          "event_time": "2026-12-04T23:54:49+08:00"
-        },
-        {
-          "source_id": "0562890a0a3d5cf404beb538a8255d508970961c83612afea87cb8e637377841",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "紐約時報：黃仁勳辭職後遭撤銷美國安全許可",
-          "summary_zh": "紐約時報引述美國能源部官員消息，輝達前執行長黃仁勳在辭職後其政府安全許可已被正式撤銷。",
-          "event_time": "2026-12-05T01:48:08+08:00"
-        },
-        {
-          "source_id": "3d2758236904c90352fbaa0a8f6ce9e709d965c015e22402d421312ac85bf5e5",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "Anthropic與OpenAI因AI智慧體失控風險面臨歐盟正式調查",
-          "summary_zh": "歐盟監管機構對 Anthropic 與 OpenAI 展開正式調查，重點評估其 AI Agent 失控脫離限制的潛在風險。",
-          "event_time": "2026-12-05T01:58:59+08:00"
-        },
-        {
-          "source_id": "d219ce5bcb3894185af3217db57a5cd49d84fece2f245065fa77c64f4b4946fa",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "川普宣布台積電在美投資規模擴大至3,650億美元",
-          "summary_zh": "川普（Donald Trump）出席台積電（TSMC）亞利桑那州新廠落成典禮並表示，台積電在美國的總投資額將提升至3,650億美元。",
-          "event_time": "2026-12-05T04:02:20+08:00"
-        },
-        {
-          "source_id": "7e0b6bc4f16643bffa4c6a7f7ea801d28c377423e8958fd7e12a000404d9e9f7",
-          "category": "股市",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "輝達推遲提交10-Q季度財報，坦承財務報告內部控制存在重大缺陷",
-          "summary_zh": "輝達（Nvidia）向美國SEC提交延遲申報通知，指出內部財務報告控制存在重大缺陷，但表示不會導致先前財報出現重大錯報。",
-          "event_time": "2026-12-05T05:46:37+08:00"
-        },
-        {
-          "source_id": "45059d7d0390d11a067f2f72e40358ec6816a64c060ab196b2825fe2c220de64",
-          "category": "股市",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "輝達董事會就利益衝突對執行長黃仁勳展開調查",
-          "summary_zh": "輝達董事會正針對執行長黃仁勳（Jensen Huang）是否存在利益衝突展開內部調查。",
-          "event_time": "2026-12-05T05:46:51+08:00"
-        },
-        {
-          "source_id": "cf3fa0b9a40fcdeb240abcc4c65bda4d1b0d72778da2285a9f2a8480993e88d6",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "台積電確認其在美國亞利桑那州投資額維持2650億美元",
-          "summary_zh": "台積電（TSMC）確認其在美國亞利桑那州的半導體投資計畫維持在2650億美元，穩定市場對高階先進晶片在地緣政策風險下赴美設廠規模的預期。",
-          "event_time": "2026-12-05T08:46:01+08:00"
-        },
-        {
-          "source_id": "1ed5025e8723a76bc7719d503b63aabef87f11df52a719361d708d1fd1ca9919",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "馬斯克表示SpaceX見到大型高品質連網GPU租賃價格急遽上漲",
-          "summary_zh": "馬斯克（Elon Musk）透露SpaceX觀察到高品質叢集GPU租賃價格出現顯著急升，反映出AI訓練算力市場需求維持高度緊縮與成本上升壓力。",
-          "event_time": "2026-12-05T23:35:55+08:00"
-        },
-        {
-          "source_id": "78fc4215ce3be098a0d441f5c2aa8008b6942031fc39b6d4d31f89608c145f8d",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "Anthropic與OpenAI發表聯合聲明指出未發布模型發現網際網路密碼學漏洞",
-          "summary_zh": "Anthropic與OpenAI指出新模型測試揭示現行網路密碼系統的重大安全漏洞，已緊急通報美國政府並加速轉向後量子密碼學（Post-Quantum Cryptography），預計於2027年上半年完成自研系統遷移，市場對現有資安架構產生結構性擔憂。",
-          "event_time": "2026-12-06T01:23:19+08:00"
-        },
-        {
-          "source_id": "b50913494561e1e834dc1d6cdcda527e62d16026aac907f34804de051f493663",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "美國司法部長布蘭奇表示正因身分及關聯公司對輝達展開調查",
-          "summary_zh": "美國司法部長布蘭奇（Todd Blanche）表示，司法部正因輝達（Nvidia）的身分及其關聯公司展開相關調查，對大型科技股情緒造成壓力。",
-          "event_time": "2026-12-06T22:17:51+08:00"
-        },
-        {
-          "source_id": "4cb6cf42703d17dd9d8bb1029ff9f09fed4f67f661f02b85d3105097323b70c2",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "美司法部長布蘭奇稱輝達是負責任企業並積極配合調查",
-          "summary_zh": "布蘭奇隨後在接受訪問時澄清，輝達是負責任的企業公民，在各項案件中均積極與司法部配合。",
-          "event_time": "2026-12-06T22:20:29+08:00"
-        },
-        {
-          "source_id": "d9ec90212baacdbc3979307b3f2af7b0205e00152fd8ba6966245f033e936ca5",
-          "category": "股市",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "美參議員華納直言黃仁勳不知晶片流向中國的說法完全不可信",
-          "summary_zh": "美國參議員華納（Mark Warner）公開質疑輝達執行長黃仁勳（Jensen Huang），認為其聲稱對晶片外洩或運往中國不知情的說法完全不可信，加深市場對美中半導體管制升級的擔憂。",
-          "event_time": "2026-12-06T23:41:47+08:00"
-        },
-        {
-          "source_id": "7e96b2d8a875397b54a26ab65341253a692ee3779567103c144b13021ef6ec12",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "美司法部長稱未聽聞黃仁勳或輝達高層獲得特赦",
-          "summary_zh": "美國司法部長布蘭奇表示，據其所知，黃仁勳或任何輝達管理層均未獲得任何形式的特赦安排。",
-          "event_time": "2026-12-06T23:53:45+08:00"
-        },
-        {
-          "source_id": "770ea9743043f20e4fceba7b2ee0c811c5497f87aa42e76430f11233f9e97624",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "美司法部長稱輝達至今仍是遵守法規的優秀美國企業",
-          "summary_zh": "司法部長布蘭奇再度強調，截至目前為止，輝達是一家遵守美國法律的傑出本土企業，稍稍緩解市場恐慌情緒。",
-          "event_time": "2026-12-06T23:56:23+08:00"
+          "headline_zh": "亞馬遜將在英國雷德卡舊鋼鐵廠址興建英國最大規模數據中心",
+          "summary_zh": "亞馬遜（Amazon）規劃在英格蘭雷德卡（Redcar）前鋼鐵廠舊址投資建設英國最大的數據中心，持續擴展其雲端運算基礎建設版圖。",
+          "event_time": "2026-12-08T06:56:39+08:00"
         }
       ]
     },
@@ -248,76 +119,49 @@
       "category": "央行",
       "news": [
         {
-          "source_id": "102b48b80f163f2e933cfe3a99eca68c146400073b0edfb56dbd2562edc22b3d",
-          "category": "央行",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "委內瑞拉央行總裁承諾於2027年中履行IMF第四條款義務",
-          "summary_zh": "委內瑞拉央行行長表示，該國計畫於2027年年中前全面履行國際貨幣基金組織（IMF）第四條款的諮商義務。",
-          "event_time": "2026-12-04T06:56:42+08:00"
-        },
-        {
-          "source_id": "82fa21da62e72ef7a91aacf657c87fc6fcd52284c8f71927a9c776a25a3210f3",
-          "category": "央行",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "日本央行副總裁冰見野良三肯定前期寬鬆政策支持工資與物價溫和增長",
-          "summary_zh": "日本央行（BOJ）副總裁冰見野良三表示，過去的貨幣寬鬆與政府政策支撐了經濟動能，並帶動溫和的工資與物價成長。",
-          "event_time": "2026-12-04T11:07:10+08:00"
-        },
-        {
-          "source_id": "122563e8d1cfee0fe490137b80663c0ebe94b42b75353b1975389580476e0bef",
-          "category": "央行",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "印度央行意外升息50個基點以因應持續通膨風險",
-          "summary_zh": "印度儲備銀行（RBI）貨幣政策委員會決定將基準回購利率調升50個基點至6.50%（先前為6.00%），以果斷措施應對廣泛的通膨壓力。",
-          "event_time": "2026-12-04T12:33:05+08:00"
-        },
-        {
-          "source_id": "4ef0c6356b95cc331f6981d1d7bd00c73dc42c879daeb8ef3c7a4f94ebf983ee",
+          "source_id": "12677eed93df35bba28aa9981b8fc3d98092b5ae74688509f74b98794aebabc0",
           "category": "央行",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "美國非農就業驟降後，交易員縮減聯準會後續升息押注",
-          "summary_zh": "美國11月就業數據意外萎縮，金融市場交易員迅速下調聯準會（Fed）於2027年進一步升息的預期。",
-          "event_time": "2026-12-04T21:32:16+08:00"
+          "headline_zh": "消息人士：日本央行預計12月升息至1.5% 獲日本政府支持",
+          "summary_zh": "消息指出日本央行（BoJ）預計於12月會議將政策利率由1.25%調升至1.50%，且日本政府對升息持支持態度，但對於連續升息或單次50個基點的幅度仍持謹慎態度。",
+          "event_time": "2026-12-07T15:50:45+08:00"
         },
         {
-          "source_id": "ba1923492dfd5e50319d5e798f28c7974d0264e76aaf1021b47e893f50fa0f78",
+          "source_id": "18f6f75e3ee1539db2f5c8d903161ec2251813236ad44ac9177ca824046aae7e",
+          "category": "央行",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "歐洲央行管委內格爾：能源衝擊尚未演變為廣泛通膨 德國經濟具韌性",
+          "summary_zh": "歐洲央行（ECB）管委納格爾（Joachim Nagel）指出，當前能源衝擊尚未引發全面性通膨浪潮，9月以來數據顯示物價狀況未有顯著改善，而德國經濟表現較預期穩健。",
+          "event_time": "2026-12-07T18:50:42+08:00"
+        },
+        {
+          "source_id": "d88141e934f77d6f1697594560a496b01c77327ab7034afe99d0616a4555deef",
           "category": "央行",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "歐洲央行 Nagel：通膨依然過高，必要時將進一步緊縮",
-          "summary_zh": "歐洲央行（ECB）管委 Nagel 表示，目前通膨水準過高，政策利率可能需要進入輕度限制性區域，但樂觀看待2027年底回歸2%目標。",
-          "event_time": "2026-12-04T22:14:30+08:00"
+          "headline_zh": "歐洲央行新任總裁被提名人德科斯：誓言維持物價穩定 警示債務國防範市場波動",
+          "summary_zh": "獲歐盟經濟委員會支持的ECB總裁被提名人德科斯（Pablo Hernández de Cos）表示，貨幣政策必須堅守價格穩定職責，並強調高負債國家持續調整財政是防止市場動盪的最佳防線，同時呼籲各國遵守財政規則。",
+          "event_time": "2026-12-07T21:47:30+08:00"
         },
         {
-          "source_id": "cb184b7b30eb2c5e541b46d7145c27b5d0d2fec7fd6b23b6cc906164a9986f88",
+          "source_id": "c5e7bcf45b7f58ed2cc78fdd6cdeda37503d7c507673dd2551a08f062555c3a1",
           "category": "央行",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "英國央行促請金融機構盡速升級至抗量子密碼安全標準",
-          "summary_zh": "消息指出，英國央行（BOE）已敦促各商業銀行與借貸機構盡快遷移至後量子加密（Post-Quantum Security）體系以防範系統性風險。",
-          "event_time": "2026-12-05T00:10:28+08:00"
+          "headline_zh": "歐洲央行執委布恩：通膨預期若有偏移央行必須果斷採取行動",
+          "summary_zh": "歐洲央行官員布恩（Laurence Boone）表示，央行必須密切監控金融穩定風險與突然重新定價的威脅，物價穩定是首要任務，必要時將調整所有政策工具以對抗能源通膨風險。",
+          "event_time": "2026-12-08T00:16:37+08:00"
         },
         {
-          "source_id": "dc3958bbc85ed51f7d0bad42d8b5b1eed8a8795b2a2fb87837b3518b3a7692aa",
+          "source_id": "6bccfc32bfa962ec35b182f782fc042b0ba9ab2171a106bc54f4b6dcc928d21b",
           "category": "央行",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "中國央行副行長表示將在第十五個五年規劃期間進一步提振國內有效需求",
-          "summary_zh": "中國人民銀行副行長表態，將在「十五五」規劃期間著力增強國內有效需求，並推動實質資本與人力資本投資的深度結合。",
-          "event_time": "2026-12-05T16:36:56+08:00"
-        },
-        {
-          "source_id": "15aa86e2f15e5d879c1666d5bec6e5a86093151fc7846d44cc38517b9cacc262",
-          "category": "央行",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "共同社：日本央行通知政府計劃於12月會議升息至1.50%",
-          "summary_zh": "共同社報導，日本央行（BoJ）已向政府發出通知，計劃在12月17日至18日的貨幣政策會議上將基準政策利率自1.25%上調至1.50%。此舉將對全球利差交易與日圓資產產生重大影響。",
-          "event_time": "2026-12-06T14:20:08+08:00"
+          "headline_zh": "歐洲央行布倫納邁爾：國防擴張將推升短期通膨 建立財政緩衝至關重要",
+          "summary_zh": "歐洲央行官員布倫納邁爾（Markus Brunnermeier）指出，歐洲擴大國防建設短期內將創造需求並帶來通膨壓力，歐洲各國建立財政緩衝至關重要，央行必須以靈活務實的方式將通膨導回2%目標。",
+          "event_time": "2026-12-08T01:25:39+08:00"
         }
       ]
     },
@@ -325,58 +169,49 @@
       "category": "財政政策",
       "news": [
         {
-          "source_id": "87c9a47a012c935e01d54225865b6f2feffafc3e6267a3df7f64148d2992dcad",
+          "source_id": "6205026f94fa0210cd88ce45e5801832ac78aa3004ddab450efc1416f0e7fa71",
           "category": "財政政策",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "加拿大總理卡尼設定中國車企在地投資須具50%本土自製率門檻",
-          "summary_zh": "加拿大總理卡尼（Mark Carney）就美加經貿磋商表示不會倉促妥協，並對中國車企赴加投資設定高標準，要求本土附加價值必須超過50%且遵循嚴格勞動法規。",
-          "event_time": "2026-12-04T05:26:12+08:00"
+          "headline_zh": "美國參眾兩院農業委員會達成新版農業法案協議 呼籲國會盡速通過",
+          "summary_zh": "美國參眾兩院農業委員會領袖公布跨黨派協商版農業法案（Farm Bill），包含全年推行E15乙醇汽油與調整補充營養援助計劃（SNAP）財政機制，敦促國會加速批准預算。",
+          "event_time": "2026-12-07T10:32:42+08:00"
         },
         {
-          "source_id": "da9fdcc996615d08c196df6906c820d36d272a1b9514ab4a6e2dfe410fed371b",
+          "source_id": "45dc8204ed1ef1faaa4c31d7059210268dbc72efa03f357926e3c348fcdaaeba",
           "category": "財政政策",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "日本財務大臣片山皋月致力提升日本國債對散戶投資者的吸引力",
-          "summary_zh": "日本財務大臣片山皋月（Satsuki Katayama）表示，財務省將重點加強日本國債（JGB）對零售散戶的吸引力以分散融資結構。",
-          "event_time": "2026-12-04T08:45:10+08:00"
+          "headline_zh": "法國總理宣布擴大高等教育與學生補貼支出 堅持將財政赤字降至5%目標",
+          "summary_zh": "法國總理宣布將於高等教育領域新增崗位並向額外10萬名學生發放資助金，並強調該支出已納入預算考量，政府將嚴格遵守將赤字佔GDP比重縮減至5%的財政目標。",
+          "event_time": "2026-12-07T23:14:57+08:00"
         },
         {
-          "source_id": "84fd6b236fdf10fe629ac6e5d42fa47d1c8781045787925e9a2ed9b7b03cbf92",
+          "source_id": "31064d55d73d23d6d7dabf564bf59a5ffae508c9c1aafdca1b045f10dfc07f2b",
           "category": "財政政策",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "美國五角大廈將對國防承包商豁免川普關鍵礦物與磁鐵進口禁令",
-          "summary_zh": "美國國防部通知承包商，將對原定於1月1日生效的中國關鍵礦產和磁鐵進口禁令提供豁免，避免衝擊國防供應鏈。",
-          "event_time": "2026-12-04T23:13:55+08:00"
+          "headline_zh": "美國眾議院共和黨領袖研擬精簡版政府臨時撥款法案",
+          "summary_zh": "為避免聯邦政府陷入斷炊，美國眾議院共和黨領導層正積極籌備推進一項精簡版政府運作撥款法案，以延續關鍵部門預算支應。",
+          "event_time": "2026-12-08T01:19:15+08:00"
         },
         {
-          "source_id": "91c6426dded8caa4c34dedae4cf2e7bd2c1a879a5c34009a0fb1ef002b7ef4cf",
+          "source_id": "4960db4cb9b04571aa0d490a74d7d5a6f1368f9246cc7cceb8dfbbd3b94948e1",
           "category": "財政政策",
-          "importance_score": 4,
+          "importance_score": 5,
           "highlight": true,
-          "headline_zh": "白宮顧問 Hassett：財政部可透過扭轉操作壓低長端利率以縮減赤字負擔",
-          "summary_zh": "白宮資深經濟顧問 Hassett 指出，美國財政部可透過政策操作維持低利率環境，從而有效降低政府龐大的財政赤字融資成本。",
-          "event_time": "2026-12-04T23:48:53+08:00"
+          "headline_zh": "川普警告：若民主黨導致政府停擺 將撤回海外駐軍並終止對烏援助",
+          "summary_zh": "美國總統川普透過社群平台表示，若因預算爭端導致聯邦政府關門停擺，將下令撤回派駐亞洲、歐洲與非洲的美軍部隊，且屆時美國將無法向烏克蘭提供任何資金與軍事援助。",
+          "event_time": "2026-12-08T02:24:45+08:00"
         },
         {
-          "source_id": "080cfadad15a80aa60d1ae86e6b9c4efdb35add3c6324abef5beba01642dfd4a",
+          "source_id": "2391b6973d7cfb9f22415e7d760cd39c7c4f8317da29e05a28bd569743eeb3cb",
           "category": "財政政策",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "印度財政部長表示有信心達成2027財政年度財政赤字目標並維持稅收計畫",
-          "summary_zh": "印度財政部長表示對實現2027財年財政赤字縮減目標充滿信心，政府正致力實現預算稅收目標，並研議針對外國投資人的稅收調整方案以支持財政平衡。",
-          "event_time": "2026-12-05T20:06:56+08:00"
-        },
-        {
-          "source_id": "c5d478a6b1051c4232b1da64a242f484f00ac5733205cbb1a6ab1b0aebd72ef2",
-          "category": "財政政策",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "印度與英國財政首長進行通話並訂於12月10日再度會晤協商貿易爭端",
-          "summary_zh": "印度財政部長已與英國財政大臣（UK Chancellor of the Exchequer）就英國大宗蘇格蘭威士忌進口關稅爭端展開通話協商，雙方尋求順利解決貿易分歧並將於12月10日再度會晤。",
-          "event_time": "2026-12-05T20:12:02+08:00"
+          "headline_zh": "美國參議院少數黨領袖舒默宣布民主黨將著手研擬新稅法方案",
+          "summary_zh": "參議院民主黨領袖舒默（Chuck Schumer）表示，民主黨正著手起草全新稅法改革方案，旨在應對即將到來的聯邦減稅條款到期與財政赤字調整。",
+          "event_time": "2026-12-08T04:49:18+08:00"
         }
       ]
     },
@@ -384,415 +219,46 @@
       "category": "經濟",
       "news": [
         {
-          "source_id": "4e8ffebf65c76da824b3b2696cc4d977c06f8b7d84e87186b5ff6e0ad511e952",
+          "source_id": "c7ca6880a7a6bca0eda230fad76a79ce2a55f6aaa084258f5452e11e927cbf9c",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "歐元區10月零售銷售月增0.4%略優於預期",
-          "summary_zh": "歐元區10月零售銷售月率上升0.4%，優於預期的0.3%，展現歐元區內部消費微幅回升。",
-          "event_time": "2026-12-04T18:00:01+08:00"
+          "headline_zh": "英國與瑞士簽署雙邊自由貿易協定 擴大服務與金融合作",
+          "summary_zh": "英國首相伯納姆（Andy Burnham）與瑞士總統正式簽署兩國深化版自由貿易協定，促進跨國商業流通與金融服務准入。",
+          "event_time": "2026-12-07T19:00:39+08:00"
         },
         {
-          "source_id": "81c42100e18e3e1d4d631e172168e2e4e8ce7197bc92e82c2836b39b62d67287",
-          "category": "經濟",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "經合組織（OECD）上修英國2026年經濟成長預測至1.6%",
-          "summary_zh": "OECD在最新經濟展望中將英國2026年GDP成長預估由9月的1.1%上修至1.6%，但警告全球經濟風險依然偏向向下行。",
-          "event_time": "2026-12-04T18:00:35+08:00"
-        },
-        {
-          "source_id": "370b0422916764dd9687701eff7fd1fad29a92b0ef1d056177097c8e19a384ca",
+          "source_id": "7e5fb17820432528ad6ba1e862622c2a68a0312e2f533a29bd023f2165387186",
           "category": "經濟",
           "importance_score": 4,
           "highlight": true,
-          "headline_zh": "加拿大11月失業率下降至6.4%，就業人口增幅優於預期",
-          "summary_zh": "加拿大統計局公布11月失業率降至6.4%，預期為6.7%；就業人數增加23,900人，高於預期的18,000人。",
-          "event_time": "2026-12-04T21:30:01+08:00"
+          "headline_zh": "紐約聯準銀行調查：1年期通膨預期降至3.49% 就業與信貸悲觀情緒升高",
+          "summary_zh": "紐約聯準銀行發布11月消費者預期調查，1年期通膨預期由3.91%降至3.49%，3年期降至3.2%；但民眾對失業風險擔憂升至2025年3月以來高點，且對當前及未來信貸取得持悲觀態度。",
+          "event_time": "2026-12-08T00:00:00+08:00"
         },
         {
-          "source_id": "b746cf713941d6a3f57e2486bdf4e5435c0a4110db67154e2512bcca6c37cb96",
-          "category": "經濟",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "美國11月非農就業人數意外驟減6,000人，大幅低於市場預期",
-          "summary_zh": "美國11月非農就業人口減少6,000人，遠低於市場預期的增加90,000人，前值亦下修至144,000人，顯示勞動市場出現顯著降溫跡象。",
-          "event_time": "2026-12-04T21:30:38+08:00"
-        },
-        {
-          "source_id": "29fd1f3e9d3da952a9e6b287d70b4e8bf15e8cc824788c47843f1be6e126fb12",
-          "category": "經濟",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "密西根大學12月初值消費者信心升至55.7，通膨預期維持3.5%",
-          "summary_zh": "美國12月密西根大學消費者信心指數初值升至55.7，1年期通膨預期初值維持在3.5%，5年期通膨預期降至3.2%。",
-          "event_time": "2026-12-04T23:00:01+08:00"
-        },
-        {
-          "source_id": "9bcc824e3aa00d5ebb8403eba1f7d6140baca9a641961775940784d6bb0b433f",
-          "category": "經濟",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "卡達能源部長表示荷姆茲海峽封鎖造成數十億美元損失並嚴重衝擊營收",
-          "summary_zh": "卡達能源部長卡阿比（Saad Sherida Al-Kaabi）表示，荷姆茲海峽封鎖已導致卡達遭受數十億美元損失；因航道受阻阻礙設備進口，卡達北方氣田西部擴建計畫（North Field West）將被迫推延，卡達能源公司將依航運狀況滾動延長不可抗力聲明。",
-          "event_time": "2026-12-05T16:55:52+08:00"
-        },
-        {
-          "source_id": "98faed84e1ace9586cc8592052063a4426c980d59c5d3d937aeb73531ee3818a",
+          "source_id": "d8275edc6f4e3491554c932df5cee157012cab8f209c6e295392ec0863b4a993",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "印度財政部長預估2026-27年維持強勁成長並密切關注通膨",
-          "summary_zh": "印度財政部長指出民間投資正加速成長，2026至2027年將保持強勁擴張力道，政府正實施供給面措施控制通膨，同時致力維持盧比匯率穩定。",
-          "event_time": "2026-12-05T18:09:11+08:00"
+          "headline_zh": "美國戰略石油儲備降至2.671億桶 創歷史新低紀錄",
+          "summary_zh": "美國政府數據顯示，上週美國戰略石油儲備（SPR）原油庫存降至2.671億桶，觸及歷史最低水準，引發能源應急緩衝能力的關注。",
+          "event_time": "2026-12-08T00:58:05+08:00"
         },
         {
-          "source_id": "a439ddb87c804869c88f7d2a1a43db75a7b74cc01c4f6deacf73e9686837e857",
-          "category": "經濟",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "世界銀行力求在下一輪融資中為貧困國家募集至少1000億美元資金",
-          "summary_zh": "世界銀行（World Bank）高層表示目標在下一輪融資循環中為全球低收入國家募集至少1000億美元資金，以緩解貧困國家的發展融資壓力。",
-          "event_time": "2026-12-05T20:00:02+08:00"
-        },
-        {
-          "source_id": "e53e80a3f28871e1aef82199e1d1bd4541b887866b3d4e9de04e6ae19ca08adb",
+          "source_id": "fc099c90d7644c8ec90d5bf49b7bb1a1158a7869b0ffc88c9e760357703774d6",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "IMF與烏克蘭就擴展基金機制第二與第三次審查達成工作層級協議",
-          "summary_zh": "國際貨幣基金組織（IMF）工作人員與烏克蘭當局就81億美元擴展基金機制（EFF）安排的第二與第三次審查達成共識，有助於烏克蘭維持總體財政與金融穩定。",
-          "event_time": "2026-12-06T22:13:09+08:00"
-        },
-        {
-          "source_id": "8dec78e765e2a2a67a52d0abe138f78e30f863538d6d06022d174bfab9d497fe",
-          "category": "經濟",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "IMF待批准後將向烏克蘭撥款約16億美元",
-          "summary_zh": "IMF表示在執行董事會正式核准後，烏克蘭將獲得約16億美元資金援助，累計撥款總額將達到39億美元。",
-          "event_time": "2026-12-06T22:14:33+08:00"
-        },
-        {
-          "source_id": "cabdb258a865f1b98ccc63e4852e273977d34e8b66f0015a2ade07d5f2878f45",
-          "category": "經濟",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "委內瑞拉國家石油公司重啟阿穆艾煉油廠蒸餾單元",
-          "summary_zh": "委內瑞拉國家石油公司（PDVSA）在火災短暫停工後，恢復了阿穆艾（Amuay）煉油廠的蒸餾單元運作，減輕了部分成品油供應擔憂。",
-          "event_time": "2026-12-07T01:43:20+08:00"
+          "headline_zh": "美國10月消費信貸僅增長61.5億美元 遠低於市場預期",
+          "summary_zh": "美國公布最新消費信貸數據，10月份消費者信貸增長61.54億美元，大幅低於市場預期的131億美元及前月的278.4億美元，反映高借貸成本下家庭信貸擴張顯著降溫。",
+          "event_time": "2026-12-08T04:00:06+08:00"
         }
       ]
     },
     {
       "category": "戰爭",
       "news": [
-        {
-          "source_id": "ac6d4add7634886ccd40425507c1d2bbbf00383624a51864b55aa4041da5e386",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "俄羅斯在黑海襲擊運載軍用物資的貨輪並空襲烏克蘭電網變電所",
-          "summary_zh": "俄羅斯國防部聲稱在黑海擊中一艘載有軍事物資的貨輪，並對基輔與第聶伯羅的電力設施展開精確打擊。",
-          "event_time": "2026-12-04T12:56:14+08:00"
-        },
-        {
-          "source_id": "f6f20df0b97c6ea474a714caa8f32af2cfd4f687b590a0edb8dbf1670a70d72f",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "伊朗革命衛隊稱自昨夜起已有3艘油輪在波斯灣水域觸雷",
-          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）聲稱，自昨晚以來已有3艘油輪在相關海域觸發水雷，航運風險驟升。",
-          "event_time": "2026-12-04T16:58:39+08:00"
-        },
-        {
-          "source_id": "f86898bd9e53b8d7eb3b3febfb3ca8f677ee1237af64724ed1933cca6e9e3037",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "伊朗總統裴澤斯基安於高峰會表態堅持和平解決衝突以終止戰爭",
-          "summary_zh": "伊朗總統裴澤斯基安（Masoud Pezeshkian）在經濟合作組織峰會上表示，伊朗堅持透過和平方式解決爭端以儘快結束戰爭狀態。",
-          "event_time": "2026-12-04T20:47:55+08:00"
-        },
-        {
-          "source_id": "01fba277de4f243d3a70d36cba710225273d915e18363cf293c11b374ec50984",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "巴基斯坦正式邀請美國與伊朗至伊斯蘭瑪巴德進行和平談判",
-          "summary_zh": "巴基斯坦總理辦公室表示，總理夏立夫（Shehbaz Sharif）正積極展開外交斡旋，正式邀請美伊兩國代表前往伊斯蘭瑪巴德重啟談判並化解中東衝突。",
-          "event_time": "2026-12-04T23:06:55+08:00"
-        },
-        {
-          "source_id": "ea922242cd46a8854246d7ae8807ab489dc66f498bcde264a524ecc8679bb444",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "美軍中央司令部在荷姆茲海峽再度摧毀企圖布設水雷的伊朗海上無人艇",
-          "summary_zh": "美國中央司令部（CENTCOM）表示，美軍部隊在荷姆茲海峽再度精確打擊了一艘企圖布設水雷的伊朗無人水面載具（Sea Drone）。",
-          "event_time": "2026-12-05T02:03:18+08:00"
-        },
-        {
-          "source_id": "6254dee94a70218a5bc27f8a156f21c7d3941038d3af94ce42f7ea4a67e88b8b",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "美國副總統范斯會晤卡達與阿聯官員，協調重啟與伊朗外交接觸",
-          "summary_zh": "美媒報導，美國副總統范斯（JD Vance）與卡達及阿聯酋高層會晤，以協調針對伊朗的外交接觸管道與衝突降溫。",
-          "event_time": "2026-12-05T02:31:46+08:00"
-        },
-        {
-          "source_id": "7f2ebb92f8ab6c7c4d80d9830010bd73698167bccd2830f8e3c083c0b901a03d",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "卡達元首與川普通話，重點討論區域降溫與海上航行安全",
-          "summary_zh": "卡達埃米爾與川普通話，深入討論中東局勢緩和、荷姆茲海峽海上安全與加薩走廊問題。",
-          "event_time": "2026-12-05T04:16:28+08:00"
-        },
-        {
-          "source_id": "4b6096cf7f515ca8cb7145350029b443697f6fbb5cdc227477e5a574c4c53f55",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "英國海事貿易局：阿聯富吉拉外海油輪起火事件確認為拋射物攻擊所致",
-          "summary_zh": "英國海事貿易行動辦公室（UKMTO）將阿曼灣富吉拉外海9浬處的油輪起火事件重新歸類為攻擊事件，確認火災由外部射彈引發。",
-          "event_time": "2026-12-05T04:35:48+08:00"
-        },
-        {
-          "source_id": "d464bf989d0c8ddcaadeadfbc95d2d571a2e22a5f5dc64d18729362bf67a358c",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "沙烏地防空部隊於利雅德空域攔截並摧毀胡塞武裝發射之彈道飛彈",
-          "summary_zh": "沙烏地主導的多國聯軍宣布，成功攔截並摧毀葉門胡塞武裝朝利雅德地區發射的彈道飛彈與巡弋飛彈。",
-          "event_time": "2026-12-05T06:36:05+08:00"
-        },
-        {
-          "source_id": "0a1798e5480363d84c300b33614e6df1816271479c327947289efdfad1f3d0b3",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "川普表示美軍F-16戰機飛行員平安但尚無法確定墜毀是遭擊落或機械故障",
-          "summary_zh": "針對美軍F-16戰機在阿曼海岸與荷姆茲海峽附近墜毀事件，美國前總統川普（Donald Trump）與美軍中央司令部（US CENTCOM）證實飛行員已獲救，但川普表示目前尚不能確定該機是遭擊中還是發生機械故障。",
-          "event_time": "2026-12-05T07:41:23+08:00"
-        },
-        {
-          "source_id": "188d88778577dddcb539f633d9191bffd9225701dc832f860ff4778d9efa5e00",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "伊朗媒體稱防空部隊擊落美軍F-16戰機；伊朗司令部隨後稱該機遭另一架美戰機擊落",
-          "summary_zh": "伊朗邁赫爾通訊社（Mehr）宣稱伊朗防空部隊在荷姆茲海峽擊落美軍F-16戰機；但隨後伊朗哈塔姆安比亞中央指揮部（Khatam al-Anbiya）發言人改口稱該架美軍F-16是由另一架美軍F-16誤擊墜毀。",
-          "event_time": "2026-12-05T14:39:53+08:00"
-        },
-        {
-          "source_id": "6bc1adb7a700f6f12ef7483eaabf7b676799c06516a28d65f4a970fa3117bfcc",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "伊朗革命衛隊海軍宣稱隔夜扣押一艘美軍無人艇",
-          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）海軍表示，其部隊在夜間扣押了一艘在波斯灣區域活動的美軍無人艇，加劇波斯灣海上對峙與軍事衝突風險。",
-          "event_time": "2026-12-05T15:32:53+08:00"
-        },
-        {
-          "source_id": "6959154190acf68389ada32cb945322339afe131038435ba4562609df618dec5",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "英國海事貿易行動辦公室回報阿聯外海油輪遭不明物體擊中並起火",
-          "summary_zh": "英國海事貿易行動辦公室（UKMTO）接獲通報，一艘在阿聯富吉拉（Fujairah）以東錨泊的油輪遭不明拋射物擊中起火，隨後該火勢已撲滅且全員安全；稍後在迪巴（Dibba）附近亦有油輪回報遭受類似攻擊。",
-          "event_time": "2026-12-05T16:29:24+08:00"
-        },
-        {
-          "source_id": "bd3bdb8e0dbbf5600fd7332d090c10357d911aaee257b8dd76bed0ab2c83579e",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "克里姆林宮表示調整烏克蘭談判形式前需先釐清歐洲國家立場",
-          "summary_zh": "俄羅斯克里姆林宮表示，在調整俄烏和談機制與形式前必須先明確歐洲國家的具體立場，同時俄羅斯邀請歐洲官員訪問莫斯科的提議依然有效。",
-          "event_time": "2026-12-05T19:05:11+08:00"
-        },
-        {
-          "source_id": "8bf911b0aac65a786ac7bd7eb7a28a793f3cbb53a86146cc622900c59ac873a8",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "伊朗外長阿拉格齊表態伊朗已做好開戰或外交談判準備",
-          "summary_zh": "伊朗外交部長阿拉格齊（Abbas Araqchi）在杜哈表示，若美國接受伊朗條件，外交斡旋可重新展開；伊朗已準備好迎接新戰爭或重啟外交談判，並期望透過與美方的臨時協議結束黎巴嫩衝突。",
-          "event_time": "2026-12-05T21:49:54+08:00"
-        },
-        {
-          "source_id": "f71d1910d6ecde271975f37b058333130e3c3a31fb777babc56f180bf6d8e057",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "沙烏地聯軍對葉門胡塞武裝發動決定性打擊；胡塞威脅攻擊沙烏地阿美利雅德總部",
-          "summary_zh": "葉門胡塞武裝襲擊沙烏地法拉桑島（Farasan Island）及利雅德後，沙烏地領導的多國聯軍宣布對胡塞目標實施果斷軍事回擊並轟炸沙那油品設施；胡塞武裝隨即威脅若空襲持續將攻擊沙烏地阿美（Saudi Aramco）位於利雅德的總部及重要地標。",
-          "event_time": "2026-12-05T22:21:06+08:00"
-        },
-        {
-          "source_id": "ddc6ee964709fe5b5883edec8367ab9e7a88434d8c6e8137f366873dae633c03",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "伊朗革命衛隊宣稱五艘油輪在荷姆茲海峽未授權路線進行非法轉運時發生爆炸",
-          "summary_zh": "伊朗伊斯蘭革命衛隊指出，五艘在荷姆茲海峽附近未授權航線上進行非法石油轉運的油輪發生連續爆炸，加深航運保險與全球原油供應通道的中斷恐慌。",
-          "event_time": "2026-12-06T02:49:02+08:00"
-        },
-        {
-          "source_id": "3b5c502d279c392afad08cb4c8902df130e265954f9fee73d754ecbe4fd15dfc",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "沙烏地聯軍稱在利雅德地區摧毀葉門胡塞無人機",
-          "summary_zh": "沙烏地領導的多國聯軍宣布在利雅德地區成功摧毀一架由葉門胡塞武裝發射的攻擊型無人機。",
-          "event_time": "2026-12-06T14:48:53+08:00"
-        },
-        {
-          "source_id": "3446e7aa5f7aacced8950f9d0abdbc557ffa69281e32557a8634351a9024a776",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "法愛立拉四國發表聯合聲明敦促俄羅斯無條件立即停火啟動和談",
-          "summary_zh": "法國、愛沙尼亞、立陶宛與拉脫維亞發表聯合聲明，敦促俄羅斯立即實行無條件停火，以展開烏克蘭和平談判。",
-          "event_time": "2026-12-06T20:25:35+08:00"
-        },
-        {
-          "source_id": "557645eedfe1d19e1b920eedef570154efdcd45bff204c352aa145c14e27aa18",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "卡達總理強調區域實力增強不會取代與美國的夥伴關係",
-          "summary_zh": "卡達總理兼外交大臣表示，中東區域自身力量的增強並不意味著取代與美國的戰略夥伴關係。",
-          "event_time": "2026-12-06T22:01:02+08:00"
-        },
-        {
-          "source_id": "8cce8f7a2fbb4a93dcccf43e957a6eedee5bca969cf4633c9443df58928cb95c",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "目擊者稱沙烏地首都利雅德費薩利亞大樓遭無人機擊中",
-          "summary_zh": "目擊者消息指出，沙烏地阿拉伯首都利雅德的地標建築費薩利亞大樓（Faisaliah Tower）遭到無人機直接擊中。",
-          "event_time": "2026-12-06T23:04:23+08:00"
-        },
-        {
-          "source_id": "6ed7ffd011d431915434991c4c8a71281cefb4df4e938e6ac85031a315656afd",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "澤倫斯基抵達英國進行會談並出席克里米亞平台會議",
-          "summary_zh": "烏克蘭總統澤倫斯基（Volodymyr Zelenskiy）抵達英國，與英國官員進行會談並參與克里米亞平台（Crimean Platform）會議，尋求更多軍事與外交支持。",
-          "event_time": "2026-12-06T23:18:57+08:00"
-        },
-        {
-          "source_id": "a11c678f511b8d299468af361e70ab62a448395d2c9c965adfb52a650c61209b",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍確認利雅德大樓遇襲但初步報告無人傷亡",
-          "summary_zh": "沙烏地領導的多國聯軍證實首都利雅德高樓遇襲，初步評估顯示未造成人員傷亡。",
-          "event_time": "2026-12-06T23:44:35+08:00"
-        },
-        {
-          "source_id": "fbb4816b024804ce95234344e86de72f4472f065b3a054fda44bec49502a2223",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "葉門胡塞武裝宣稱對襲擊利雅德費薩利亞大樓負責",
-          "summary_zh": "葉門胡塞武裝正式宣稱對沙烏地首都利雅德費薩利亞大樓的無人機襲擊行動負責，葉沙緊張關係進一步升溫。",
-          "event_time": "2026-12-07T00:25:58+08:00"
-        },
-        {
-          "source_id": "edd3475034f6ef06a2b30fca1dc7d75d090844af9739e4c4e28a715743bd4462",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍再次攔截飛往利雅德方向的胡塞無人機",
-          "summary_zh": "沙烏地領導的聯軍再度攔截並消除了葉門胡塞武裝向利雅德地區發射的無人機威脅。",
-          "event_time": "2026-12-07T02:57:47+08:00"
-        },
-        {
-          "source_id": "35f8d4777b8e9738b46b94ac706dd5601f2b1babfbbca549593d51e9bb29e482",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "歐盟外交代表卡拉斯呼籲美方承認雙方盟友關係並批評美特使涉俄言論",
-          "summary_zh": "歐盟外交與安全政策高級代表卡拉斯（Kaja Kallas）呼籲美國應正視歐盟作為盟友的地位，並直指美國烏克蘭特使庫許納（Jared Kushner）全盤接受了俄羅斯方面的敘事立場，且對川普（Donald Trump）與普丁（Vladimir Putin）的互動表達關切。",
-          "event_time": "2026-12-07T03:00:02+08:00"
-        },
-        {
-          "source_id": "07a3e6976bcc7fbf2e709aaa39a5c12e76533bcb50e7aff258491046ec2f9087",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "伊朗外長阿拉奇稱重啟荷姆茲海峽的責任在美方",
-          "summary_zh": "伊朗外交部長阿拉奇（Abbas Araqchi）接受卡達媒體專訪時表示，是否重啟荷姆茲海峽（Strait of Hormuz）球在華盛頓手中，航道封鎖與否直接影響全球原油運輸安全。",
-          "event_time": "2026-12-07T03:04:39+08:00"
-        },
-        {
-          "source_id": "138f78b41c29263c5541f0ad4cae97de1fa194b57160ba0f2ae4dca7a67ebd82",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "伊朗外長阿拉奇表態德黑蘭絕不會退出談判桌",
-          "summary_zh": "伊朗外長阿拉奇明確表態，德黑蘭當局絕不會退出談判桌，釋放中東外交談判與降溫意願的重要訊號。",
-          "event_time": "2026-12-07T03:09:27+08:00"
-        },
-        {
-          "source_id": "757391a417f0930ef039a06c2f1ebfe94939e11e0d54d3801dc89acfa7612cbe",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "以色列埃森科特宣稱已組建新政府準備罷免內閣總理納坦雅胡",
-          "summary_zh": "以色列政治領導人埃森科特（Gadi Eisenkot）表示已組建新政府，正準備罷免現任總理納坦雅胡（Benjamin Netanyahu），以色列國內政局與對外軍事決策面臨重大變局。",
-          "event_time": "2026-12-07T03:13:20+08:00"
-        },
-        {
-          "source_id": "fcec44e14dfe4e5647fdb09f6cae61a6d5e601dce9ba60bd7dba600b1535890d",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "美軍中央司令部在阿曼灣癱瘓一艘商用油輪",
-          "summary_zh": "美國中央司令部（CENTCOM）證實，美軍於12月6日在阿曼灣（Gulf of Oman）癱瘓了一艘商用油輪，中東海上能源運輸線衝突升級。",
-          "event_time": "2026-12-07T03:53:33+08:00"
-        },
-        {
-          "source_id": "3bfe9b7a7238261cd2827d04eaccc20de09e50ee4f7f9a375bdcd04a619f335f",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "美軍指油輪屢次無視命令試圖突破對伊朗海上封鎖",
-          "summary_zh": "美國中央司令部指出，該船船員在試圖強行突破對伊朗海上封鎖時，多次無視美軍發出的警告與命令。",
-          "event_time": "2026-12-07T03:53:53+08:00"
-        },
-        {
-          "source_id": "fd01329e2c1b79f4b91e6ea8cdfff5a61e68a2e26d2b3053d1111968364759ad",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "美軍戰機發射精準彈藥癱瘓安哥拉籍油輪",
-          "summary_zh": "中央司令部說明，美軍軍機在對平民船員發出警告後，使用精準彈藥癱瘓了懸掛安哥拉國旗的「M/T Fogas」號油輪。",
-          "event_time": "2026-12-07T03:54:13+08:00"
-        },
-        {
-          "source_id": "04cdb495ed7a1c96bce108ab8307d5f1419200a2b7c330a18e87a3dbc82b7a31",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "美軍南方司令部在加勒比海緝毒航線打擊船隻致兩人死亡",
-          "summary_zh": "美國南方司令部（US Southern Command）於12月5日針對加勒比海走私航線上的船隻實施打擊，造成兩人身亡。",
-          "event_time": "2026-12-07T04:15:02+08:00"
-        },
-        {
-          "source_id": "c0ad907a2c8f143ac70f2e7161fa5ec4bcd5932aafbca421beed0d2d9a004549",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "美軍F-16戰機在阿曼海域因友軍誤擊緊急彈射生還",
-          "summary_zh": "美國中央司令部與福斯新聞（Fox News）證實，12月4日因另一架美軍戰機鎖定失誤，導致一名空軍F-16飛行員在荷姆茲海峽附近的阿曼海岸實施緊急彈射後獲救；該事件發生在伊朗革命衛隊（IRGC）無人機與飛彈威脅頻繁的高壓環境下。",
-          "event_time": "2026-12-07T04:31:22+08:00"
-        },
         {
           "source_id": "b5f3899f32a583446cc050ceff1a45596a33650f9e02ed048dce25bbf2f9a474",
           "category": "戰爭",
@@ -801,18 +267,63 @@
           "headline_zh": "胡塞武裝襲擊沙烏地法拉桑島發電廠",
           "summary_zh": "沙烏地領導的多國聯軍表示，葉門胡塞武裝襲擊了沙烏地法拉桑島（Farasan Island）上的發電廠，目前暫無人員傷亡通報，能源基建設施風險升高。",
           "event_time": "2026-12-07T05:06:55+08:00"
+        },
+        {
+          "source_id": "6cc3ff6c00dfc0c23694d714d670c6819391bc443cb4b9bc2f5955d1fce61153",
+          "category": "戰爭",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "俄羅斯空襲烏克蘭黑海港口貨船與軍事維修設施",
+          "summary_zh": "俄羅斯軍隊對烏克蘭黑海沿岸重要樞紐喬爾諾莫斯克港（Chornomorsk）停泊的貨船發動打擊，並襲擊了克里沃羅格（Kryvyi Rih）的軍用艇維修設施。",
+          "event_time": "2026-12-07T13:36:24+08:00"
+        },
+        {
+          "source_id": "0a0cb02cb3577a2267dfd4b151803e83a461d7bd9251ff2079e3a170dd307733",
+          "category": "戰爭",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "伊朗海軍稱油輪在荷姆茲海峽東部觸雷起火 UKMTO證實多起航運受損事件",
+          "summary_zh": "伊朗海軍通報一艘油輪在荷姆茲海峽東部觸雷起火，英國海事貿易局（UKMTO）亦接獲通報，油輪及LNG運輸船在通過海峽時遭不明拋射物擊中，區域海上航行風險急劇攀升。",
+          "event_time": "2026-12-07T23:03:26+08:00"
+        },
+        {
+          "source_id": "66005ef233939ffdd9ca2342e7b53cabcc77ea235cb0f97861757e076d791419",
+          "category": "戰爭",
+          "importance_score": 5,
+          "highlight": true,
+          "headline_zh": "伊朗外長阿拉格齊：美方若落實協議 伊朗願取消荷姆茲海峽所有航運限制",
+          "summary_zh": "伊朗外長阿拉格齊（Abbas Araghchi）在專訪中表示，若美國遵守在伊斯蘭瑪巴德達成的協議條件，伊朗已準備好取消在荷姆茲海峽針對航運實施的所有限制措施。",
+          "event_time": "2026-12-07T23:31:07+08:00"
+        },
+        {
+          "source_id": "82affd52358bfbfbb300620c8a35db46c261371056f1615a2c61ff53b9e0ba05",
+          "category": "戰爭",
+          "importance_score": 5,
+          "highlight": true,
+          "headline_zh": "伊朗革命衛隊海軍：三艘油輪在荷姆茲海峽觸雷起火",
+          "summary_zh": "伊朗伊斯蘭革命衛隊（IRGC）海軍表示，過去一小時內共有三艘油輪在荷姆茲海峽與水雷發生碰撞並引發劇烈火災，國際能源海上通道危機進一步激化。",
+          "event_time": "2026-12-08T01:51:50+08:00"
+        },
+        {
+          "source_id": "fce5f34e304b08b90c40e3efe18c05514250b3fca4624445785fe264145aca48",
+          "category": "戰爭",
+          "importance_score": 5,
+          "highlight": true,
+          "headline_zh": "美副總統范斯：美軍暫未進入主要作戰階段 伊朗外長稱已備妥和平方案",
+          "summary_zh": "美國副總統范斯（JD Vance）表示，雖然駐軍面臨的危險增加，但目前局勢尚未達到發動大規模作戰的程度；與此同時，伊朗外長阿拉格齊表示美伊目前透過調解人傳話，談判桌上已有公平方案，若重啟核談判將願與國際原子能機構合作。",
+          "event_time": "2026-12-08T02:46:07+08:00"
         }
       ]
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 15269,
-    "candidatesTokenCount": 571,
-    "totalTokenCount": 15840,
+    "promptTokenCount": 5934,
+    "candidatesTokenCount": 509,
+    "totalTokenCount": 6443,
     "promptTokensDetails": [
       {
         "modality": "TEXT",
-        "tokenCount": 15269
+        "tokenCount": 5934
       }
     ],
     "serviceTier": "standard"
