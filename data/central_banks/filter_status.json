@@ -2,28 +2,29 @@
   "status": "success",
   "timezone": "Asia/Taipei",
   "utc_offset": "+08:00",
-  "last_attempt_at": "2026-12-15T20:50:35.174238+08:00",
+  "last_attempt_at": "2026-12-15T21:50:43.596411+08:00",
   "lookback_days": 90,
-  "matched_this_fetch_count": 6,
+  "matched_this_fetch_count": 9,
   "matched_this_fetch_by_bank": {
-    "FED": 2,
+    "FED": 4,
     "BOE": 1,
     "ECB": 1,
     "BOJ": 1,
-    "RBA": 1
+    "RBA": 2
   },
-  "new_item_count": 0,
-  "latest_90d_count": 4161,
+  "new_item_count": 3,
+  "latest_90d_count": 4163,
   "latest_90d_by_bank": {
-    "FED": 1879,
+    "FED": 1880,
     "BOE": 533,
     "ECB": 749,
     "BOJ": 596,
-    "RBA": 404
+    "RBA": 405
   },
   "changed_files": [
+    "data/central_banks/raw/2026/12/2026-12-15.json",
     "data/central_banks/latest_90d.json"
   ],
   "error": "",
-  "last_success_at": "2026-12-15T20:50:35.174238+08:00"
+  "last_success_at": "2026-12-15T21:50:43.596411+08:00"
 }
