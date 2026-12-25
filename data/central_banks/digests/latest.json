@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T07:40:53.631362+08:00",
+  "generated_at": "2026-12-26T07:41:00.294776+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-09-26T07:40:53.631362+08:00",
-  "period_end": "2026-12-25T07:40:53.631362+08:00",
+  "period_start": "2026-09-27T07:41:00.294776+08:00",
+  "period_end": "2026-12-26T07:41:00.294776+08:00",
   "lookback_days": 90,
   "voter_version": "2026-09-09",
   "model": "gemini-3.8-flash",
-  "input_headline_count": 4034,
+  "input_headline_count": 4033,
   "talk_count": 285,
   "central_banks": [
     {
@@ -16017,7 +16017,7 @@
           "talks": [
             {
               "date": "2026-12-24",
-              "summary_zh": "認為歐洲央行無需更強烈應對通膨且下次會議可能暫停升息，政策需平穩調整以避免損害實體經濟。",
+              "summary_zh": "央行需要平穩調整以避免損害實體經濟，面對目前通膨上升無需採取更強硬的回應，且歐洲央行在下次會議可能暫停升息。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -17565,7 +17565,7 @@
           "talks": [
             {
               "date": "2026-12-24",
-              "summary_zh": "表示經濟溫和復甦，AI需求推升出口與通膨並可能影響勞動市場，央行將密切評估AI對中立利率及核心通膨的影響以決定升息步伐。",
+              "summary_zh": "日本經濟溫和復甦，AI需求帶動出口與投資，但也推升物價與可能影響勞動市場，央行將密切評估AI對自然利率與核心通膨等關鍵變數的影響，作為未來升息時機與步調的重要考量。",
               "topics": {
                 "economy": "",
                 "inflation": "",
@@ -17580,7 +17580,6 @@
                 "2e9a42e5d708e5c64003af80f5017d07218bb5001d8b338e91057fcfdfc13d79",
                 "3504f0a9c32a3e55191f9ed1705ef2d0dcfad1ff4b857eb3d0747075e4e558be",
                 "dba09c15bd5ab1743802792eff3b9ee9b8345376940b85fb638495216944d9f5",
-                "60a3adbd416cf8e702a4de4df9655319c0949a55fe6250891d875d48d9921675",
                 "cc11f2fb515e1690457720e8a8f8e9fd9ea443d2b5e8e192619b9873de8c6dfd",
                 "398713d2b37e849ef7cefc23293ae62cb10a78b80a20bd70a62423e9aefac3fb",
                 "c9dbdfadbb8f6939b30f3b8639b5dedc5dfa78b278ed9b18a3628b9018f65490",
@@ -17619,12 +17618,6 @@
                   "time": "2026-12-24T11:49:21+08:00",
                   "central_bank": "BOJ",
                   "headline": "BoJ's Governor Ueda: if al adoption boosts productivity medium to long term, it could raise supply capacity, potential growth rate and exert downward pressure on inflation"
-                },
-                {
-                  "id": "60a3adbd416cf8e702a4de4df9655319c0949a55fe6250891d875d48d9921675",
-                  "time": "2026-12-24T11:49:33+08:00",
-                  "central_bank": "BOJ",
-                  "headline": "BoJ Governor Ueda: close public-private cooperation essential to address AI challenges and maximize economic gains"
                 },
                 {
                   "id": "cc11f2fb515e1690457720e8a8f8e9fd9ea443d2b5e8e192619b9873de8c6dfd",
@@ -21161,21 +21154,21 @@
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 7288,
-    "candidatesTokenCount": 1461,
+    "promptTokenCount": 4887,
+    "candidatesTokenCount": 1150,
     "thoughtsTokenCount": 0,
-    "totalTokenCount": 8749,
+    "totalTokenCount": 6037,
     "cachedContentTokenCount": 0,
     "toolUsePromptTokenCount": 0,
     "by_batch": {
       "FED+BOE+ECB+BOJ+RBA": {
-        "promptTokenCount": 7288,
-        "candidatesTokenCount": 1461,
-        "totalTokenCount": 8749,
+        "promptTokenCount": 4887,
+        "candidatesTokenCount": 1150,
+        "totalTokenCount": 6037,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 7288
+            "tokenCount": 4887
           }
         ],
         "serviceTier": "standard"
@@ -21183,12 +21176,12 @@
     },
     "incremental": {
       "mode": "incremental",
-      "window_headline_count": 4034,
-      "regenerated_date_count": 2,
-      "regenerated_headline_count": 47,
-      "reused_headline_count": 3987,
-      "reused_talk_count": 561,
-      "regenerated_talk_count": 3
+      "window_headline_count": 4033,
+      "regenerated_date_count": 1,
+      "regenerated_headline_count": 26,
+      "reused_headline_count": 4007,
+      "reused_talk_count": 562,
+      "regenerated_talk_count": 2
     }
   }
 }
