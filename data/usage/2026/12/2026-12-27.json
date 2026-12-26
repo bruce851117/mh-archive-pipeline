@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Taipei",
+  "updated_at": "2026-12-27T07:41:22.334163+08:00",
+  "call_count": 2,
+  "totals": {
+    "input_tokens": 6693,
+    "output_tokens": 1196,
+    "thinking_tokens": 0,
+    "cached_input_tokens": 0,
+    "total_tokens": 7889,
+    "billed_output_tokens": 1196
+  },
+  "by_step": {
+    "daily_digest": {
+      "input_tokens": 1816,
+      "output_tokens": 813,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 2629,
+      "billed_output_tokens": 813,
+      "call_count": 1
+    },
+    "web_news": {
+      "input_tokens": 4877,
+      "output_tokens": 383,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 5260,
+      "billed_output_tokens": 383,
+      "call_count": 1
+    }
+  },
+  "calls": [
+    {
+      "step": "daily_digest",
+      "model": "gemini-3.8-flash",
+      "called_at": "2026-12-27T07:41:13.767501+08:00",
+      "github_run_id": "52026333057",
+      "input_tokens": 1816,
+      "output_tokens": 813,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 2629,
+      "billed_output_tokens": 813,
+      "note": "2 headlines"
+    },
+    {
+      "step": "web_news",
+      "model": "gemini-3.8-flash",
+      "called_at": "2026-12-27T07:41:22.334163+08:00",
+      "github_run_id": "52026333057",
+      "input_tokens": 4877,
+      "output_tokens": 383,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 5260,
+      "billed_output_tokens": 383,
+      "note": "23 events"
+    }
+  ]
+}

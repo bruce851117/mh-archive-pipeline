@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T07:41:00.294776+08:00",
+  "generated_at": "2026-12-27T07:41:13.767501+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-09-27T07:41:00.294776+08:00",
-  "period_end": "2026-12-26T07:41:00.294776+08:00",
+  "period_start": "2026-09-28T07:41:13.767501+08:00",
+  "period_end": "2026-12-27T07:41:13.767501+08:00",
   "lookback_days": 90,
   "voter_version": "2026-09-09",
   "model": "gemini-3.8-flash",
@@ -21154,34 +21154,21 @@
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 4887,
-    "candidatesTokenCount": 1150,
+    "promptTokenCount": 0,
+    "candidatesTokenCount": 0,
     "thoughtsTokenCount": 0,
-    "totalTokenCount": 6037,
+    "totalTokenCount": 0,
     "cachedContentTokenCount": 0,
     "toolUsePromptTokenCount": 0,
-    "by_batch": {
-      "FED+BOE+ECB+BOJ+RBA": {
-        "promptTokenCount": 4887,
-        "candidatesTokenCount": 1150,
-        "totalTokenCount": 6037,
-        "promptTokensDetails": [
-          {
-            "modality": "TEXT",
-            "tokenCount": 4887
-          }
-        ],
-        "serviceTier": "standard"
-      }
-    },
+    "by_batch": {},
     "incremental": {
       "mode": "incremental",
       "window_headline_count": 4033,
-      "regenerated_date_count": 1,
-      "regenerated_headline_count": 26,
-      "reused_headline_count": 4007,
-      "reused_talk_count": 562,
-      "regenerated_talk_count": 2
+      "regenerated_date_count": 0,
+      "regenerated_headline_count": 0,
+      "reused_headline_count": 4033,
+      "reused_talk_count": 564,
+      "regenerated_talk_count": 0
     }
   }
 }
