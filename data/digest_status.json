@@ -2,23 +2,23 @@
   "status": "success",
   "timezone": "Asia/Taipei",
   "utc_offset": "+08:00",
-  "run_at": "2026-12-27T07:41:13.767501+08:00",
+  "run_at": "2026-12-28T07:40:26.763722+08:00",
   "model": "gemini-3.8-flash",
-  "input_headline_count": 2,
-  "included_headline_count": 2,
-  "output_news_count": 2,
+  "input_headline_count": 44,
+  "included_headline_count": 44,
+  "output_news_count": 38,
   "usage_metadata": {
-    "promptTokenCount": 1816,
-    "candidatesTokenCount": 813,
-    "totalTokenCount": 2629,
+    "promptTokenCount": 6376,
+    "candidatesTokenCount": 7588,
+    "totalTokenCount": 13964,
     "promptTokensDetails": [
       {
         "modality": "TEXT",
-        "tokenCount": 1816
+        "tokenCount": 6376
       }
     ],
     "serviceTier": "standard"
   },
   "error": "",
-  "last_success_at": "2026-12-27T07:41:13.767501+08:00"
+  "last_success_at": "2026-12-28T07:40:26.763722+08:00"
 }
