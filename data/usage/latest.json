@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "timezone": "Asia/Taipei",
-  "updated_at": "2026-12-28T07:41:37.578410+08:00",
+  "updated_at": "2026-12-29T07:41:47.461753+08:00",
   "call_count": 3,
   "totals": {
-    "input_tokens": 27172,
-    "output_tokens": 11075,
+    "input_tokens": 38093,
+    "output_tokens": 7910,
     "thinking_tokens": 0,
     "cached_input_tokens": 0,
-    "total_tokens": 38247,
-    "billed_output_tokens": 11075
+    "total_tokens": 46003,
+    "billed_output_tokens": 7910
   },
   "by_step": {
     "daily_digest": {
-      "input_tokens": 6376,
-      "output_tokens": 7588,
+      "input_tokens": 21758,
+      "output_tokens": 7068,
       "thinking_tokens": 0,
       "cached_input_tokens": 0,
-      "total_tokens": 13964,
-      "billed_output_tokens": 7588,
+      "total_tokens": 28826,
+      "billed_output_tokens": 7068,
       "call_count": 1
     },
     "central_bank:FED+BOE+ECB+BOJ+RBA": {
-      "input_tokens": 9675,
-      "output_tokens": 2983,
+      "input_tokens": 8291,
+      "output_tokens": 366,
       "thinking_tokens": 0,
       "cached_input_tokens": 0,
-      "total_tokens": 12658,
-      "billed_output_tokens": 2983,
+      "total_tokens": 8657,
+      "billed_output_tokens": 366,
       "call_count": 1
     },
     "web_news": {
-      "input_tokens": 11121,
-      "output_tokens": 504,
+      "input_tokens": 8044,
+      "output_tokens": 476,
       "thinking_tokens": 0,
       "cached_input_tokens": 0,
-      "total_tokens": 11625,
-      "billed_output_tokens": 504,
+      "total_tokens": 8520,
+      "billed_output_tokens": 476,
       "call_count": 1
     }
   },
@@ -44,41 +44,41 @@
     {
       "step": "daily_digest",
       "model": "gemini-3.8-flash",
-      "called_at": "2026-12-28T07:40:26.763722+08:00",
-      "github_run_id": "52189480456",
-      "input_tokens": 6376,
-      "output_tokens": 7588,
+      "called_at": "2026-12-29T07:40:55.510815+08:00",
+      "github_run_id": "52410289623",
+      "input_tokens": 21758,
+      "output_tokens": 7068,
       "thinking_tokens": 0,
       "cached_input_tokens": 0,
-      "total_tokens": 13964,
-      "billed_output_tokens": 7588,
-      "note": "44 headlines"
+      "total_tokens": 28826,
+      "billed_output_tokens": 7068,
+      "note": "186 headlines"
     },
     {
       "step": "central_bank:FED+BOE+ECB+BOJ+RBA",
       "model": "gemini-3.8-flash",
-      "called_at": "2026-12-28T07:40:26.763722+08:00",
-      "github_run_id": "52189480456",
-      "input_tokens": 9675,
-      "output_tokens": 2983,
+      "called_at": "2026-12-29T07:40:55.510815+08:00",
+      "github_run_id": "52410289623",
+      "input_tokens": 8291,
+      "output_tokens": 366,
       "thinking_tokens": 0,
       "cached_input_tokens": 0,
-      "total_tokens": 12658,
-      "billed_output_tokens": 2983,
-      "note": "67 headlines, 1 dates"
+      "total_tokens": 8657,
+      "billed_output_tokens": 366,
+      "note": "55 headlines, 3 dates"
     },
     {
       "step": "web_news",
       "model": "gemini-3.8-flash",
-      "called_at": "2026-12-28T07:41:37.578410+08:00",
-      "github_run_id": "52189480456",
-      "input_tokens": 11121,
-      "output_tokens": 504,
+      "called_at": "2026-12-29T07:41:47.461753+08:00",
+      "github_run_id": "52410289623",
+      "input_tokens": 8044,
+      "output_tokens": 476,
       "thinking_tokens": 0,
       "cached_input_tokens": 0,
-      "total_tokens": 11625,
-      "billed_output_tokens": 504,
-      "note": "61 events"
+      "total_tokens": 8520,
+      "billed_output_tokens": 476,
+      "note": "43 events"
     }
   ]
 }
