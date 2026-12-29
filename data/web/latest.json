@@ -1,135 +1,72 @@
 {
-  "generated_at": "2026-12-29T07:41:47.461753+08:00",
-  "summary_generated_at": "2026-12-29T07:41:47.461753+08:00",
-  "data_updated_at": "2026-12-29T06:56:21.231349+08:00",
+  "generated_at": "2026-12-30T07:41:57.370512+08:00",
+  "summary_generated_at": "2026-12-30T07:41:57.370512+08:00",
+  "data_updated_at": "2026-12-30T06:50:51.768976+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-12-28T05:00:00+08:00",
-  "period_end": "2026-12-29T06:56:21.231349+08:00",
+  "period_start": "2026-12-29T05:00:00+08:00",
+  "period_end": "2026-12-30T06:50:51.768976+08:00",
   "model": "gemini-3.8-flash",
   "source_digest_files": [
-    "data/digests/2026/12/2026-12-27.json",
     "data/digests/2026/12/2026-12-28.json",
-    "data/digests/2026/12/2026-12-29.json"
+    "data/digests/2026/12/2026-12-29.json",
+    "data/digests/2026/12/2026-12-30.json"
   ],
-  "event_count": 43,
+  "event_count": 38,
   "summary_points": [
-    "美軍出動F-35戰機精準空襲古巴軍事基地與造船廠，古巴隨後宣布與美國斷交並控訴美方侵略，但古巴總統亦表態願展開建設性對話以避免衝突進一步升級。",
-    "荷姆茲海峽發生油輪遭不明物體擊中事件，顯著推升原油地緣溢價；伊朗官方表示若美方滿足其七項條件將重啟談判並重新開放該海峽，川普則表示美方目前未與伊朗作戰且處於觀望階段。",
-    "日本央行12月會議意見摘要顯示內部對升息節奏現分歧，有委員警告日圓貶值加劇通膨、延後升息代價高，但亦有委員主張利率升破1.5%需審慎評估，甚至提及經濟反轉時需保留降息選項。",
-    "美國總統川普公開表示將拒絕簽署《2026年出口管制現代化法案》，批評該法案不必要且會嚴重損害美中經貿關係。",
-    "美國財政部標售2年期與5年期公債，得標殖利率分別走高至4.864%與4.888%，且投標倍數雙雙下滑，顯示高利率環境下市場對中短天期美債需求承壓。",
-    "美國11月商品貿易逆差大幅擴增至1627億美元，遠超市場預期，恐對第四季GDP淨出口貢獻帶來顯著拖累。",
-    "美國12月達拉斯聯準銀行製造業活動指數自前月的6.80驟降至-1.9，遠遜於市場預期，顯示德州製造業景氣再度重回萎縮態勢。",
-    "美國戰略石油儲備（SPR）降至2.557億桶的歷史最低水準，進一步削弱了政府在面對能源供應衝擊時的政策干預空間。"
+    "中東地緣局勢劇烈升溫，葉門青年運動要求撤離沙烏地紅海所有港口並劃為軍事目標，同時襲擊沙烏地阿美輸油泵站及能源儲存設施；此外荷姆茲海峽亦傳出油輪遭擊中及美軍摧毀布雷無人艇。",
+    "美國對伊朗軍事行動風險顯著提高，報導指出川普政府正評估數週內對伊朗展開軍事打擊，副總統范斯亦將會晤以色列國安顧問商討對伊作戰方針。",
+    "美國債市承接意願偏弱，財政部標售440億美元7年期國債的中標利率攀升至4.985%，且投標倍數自前期的2.43倍降至2.30倍，反映長天期公債需求明顯放緩。",
+    "Google雲端測試環境驚傳遭駭客入侵，其最先進的Gemini人工智慧模型涉嫌外洩，美國聯邦調查局（FBI）已正式介入展開調查。",
+    "AI晶片市場競爭加劇，Nvidia客戶擴大尋求Google自研晶片及AMD產品作為替代方案，且消息指出Google計劃於2027年讓自研AI晶片產能追平Nvidia。",
+    "沙烏地王國控股公司大舉處置資產，清倉出脫Meta、花旗集團、Uber及阿里巴巴、騰訊等多家中概科技巨頭持股，引發市場對主權資本流向的高度關注。",
+    "科技監管壓力持續，Anthropic、Google、Meta、馬斯克及Altman等科技巨頭執行長已排定於2月9日赴美國國會，就人工智慧相關議題出席聽證會作證。",
+    "美國最新經濟數據呈現分歧，10月FHFA房價指數月減0.6%顯示房市顯著降溫，而API原油庫存激增850萬桶則大幅超出市場預期，加深短線油品累積疑慮。"
   ],
   "blocks": [
     {
       "category": "債市",
       "news": [
         {
-          "source_id": "ec2500b3c086245b495530c91aa8da367dde730e2ebb386def0cefaab015c5d7",
-          "category": "債市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "美國擔保隔夜融資利率（SOFR）微升至4.22%",
-          "summary_zh": "12月24日美國擔保隔夜融資利率（Secured Overnight Financing Rate, SOFR）定盤為4.22%，略高於前一日的4.19%。",
-          "event_time": "2026-12-28T21:00:06+08:00"
-        },
-        {
-          "source_id": "f2f50e96994fb1fef7d2f6a28ab2f6b5d7e457e4d210f992e9d9e82bd854e3e4",
+          "source_id": "19228447874ee3aa370bca3ecdb4aa1b524066fccf2e0d724a5919dcccba1ea8",
           "category": "債市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國2年期公債得標殖利率達4.864%，投標倍數下滑至2.47倍",
-          "summary_zh": "美國財政部標售690億美元2年期公債，高標殖利率達4.864%，高於前次的4.700%，投標倍數則自2.65倍下滑至2.47倍，顯示短天期債券需求略顯承壓。",
-          "event_time": "2026-12-29T00:31:44+08:00"
+          "headline_zh": "美聯儲在7年期國債拍賣中投標總額達43億美元",
+          "summary_zh": "Fed（美聯儲）在7年期國債拍賣中投標43億美元，為公開市場操作提供常規流動性配置。",
+          "event_time": "2026-12-30T01:45:32+08:00"
         },
         {
-          "source_id": "7255ff42399ad2542103fc9811e243b1ab9f2fb4ee39c959a1cd447afcbed9c8",
-          "category": "債市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "美國6個月期國庫券得標殖利率4.51%，投標倍數升至3.02倍",
-          "summary_zh": "美國發行6個月期國庫券，得標殖利率為4.51%，投標倍數由前次2.69倍提升至3.02倍，顯示超短端流動性配置需求依舊穩健。",
-          "event_time": "2026-12-29T00:31:45+08:00"
-        },
-        {
-          "source_id": "ff4ed3da771e37072742c86113db89e8469d6048b5c6f3320fd89f94f9ddc1c2",
-          "category": "債市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "美國3個月期國庫券得標殖利率升至4.365%",
-          "summary_zh": "美國3個月期國庫券標售得標殖利率達4.365%，高於前次4.345%，認購倍數微升至2.92倍。",
-          "event_time": "2026-12-29T02:01:47+08:00"
-        },
-        {
-          "source_id": "b94e8767d9a1ebf9aa95b3ddea06fc55d0d345ce09a1c15f53a1163691e8d996",
+          "source_id": "ebb88623dde967e1163ee3b70e7ef9d978e3e8a437efb80e5108d38eb531068a",
           "category": "債市",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國5年期公債得標殖利率達4.888%，投標倍數降至2.26倍",
-          "summary_zh": "美國財政部標售700億美元5年期公債，高標殖利率為4.888%（前次為4.719%），投標倍數降至2.26倍，反映市場在利率高檔環境下對中天期國債認購意願放緩。",
-          "event_time": "2026-12-29T02:01:48+08:00"
+          "headline_zh": "美國7年期公債發行前交易殖利率為4.970%",
+          "summary_zh": "在440億美元7年期公債拍賣前，When-Issued（WI）交易殖利率報4.970%。",
+          "event_time": "2026-12-30T02:00:17+08:00"
+        },
+        {
+          "source_id": "b48436e200e49258ff7027c7a6d8469e9f5141da4f4bb022bafa50cbf4944c06",
+          "category": "債市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "美國財政部標售440億美元7年期國債 中標利率達4.985%",
+          "summary_zh": "美國7年期國債拍賣最高得標利率達4.985%，高於前次的4.708%，且高於發行前水準，反映長天期國債承接意願偏弱。",
+          "event_time": "2026-12-30T02:01:41+08:00"
+        },
+        {
+          "source_id": "2b05c5761ce1fc367a9a52e124e1043a2a967210503774525ac8b792fed7a0d0",
+          "category": "債市",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "美國7年期公債拍賣認購倍數降至2.30倍",
+          "summary_zh": "美國7年期公債投標倍數（Bid-to-Cover）僅為2.30倍，低於前期的2.430倍，顯示市場需求有所放緩。",
+          "event_time": "2026-12-30T02:01:53+08:00"
         }
       ]
     },
     {
       "category": "股市",
       "news": [
-        {
-          "source_id": "74d729c6c08d16eb20a410e5bd5299263a15c3066f32d0d9f42bedc70ca66e3e",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "Mistral AI：已處理涉及 Vibe 沙盒的資安事件",
-          "summary_zh": "人工智慧公司 Mistral 表示已處理解決涉及 Vibe Code 與 Vibe Work 沙盒的資安事件，此為其基礎設施的少數部分。",
-          "event_time": "2026-12-28T06:53:06+08:00"
-        },
-        {
-          "source_id": "156691a885f06e6ab7956aece14a2afb30195c727238970a4938150f315dee02",
-          "category": "股市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "Mistral AI：未經授權的第三方存取在數小時內獲得控制",
-          "summary_zh": "Mistral 表示針對系統的未授權第三方入侵已在數小時內獲得圍堵與控制。",
-          "event_time": "2026-12-28T06:53:37+08:00"
-        },
-        {
-          "source_id": "8f0115942914b4b524ca988d81a32017775a50640edda9b959d3cb46248da231",
-          "category": "股市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "Mistral AI：被盜憑證已撤銷並停用受影響環境",
-          "summary_zh": "Mistral 指出遭竊憑證已全面撤銷，受影響的沙盒環境已完成除役處置。",
-          "event_time": "2026-12-28T06:53:56+08:00"
-        },
-        {
-          "source_id": "aaa80b4c00daade3a006f3e0db1f4847635788535ed3295b167810bf15c062fa",
-          "category": "股市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "Mistral AI：主管機關已介入展開獨立調查",
-          "summary_zh": "Mistral 指出相關監管機關已針對本次資安入侵事件進行獨立調查。",
-          "event_time": "2026-12-28T06:54:16+08:00"
-        },
-        {
-          "source_id": "111ae1ffb42da17c0bb61bb3d5c16ad71ae5d84264b1cde22a219ab9f2995b23",
-          "category": "股市",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "Mistral AI：正直接通知受影響客戶",
-          "summary_zh": "Mistral 說明公司正在直接聯繫並通知受本次資安事件影響的客戶群。",
-          "event_time": "2026-12-28T06:54:30+08:00"
-        },
-        {
-          "source_id": "c3c701b04d438e06c8c8e4024b87a716ad4588543c8b40fbd80d27de439e72bc",
-          "category": "股市",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "美國將長鑫存儲自中國1260H軍工企業清單中移除",
-          "summary_zh": "美國政府將中國半導體大廠長鑫存儲（ChangXin Memory Technologies, CXMT）從國防部1260H清單中移除，為晶片科技產業鏈帶來政策變動訊號。",
-          "event_time": "2026-12-28T21:48:53+08:00"
-        },
         {
           "source_id": "194e0a46dc1bf386cd34657de15c7e4b921c50ec260d05bb7f865978298aa211",
           "category": "股市",
@@ -138,6 +75,78 @@
           "headline_zh": "輝達執行長黃仁勳向個人及家族基金會贈送93.3萬股股票",
           "summary_zh": "申報文件顯示輝達（Nvidia）執行長黃仁勳（Jensen Huang）於12月22日向其與妻子的慈善基金會贈與933,000股公司股票。",
           "event_time": "2026-12-29T05:48:25+08:00"
+        },
+        {
+          "source_id": "880ef80e23fb8781439b080c84a3a25072d504010551f92c99b1eee4d4094042",
+          "category": "股市",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "馬瑞利破產重組計劃獲美國破產法院確認",
+          "summary_zh": "意日合資汽車零組件大廠Marelli的Chapter 11破產重組計劃獲得美國破產法院正式確認。",
+          "event_time": "2026-12-29T10:01:00+08:00"
+        },
+        {
+          "source_id": "13f96cef370281954f948dba9011ec2140a52b4a790052aaff5ad08e7e8d3f88",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "王國控股公司清倉出脫Meta、花旗及中概科技巨頭持股",
+          "summary_zh": "沙烏地王國控股公司（Kingdom Holding）處置包括Citigroup、Meta Platforms、Uber、京東、阿里巴巴、百度、騰訊及力拓等巨額持股，引發市場對主權資本流向的關注。",
+          "event_time": "2026-12-29T13:01:52+08:00"
+        },
+        {
+          "source_id": "02991caa3ef455d315b03d878f1eafdd058124e35b9b5d0b067cb8fa89e48cde",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "Google披露測試環境遭網路入侵 涉及Gemini模型",
+          "summary_zh": "Google證實其託管Gemini模型的獨立雲端測試環境於12月24日至25日遭遇未經授權的資料外洩與網路入侵。",
+          "event_time": "2026-12-29T22:14:44+08:00"
+        },
+        {
+          "source_id": "e1a54d4f1f24aa1468044b2ef886f92eba0a62aeba1d6b447079b50b29df44fe",
+          "category": "股市",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "義大利因需求疑慮放棄爭取歐盟AI數據中心標案",
+          "summary_zh": "因考量長期算力需求與經濟效益，義大利政府已放棄競標歐盟AI大型數據中心之計劃。",
+          "event_time": "2026-12-29T23:06:53+08:00"
+        },
+        {
+          "source_id": "2a4f30895d4b26f19d0946fd7ce35fbeecde168f1df3d71b30b858cbac64d320",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "科技巨頭執行長排定2月9日赴美國國會就AI議題作證",
+          "summary_zh": "美國眾議員Pallone表示，Anthropic執行長Dario Amodei、Google執行長Sundar Pichai、Meta執行長Mark Zuckerberg、馬斯克（Elon Musk）及Altman均將於2月9日出席聽證會。",
+          "event_time": "2026-12-29T23:36:03+08:00"
+        },
+        {
+          "source_id": "15310a5616e8d9773dba8157cd16edd8d9e9f70a2d85576449d1de1cd87d4c84",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "Google計劃於2027年自研晶片產量追平Nvidia",
+          "summary_zh": "消息指出，Alphabet旗下Google自研AI晶片產能擴張迅速，預計於2027年達到與Nvidia（輝達）相當的生產規模。",
+          "event_time": "2026-12-30T01:01:09+08:00"
+        },
+        {
+          "source_id": "c4e58e8e35870d9298ac2356991d3b97654cb4a75e41eaf63259e3006d0336bf",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "Nvidia客戶擴大尋求Google及AMD晶片作為替代方案",
+          "summary_zh": "市場供應鏈消息透露，越來越多Nvidia晶片客戶開始評估將Google自研處理器及AMD產品作為硬體替代方案。",
+          "event_time": "2026-12-30T01:01:28+08:00"
+        },
+        {
+          "source_id": "bf1f2e7af6e4592f47059c96dbfd358179971c596e2bee5892c38b2b5f0b05cb",
+          "category": "股市",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "FBI介入調查Google尖端AI模型遭竊案",
+          "summary_zh": "據英國《金融時報》（FT）報導，美國聯邦調查局（FBI）正著手調查Google最先進人工智慧模型遭到盜竊的資安事件。",
+          "event_time": "2026-12-30T03:12:55+08:00"
         }
       ]
     },
@@ -145,58 +154,40 @@
       "category": "央行",
       "news": [
         {
-          "source_id": "c850ea58603f29e4675e3e5d4c5e72e24e8b3fafa899a1a62fab4e00474ddf86",
-          "category": "央行",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "日本央行意見摘要：延後升息風險高，日圓貶值加劇通膨隱憂",
-          "summary_zh": "日本央行（BOJ）12月會議意見摘要顯示，有委員指出鑑於近期日圓貶值推升通膨的風險，本次會議延後升息的代價相當龐大，政策制定必須密切監控匯率變動。",
-          "event_time": "2026-12-28T07:51:19+08:00"
-        },
-        {
-          "source_id": "0949875001508f0991cdea24f55199458a05b72c0d042fae9d5dc8cc34b473c2",
+          "source_id": "c6a53b24aa5cb74e47d7179ea963e317bc40bf6b3000030353302b5988a6109e",
           "category": "央行",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "日本央行意見摘要：有委員建議待民間消費回升後再行升息",
-          "summary_zh": "日本央行內部呈現分歧，有委員認為潛在通膨未必顯著上升，且金融環境轉向緊縮仍有相當差距，建議應延後升息直至個人消費出現明確復甦。",
-          "event_time": "2026-12-28T07:51:51+08:00"
+          "headline_zh": "人民幣兌美元中間價調升至2022年7月以來新高",
+          "summary_zh": "中國官方將人民幣兌美元中間價設定在2022年7月11日以來的最強水準，引導市場匯率預期升溫。",
+          "event_time": "2026-12-29T09:16:51+08:00"
         },
         {
-          "source_id": "95a1c6c4df2fa975dd6379fc4b2fd58e658da4b67181ed30c4fabea937c49537",
-          "category": "央行",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "日本央行意見摘要：升息至1.5%以上需評估經濟與物價寬鬆水準",
-          "summary_zh": "日本央行委員提出，若未來要將政策利率推升至1.5%以上，必須審慎評估整體經濟、企業與家庭對金融寬鬆環境的實質承受能力。",
-          "event_time": "2026-12-28T07:55:41+08:00"
-        },
-        {
-          "source_id": "ca7f669cd631d4a1addb61f3b52ab896afefbe1b4fa336d5dd1ab19e8f662de4",
+          "source_id": "2de5c31369d2851962353aa33f81e220bd901e928d9ac673c7995dc03c469967",
           "category": "央行",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "日本央行意見摘要：若經濟動能轉變應迅速行動，包括降息選項",
-          "summary_zh": "日本央行委員主張，央行不應對升息時間與步伐抱持定見，一旦經濟動能發生反轉，必須迅速採取包括降息在內的因應措施。",
-          "event_time": "2026-12-28T07:56:56+08:00"
+          "headline_zh": "中國央行透過隔夜逆回購投放1030億元人民幣",
+          "summary_zh": "中國人民銀行（PBOC）以1.25%利率進行1030億元隔夜逆回購操作，以維持年末金融體系流動性平穩。",
+          "event_time": "2026-12-29T09:22:05+08:00"
         },
         {
-          "source_id": "d34dcfc6e1878c668d2dc525cd42daa261da580fd3c66e24d439c99bd53304ee",
+          "source_id": "6f11c10bd6a31f58b720ad503d6ab1dfa6a8e56e5a26f202de3cccaff3f9a3af",
           "category": "央行",
-          "importance_score": 3,
+          "importance_score": 2,
           "highlight": false,
-          "headline_zh": "日本央行意見摘要：內閣府代表提醒升息對房貸戶與中小企業衝擊",
-          "summary_zh": "日本內閣府代表在央行會議中強調，央行必須充分考量升息對背負房貸的家庭以及無法順利轉嫁成本的中小企業所帶來的負面影響。",
-          "event_time": "2026-12-28T07:58:20+08:00"
+          "headline_zh": "美國擔保隔夜融資利率（SOFR）持平於4.22%",
+          "summary_zh": "紐約聯儲公佈12月28日擔保隔夜融資利率（SOFR）為4.22%，與前一交易日持平。",
+          "event_time": "2026-12-29T21:00:36+08:00"
         },
         {
-          "source_id": "fd4f9fb9a6400114098810cb95cb31fd7289801011c991d9d248db15c6df9644",
+          "source_id": "8d5c9718029dbb5e4ffa497931cd31a04e2407635b34e9bcf32798f03f76cedf",
           "category": "央行",
           "importance_score": 2,
           "highlight": false,
           "headline_zh": "美國有效聯邦基金利率持平於4.14%",
-          "summary_zh": "紐約聯準銀行數據顯示，12月24日有效聯邦基金利率（EFFR）維持在4.14%，與前一交易日持平。",
-          "event_time": "2026-12-28T21:59:45+08:00"
+          "summary_zh": "美國12月28日有效聯邦基金利率（EFFR）報4.14%，維持在美聯儲目標區間內運作。",
+          "event_time": "2026-12-29T21:59:57+08:00"
         }
       ]
     },
@@ -204,22 +195,31 @@
       "category": "財政政策",
       "news": [
         {
-          "source_id": "75e6d61bdbc3bffce03bc574d4d368e1d19a1a8e10add98d49127856bd37a4b5",
+          "source_id": "f7a51d728449dd9dfa690b2a7b08da9f82fb28a10e50c4ce19cdcab899e1aef4",
           "category": "財政政策",
-          "importance_score": 3,
+          "importance_score": 2,
           "highlight": false,
-          "headline_zh": "美國參議員舒默指責川普發動對古巴襲擊未經國會授權",
-          "summary_zh": "美國參議院多數黨領袖舒默（Chuck Schumer）抨擊川普總統未向國會提交空襲古巴的正當依據，亦未在軍事行動前與國會進行任何諮商。",
-          "event_time": "2026-12-28T21:10:32+08:00"
+          "headline_zh": "中國國務院部署改善消費品以舊換新政策措施",
+          "summary_zh": "中國政府計畫進一步優化推動消費品以舊換新補貼與財政政策實施方式，以刺激國內內需市場。",
+          "event_time": "2026-12-29T18:49:11+08:00"
         },
         {
-          "source_id": "460acb7fa9eab7dda17467c331c389b6a693d08747c810e0470d57fbedcd3374",
+          "source_id": "05e983bcc644e984c5cd18b6a71fd6e6db2905f140e601d989ba40148c9e6636",
           "category": "財政政策",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國參議員孔斯表示將於1月傳喚國務卿盧比歐出席聽證",
-          "summary_zh": "美國聯邦參議員孔斯（Chris Coons）宣布，將要求國務卿盧比歐（Marco Rubio）於明年1月赴參議院專責委員會作證，說明對古巴軍事打擊之決策與法律授權。",
-          "event_time": "2026-12-29T01:16:29+08:00"
+          "headline_zh": "俄羅斯財政部研議調整燃料補貼機制",
+          "summary_zh": "據塔斯社（TASS）報導，俄羅斯財政部正考慮調整針對煉油廠的燃料阻尼器補貼機制，以應對財政壓力及國內油品供應。",
+          "event_time": "2026-12-29T22:05:01+08:00"
+        },
+        {
+          "source_id": "c5b4295d51af84cf5e7735cda65bfdb95c040c5964b4e7c318536213c64ac305",
+          "category": "財政政策",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "美國財政部計劃發售900億美元4週天期國庫券",
+          "summary_zh": "美國財政部宣布將於12月31日標售900億美元4週天期短期國庫券（Bills），並於1月5日結算以支應聯邦政府現金流。",
+          "event_time": "2026-12-30T00:00:43+08:00"
         }
       ]
     },
@@ -227,208 +227,55 @@
       "category": "經濟",
       "news": [
         {
-          "source_id": "d549145f70df466c915ce03f43c23e42606a6049f80fb7ddeaa22e45da9787e2",
-          "category": "經濟",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "川普（Donald Trump）：將拒絕簽署2026年出口管制現代化法案",
-          "summary_zh": "美國總統川普表示該項法案是不必要的，因此不會簽署《2026年出口管制現代化法案》（Export Controls Modernization Act of 2026）。",
-          "event_time": "2026-12-28T05:26:56+08:00"
-        },
-        {
-          "source_id": "63a212b7d90e447321f69aca314a0bd22ae42b216aa9caf5ecd7473267c849a0",
-          "category": "經濟",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "川普（Donald Trump）：出口管制法案將嚴重損害美中關係",
-          "summary_zh": "川普強調，推進更激進的出口管制限制將對美中兩國雙邊經貿關係造成嚴重傷害。",
-          "event_time": "2026-12-28T05:27:13+08:00"
-        },
-        {
-          "source_id": "484ede540a26eca70ea9882d09141db370afc50e1e3aab68d0ed47aa861be4ad",
+          "source_id": "467236c7b07bb050c824a8bd20229ff42b6af8d3104674eb5be45f28262892e4",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "川普（Donald Trump）：將任由該法案推進但不予簽署",
-          "summary_zh": "川普表示他將任由這項被其視為方向錯誤的法案在國會程序中推進，但明確表態自己不會正式簽署生效。",
-          "event_time": "2026-12-28T05:28:11+08:00"
+          "headline_zh": "俄羅斯12月標普全球製造業PMI回升至51.9 重返擴張區間",
+          "summary_zh": "俄羅斯12月S&P Global製造業採購經理人指數（PMI）自11月的48.9跳升至51.9，顯示製造業重啟擴張。",
+          "event_time": "2026-12-29T14:00:05+08:00"
         },
         {
-          "source_id": "d10528c262c04a32f7bd674c1546805fbc74370636a68f0eabd2ae1132fe937d",
+          "source_id": "2221836ca2c26edbbfdf52bd595bb3f795c53e0d211c01e52f15784d0ae0c906",
           "category": "經濟",
           "importance_score": 2,
           "highlight": false,
-          "headline_zh": "日本11月工業產出月增0.2%，大幅遜於市場預期",
-          "summary_zh": "日本11月經季調工業產出初值月增0.2%，遠低於市場預期的1.2%至1.4%，零售銷售年增2.2%亦略遜於預估，顯示經濟復甦力道仍脆弱。",
-          "event_time": "2026-12-28T07:50:06+08:00"
+          "headline_zh": "美國Redbook連鎖零售銷售年增12.1%",
+          "summary_zh": "美國Redbook商業零售銷售指數年增12.1%，高於前期的11.6%，年末消費動能持續強勁。",
+          "event_time": "2026-12-29T21:55:38+08:00"
         },
         {
-          "source_id": "4305416dba0d72f816c7edc45b43a39fd0d6a4722c6dbb5b01d98cc912164ef5",
+          "source_id": "2fff25c9c6f54147f75c2006222eef2daff55f5c02b149ea0843abf003f4a941",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國戰略石油儲備降至2.557億桶，創歷史最低水準",
-          "summary_zh": "官方數據顯示美國戰略石油儲備（SPR）上週降至2.557億桶的歷史新低，削弱了政府在能源供應面臨突發衝擊時的干預調節空間。",
-          "event_time": "2026-12-28T21:06:30+08:00"
+          "headline_zh": "美國10月FHFA房價指數月減0.6% 創近期顯著跌幅",
+          "summary_zh": "美國聯邦住房金融局（FHFA）公布房價指數月減0.6%，顯著低於預期的成長0.1%，房市降溫趨勢顯現。",
+          "event_time": "2026-12-29T22:00:00+08:00"
         },
         {
-          "source_id": "d68c7984c223c746887a067bb856a4dacd3fe37a546944b059067d47fb57aaaa",
+          "source_id": "64d8c02bfd40c2d2e9b7c671e86691e376239d07f7e8c22fb7a0d2a61407993c",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國11月商品貿易逆差擴大至1627億美元，遠超預期",
-          "summary_zh": "美國公布最新商品貿易初步數據，逆差擴增至1627億美元，高於市場預期的1464億美元及前值的1496.8億美元，恐對當季GDP淨出口貢獻造成拖累。",
-          "event_time": "2026-12-28T21:30:00+08:00"
+          "headline_zh": "美國10月標普/凱斯席勒20座大城市房價指數年增2.45%",
+          "summary_zh": "標普/Case-Shiller 20座大城市房價指數年增率報2.45%，略高於市場預期的2.40%，但低於前期的2.60%。",
+          "event_time": "2026-12-29T22:00:01+08:00"
         },
         {
-          "source_id": "9ed9f78c84a79b1572c7072ec4a9c8dd91322938d1a4ed30409855b3b98cdecc",
-          "category": "經濟",
-          "importance_score": 2,
-          "highlight": false,
-          "headline_zh": "美國11月批發庫存初值月增0.2%，低於市場預期",
-          "summary_zh": "美國11月批發庫存初步估值月增0.2%，低於市場預期的0.6%及前值的1.0%；扣除汽車的零售庫存初值則下滑0.3%。",
-          "event_time": "2026-12-28T21:30:01+08:00"
-        },
-        {
-          "source_id": "61d3e7206b36e4dc3b5892f11a25964b6263956045aa5cd16a8498c943f3f453",
+          "source_id": "0ccb5a11bf9ae6785bc6f63c3d26373a7938f6a14dcf2d3b31c34fd46de26cf6",
           "category": "經濟",
           "importance_score": 3,
           "highlight": false,
-          "headline_zh": "美國12月達拉斯聯準銀行製造業活動指數降至-1.9",
-          "summary_zh": "達拉斯聯邦準備銀行公布12月製造業活動指數自前月的6.80驟降至-1.9，遠遜於市場預期的正5.0，顯示德州製造業景氣再度陷入萎縮。",
-          "event_time": "2026-12-28T23:31:07+08:00"
+          "headline_zh": "美國API原油庫存大幅增加850萬桶 超出市場預期",
+          "summary_zh": "美國石油協會（API）公布上週原油庫存激增850萬桶，市場原預期減少210萬桶，加深原油短期庫存累積疑慮。",
+          "event_time": "2026-12-30T05:42:35+08:00"
         }
       ]
     },
     {
       "category": "戰爭",
       "news": [
-        {
-          "source_id": "745c5861512a6083ad924a17f5d63a9755c0eff898b1f8d6737c1d68a94a2ad0",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "UKMTO：阿曼哈薩卜東北海域通報發生航運安全事件",
-          "summary_zh": "英國海事貿易行動辦公室通報，阿曼哈薩卜（Khasab）東北約18海浬處海域發生突發航運事故。",
-          "event_time": "2026-12-28T05:31:01+08:00"
-        },
-        {
-          "source_id": "0b7bd97360f61483cba5fd4161f30c33269ba62c8663544727acb6035cf037a7",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "油輪在進入荷姆茲海峽途中遭不明拋射物擊中",
-          "summary_zh": "UKMTO 證實一艘正駛入荷姆茲海峽（Strait of Hormuz）的油輪遭不明物體擊中，作為全球關鍵石油咽喉，該事件顯著推升原油地緣溢價與供應中斷風險。",
-          "event_time": "2026-12-28T05:31:34+08:00"
-        },
-        {
-          "source_id": "2cb3d1d9629b089109e993f20d45673475b1a8ec106af29fddc289779442dc7b",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍攔截並摧毀兩架青年運動無人機",
-          "summary_zh": "沙烏地聯軍發布戰報，再度於沙烏地阿拉伯西部空域攔截並摧毀兩架由葉門胡塞武裝發動的無人機襲擊。",
-          "event_time": "2026-12-28T06:36:48+08:00"
-        },
-        {
-          "source_id": "3a306fb6150ce91dde42892f3442886a9b5a1381b10295dffa5e1ebb8ec0ac43",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "沙烏地聯軍攔截飛往利雅德方向的青年運動無人機",
-          "summary_zh": "沙烏地阿拉伯聯軍部隊成功擊落一架由胡塞武裝發射、企圖攻擊首都利雅德地區的武裝無人機。",
-          "event_time": "2026-12-28T06:37:42+08:00"
-        },
-        {
-          "source_id": "14e4c13b2276b8c34446bf792223b68a12ef7048594cf5f91f393c2389cb0bae",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "以色列對黎巴嫩貝魯特南郊發動三起襲擊",
-          "summary_zh": "黎巴嫩安全消息人士證實，以色列軍隊對貝魯特南郊發動三波空襲行動，顯示以黎邊界緊張局勢仍在持續蔓延。",
-          "event_time": "2026-12-28T07:36:50+08:00"
-        },
-        {
-          "source_id": "29f98366f9c2693d5b835c2d7055b596c96f7fa96883a9d4ec731888a10e7fdc",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "川普下令美軍精準空襲古巴軍事基地與造船廠，擊毀無人機設施",
-          "summary_zh": "川普總統宣布美軍出動F-35戰機精準摧毀古巴哈瓦那軍事基地、造船廠及海空攻擊型無人機與魚雷計畫，警告若古巴反擊將面臨更嚴厲打擊。",
-          "event_time": "2026-12-28T15:08:07+08:00"
-        },
-        {
-          "source_id": "10207d33d8b46ca1cbd0fff38462698701e4b1c506b7e9e6343f44ef4077ea68",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "伊朗外交部談美伊溝通：若尋求外交，此前書面提案依然有效",
-          "summary_zh": "伊朗外長與外交部發言人表示，伊朗要求十分明確，未達要求不會展開實質談判，但強調三週前曾接獲美方官員訊息，若美方希望外交解決，伊朗先前的書面提案依然具備討論基礎。",
-          "event_time": "2026-12-28T16:08:09+08:00"
-        },
-        {
-          "source_id": "8a504be49560e8ed031df56605e3adf5527680c817e2eb5d9ae616e11ed4dc00",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "伊朗國營電視台：滿足七項條件將啟動談判並重新開放荷姆茲海峽",
-          "summary_zh": "伊朗國營電視台引述安全官員消息指出，美國要求談判的信件已透過卡達、阿聯及伊拉克轉交；若伊朗提出的七項條件獲得滿足，美伊將展開談判並重新開放荷姆茲海峽（Strait of Hormuz）。",
-          "event_time": "2026-12-28T16:43:29+08:00"
-        },
-        {
-          "source_id": "3eddc662b8f6a4188f3ec048f8d99f4033989ba96703c618fd1bca34b920ef0c",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "法俄義等國強烈譴責美國對古巴動武違反國際法",
-          "summary_zh": "法國總統馬克宏（Emmanuel Macron）、俄羅斯外交部及義大利副總理塔亞尼（Antonio Tajani）相繼發表聲明，批評美軍對古巴的單邊軍事打擊違反國際法與聯合國憲章，破壞拉美區域穩定。",
-          "event_time": "2026-12-28T19:42:06+08:00"
-        },
-        {
-          "source_id": "4f6b5cbee2f58371962c6bf7144103a68a2f5848c5d0c27cc201e6d70859fa28",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "古巴宣布與美國斷絕外交關係，強烈譴責美軍侵略行徑",
-          "summary_zh": "古巴外長羅德里格斯（Bruno Rodriguez）正式宣布古巴與美國斷絕外交關係，指控美方攻擊為公然侵略，並重申古巴未曾擁有或研發進攻型武器威脅美國本土。",
-          "event_time": "2026-12-28T22:01:14+08:00"
-        },
-        {
-          "source_id": "1df379fd3cd6e74c4847410f684b125a0d0c332796b53afda0fa0d430c425ac6",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "墨西哥總統表示願意擔任美古雙邊調解人",
-          "summary_zh": "墨西哥總統薛恩鮑姆（Claudia Sheinbaum）公開表態，若美古雙方提出請求，墨西哥政府願意擔任中間人協助斡旋化解當前緊張局勢。",
-          "event_time": "2026-12-28T22:34:10+08:00"
-        },
-        {
-          "source_id": "141ee7b77ec18433ed5286f8429e22abec9e4a7352f688acbac52ba68b8a2496",
-          "category": "戰爭",
-          "importance_score": 3,
-          "highlight": false,
-          "headline_zh": "川普稱暫無進一步打擊古巴計畫，願進行短期談判",
-          "summary_zh": "川普在海湖莊園記者會指出，空襲行動已徹底消滅威脅，美方不會進一步發動攻擊亦未派出地面部隊，願意與古巴進行短期對話，但若古巴報復或無法滿足美方要求將採取後續行動。",
-          "event_time": "2026-12-28T22:59:21+08:00"
-        },
-        {
-          "source_id": "e5619c9cf994a317a2d79082c9db824bf50fe1d0e7dc79d91189984d88bfb301",
-          "category": "戰爭",
-          "importance_score": 5,
-          "highlight": true,
-          "headline_zh": "川普：目前並未與伊朗作戰，正等待觀察局勢發展",
-          "summary_zh": "川普總統表示伊朗正處於最終階段，但強調美軍目前並未與伊朗作戰，雙方正處於等待觀察階段，且未見伊朗十字鎬山（Pickaxe Mountain）有軍事活動。",
-          "event_time": "2026-12-28T23:00:27+08:00"
-        },
-        {
-          "source_id": "2b750cbb8cf432b6e888bfe679e73f25a15b49789318f33861e77d061687a6ae",
-          "category": "戰爭",
-          "importance_score": 4,
-          "highlight": true,
-          "headline_zh": "古巴總統狄亞士-卡奈表示願與美展開建設性對話，致力避免衝突升級",
-          "summary_zh": "古巴總統狄亞士-卡奈（Miguel Díaz-Canel）發表聲明，指出美軍空襲造成1人受傷，古巴將全力避免軍事衝突升級，並表達願意與美國建立建設性對話的立場。",
-          "event_time": "2026-12-29T02:28:53+08:00"
-        },
         {
           "source_id": "88d4af5b719db9b59a903bba5e2ea9a6a6cd8cb36a0205a88f115b8719a3fd8a",
           "category": "戰爭",
@@ -437,18 +284,126 @@
           "headline_zh": "沙烏地阿拉伯空襲葉門摩卡地區造成至少10人死亡",
           "summary_zh": "葉門胡塞武裝（Houthi）經營的薩巴通訊社報導，沙烏地阿拉伯軍方對葉門沿海摩卡（Mocha）發動空襲，造成至少10人喪生，利雅德官方尚未對此置評。",
           "event_time": "2026-12-29T06:42:41+08:00"
+        },
+        {
+          "source_id": "5589b5f218cf6a040a70c5a156d34e4eeb915e30d2b7f7058a3d8cfc8877d87c",
+          "category": "戰爭",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "美軍中央司令部於荷姆茲海峽摧毀涉嫌布雷之伊朗海上無人艇",
+          "summary_zh": "美國中央司令部（CENTCOM）宣布在荷姆茲海峽擊毀一艘涉嫌執行布雷任務的伊朗無人海上載具（sea drone）。",
+          "event_time": "2026-12-29T07:32:31+08:00"
+        },
+        {
+          "source_id": "a7f7e3861cf0f9f9edc78ef8d1d2cac19e0e7509aebc3c4f8f89f74be9c354f2",
+          "category": "戰爭",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "英國外相明確表示英國不會參與對古巴的任何軍事行動",
+          "summary_zh": "針對美軍對古巴動武情勢，英國外交大臣公開表明英國政府立場，不會捲入或參與任何針對古巴的軍事行動。",
+          "event_time": "2026-12-29T16:27:12+08:00"
+        },
+        {
+          "source_id": "9268f2836f2b426e17af29a7ab96b32e6596f10b257c4b017c48be54c217360d",
+          "category": "戰爭",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "伊朗外長表示德黑蘭與巴格達存在誤解但伊朗立場明確",
+          "summary_zh": "伊朗外長針對近期與伊拉克之間的摩擦表示，儘管雙方存在誤解，但伊朗在區域安全防務的立場非常堅定。",
+          "event_time": "2026-12-29T16:41:37+08:00"
+        },
+        {
+          "source_id": "6a8f118d38a9f2d79ba86666bb02092742d9a607382b36fea99155978cf97eac",
+          "category": "戰爭",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "波蘭總理圖斯克確認墜毀境內無人機為俄羅斯所有",
+          "summary_zh": "波蘭總理圖斯克（Donald Tusk）表示，日前墜毀在波蘭境內的無人機確認為俄羅斯無人機，波蘭將向俄方提出確鑿證據。",
+          "event_time": "2026-12-29T19:09:58+08:00"
+        },
+        {
+          "source_id": "54a622b8ecbde09ae287ffe47ca046c424d28ee001ef1bd73a458cf7efa57d4e",
+          "category": "戰爭",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "波蘭表態隨時準備好接納美國設立軍事基地",
+          "summary_zh": "在俄羅斯無人機越界威脅下，波蘭總理圖斯克宣示波蘭已做好隨時接納美國建立常駐軍事基地的準備。",
+          "event_time": "2026-12-29T19:18:04+08:00"
+        },
+        {
+          "source_id": "17d139cbdd1c4e9f709808d3626fe67cd6c1265f1df8fca4b5fa3157d7bc4490",
+          "category": "戰爭",
+          "importance_score": 3,
+          "highlight": false,
+          "headline_zh": "美國因軍事打擊古巴情勢延長古巴領空商業客機禁飛令",
+          "summary_zh": "受到美軍對古巴實施軍事打擊行動影響，美航等多家航空公司暫停赴古巴航班，美國政府進一步延長客機飛越古巴禁令。",
+          "event_time": "2026-12-29T21:56:54+08:00"
+        },
+        {
+          "source_id": "ccfb775fecd0af584489c9843d76604a3334deb1fcda51a2bb8b7d11f9f10c47",
+          "category": "戰爭",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "美國副總統范斯將會晤以色列國安顧問 商議對伊朗戰爭方針",
+          "summary_zh": "美國副總統范斯（JD Vance）預計於週二會晤以色列國家安全顧問Alon，深入討論應對伊朗戰局的具體行動規劃。",
+          "event_time": "2026-12-29T23:52:20+08:00"
+        },
+        {
+          "source_id": "12387da7e9e49502e4ec8a4720445ce1d6ced652bcd1449ac46c940deed4602b",
+          "category": "戰爭",
+          "importance_score": 5,
+          "highlight": true,
+          "headline_zh": "川普政府評估在未來數週內對伊朗展開軍事打擊行動",
+          "summary_zh": "據Axios報導，美國總統川普（Donald Trump）仍在權衡評估於接下來數週內對伊朗本土採取進一步作戰行動的可能性。",
+          "event_time": "2026-12-29T23:54:16+08:00"
+        },
+        {
+          "source_id": "543a7f74fdbb2a1eef6aa09b2fe013c201cea3609939735355232f0d6e08acf5",
+          "category": "戰爭",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "葉門青年運動襲擊沙烏地奈季蘭及吉贊能源儲存設施",
+          "summary_zh": "青年運動武裝組織聲稱已針對沙烏地阿拉伯位於Najran及Jazan的能源儲備設施實施攻擊。",
+          "event_time": "2026-12-30T04:41:51+08:00"
+        },
+        {
+          "source_id": "b99486e6b4b747c06b345f18d9ae5ea88a9c41c476346b22b97013e5e43e7c22",
+          "category": "戰爭",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "青年運動宣稱攻擊沙烏地阿美石油公司位於延布東部的輸油泵站",
+          "summary_zh": "葉門胡塞武裝組織宣稱襲擊了沙烏地阿美（Aramco）位於Yanbu以東的關鍵輸油泵站，對中東原油供應設施施加直接威脅。",
+          "event_time": "2026-12-30T04:42:22+08:00"
+        },
+        {
+          "source_id": "440afa7e6630bd49dc72d8040d79322f90497bbb131c4ec8ee60f08f4f15ac18",
+          "category": "戰爭",
+          "importance_score": 5,
+          "highlight": true,
+          "headline_zh": "葉門青年運動呼籲撤離沙烏地紅海所有港口 宣布將劃為軍事作戰區",
+          "summary_zh": "葉門青年運動（Houthis）下轄的人道行動協調中心要求立即撤離沙烏地阿拉伯位於紅海的所有港口，並宣布將其列為軍事打擊目標區，嚴重威脅紅海航道安全。",
+          "event_time": "2026-12-30T06:02:45+08:00"
+        },
+        {
+          "source_id": "2c2436b83e93df7c14e2b453006f3d5ec0319eee70bf48ea7cb0a6c47104a16f",
+          "category": "戰爭",
+          "importance_score": 4,
+          "highlight": true,
+          "headline_zh": "荷姆茲海峽油輪遭不明發射物擊中 UKMTO確認船員平安",
+          "summary_zh": "英國海事貿易行動辦公室（UKMTO）證實，一艘入境油輪在荷姆茲海峽（Strait of Hormuz）遭不明飛行物擊中，船員目前安全，區域航行風險急劇升高。",
+          "event_time": "2026-12-30T06:03:47+08:00"
         }
       ]
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 8044,
-    "candidatesTokenCount": 476,
-    "totalTokenCount": 8520,
+    "promptTokenCount": 6866,
+    "candidatesTokenCount": 485,
+    "totalTokenCount": 7351,
     "promptTokensDetails": [
       {
         "modality": "TEXT",
-        "tokenCount": 8044
+        "tokenCount": 6866
       }
     ],
     "serviceTier": "standard"
