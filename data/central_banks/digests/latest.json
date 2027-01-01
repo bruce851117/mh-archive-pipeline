@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T07:41:10.213945+08:00",
+  "generated_at": "2027-01-02T07:41:01.003257+08:00",
   "timezone": "Asia/Taipei",
-  "period_start": "2026-10-03T07:41:10.213945+08:00",
-  "period_end": "2027-01-01T07:41:10.213945+08:00",
+  "period_start": "2026-10-04T07:41:01.003257+08:00",
+  "period_end": "2027-01-02T07:41:01.003257+08:00",
   "lookback_days": 90,
   "voter_version": "2026-09-09",
   "model": "gemini-3.8-flash",
-  "input_headline_count": 3610,
+  "input_headline_count": 3609,
   "talk_count": 252,
   "central_banks": [
     {
@@ -18714,21 +18714,21 @@
     }
   ],
   "usage_metadata": {
-    "promptTokenCount": 5926,
-    "candidatesTokenCount": 369,
+    "promptTokenCount": 4474,
+    "candidatesTokenCount": 5,
     "thoughtsTokenCount": 0,
-    "totalTokenCount": 6295,
+    "totalTokenCount": 4479,
     "cachedContentTokenCount": 0,
     "toolUsePromptTokenCount": 0,
     "by_batch": {
       "FED+BOE+ECB+BOJ+RBA": {
-        "promptTokenCount": 5926,
-        "candidatesTokenCount": 369,
-        "totalTokenCount": 6295,
+        "promptTokenCount": 4474,
+        "candidatesTokenCount": 5,
+        "totalTokenCount": 4479,
         "promptTokensDetails": [
           {
             "modality": "TEXT",
-            "tokenCount": 5926
+            "tokenCount": 4474
           }
         ],
         "serviceTier": "standard"
@@ -18736,12 +18736,12 @@
     },
     "incremental": {
       "mode": "incremental",
-      "window_headline_count": 3610,
-      "regenerated_date_count": 3,
-      "regenerated_headline_count": 35,
-      "reused_headline_count": 3575,
-      "reused_talk_count": 558,
-      "regenerated_talk_count": 1
+      "window_headline_count": 3609,
+      "regenerated_date_count": 2,
+      "regenerated_headline_count": 22,
+      "reused_headline_count": 3587,
+      "reused_talk_count": 565,
+      "regenerated_talk_count": 0
     }
   }
 }

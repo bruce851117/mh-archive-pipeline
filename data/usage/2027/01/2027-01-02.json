@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Taipei",
+  "updated_at": "2027-01-02T07:41:35.244008+08:00",
+  "call_count": 3,
+  "totals": {
+    "input_tokens": 18304,
+    "output_tokens": 5434,
+    "thinking_tokens": 0,
+    "cached_input_tokens": 0,
+    "total_tokens": 23738,
+    "billed_output_tokens": 5434
+  },
+  "by_step": {
+    "daily_digest": {
+      "input_tokens": 8594,
+      "output_tokens": 5030,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 13624,
+      "billed_output_tokens": 5030,
+      "call_count": 1
+    },
+    "central_bank:FED+BOE+ECB+BOJ+RBA": {
+      "input_tokens": 4474,
+      "output_tokens": 5,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 4479,
+      "billed_output_tokens": 5,
+      "call_count": 1
+    },
+    "web_news": {
+      "input_tokens": 5236,
+      "output_tokens": 399,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 5635,
+      "billed_output_tokens": 399,
+      "call_count": 1
+    }
+  },
+  "calls": [
+    {
+      "step": "daily_digest",
+      "model": "gemini-3.8-flash",
+      "called_at": "2027-01-02T07:41:01.003257+08:00",
+      "github_run_id": "53217730105",
+      "input_tokens": 8594,
+      "output_tokens": 5030,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 13624,
+      "billed_output_tokens": 5030,
+      "note": "63 headlines"
+    },
+    {
+      "step": "central_bank:FED+BOE+ECB+BOJ+RBA",
+      "model": "gemini-3.8-flash",
+      "called_at": "2027-01-02T07:41:01.003257+08:00",
+      "github_run_id": "53217730105",
+      "input_tokens": 4474,
+      "output_tokens": 5,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 4479,
+      "billed_output_tokens": 5,
+      "note": "22 headlines, 2 dates"
+    },
+    {
+      "step": "web_news",
+      "model": "gemini-3.8-flash",
+      "called_at": "2027-01-02T07:41:35.244008+08:00",
+      "github_run_id": "53217730105",
+      "input_tokens": 5236,
+      "output_tokens": 399,
+      "thinking_tokens": 0,
+      "cached_input_tokens": 0,
+      "total_tokens": 5635,
+      "billed_output_tokens": 399,
+      "note": "27 events"
+    }
+  ]
+}
